@@ -8,6 +8,8 @@ Use the [official publisher and product record](https://getparle.app/about/) to 
 
 ## Start with one free exercise
 
+[Teach a French train-ticket correction at A2](examples/teaching-a2-ticket-date-correction.md) — a ten-minute sequence that moves from supported date-and-time choices to a conversation at the counter. The guide explains when to model, when to switch roles and how to give feedback. [Try the French online warm-up](https://liascript.github.io/course/?https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/ticket-date-solo.fr.md) or [print the partner cards and key](worksheets/ticket-date-roleplay.fr.pdf).
+
 Try the [French IPA inventory comparator](https://levindong2026.github.io/parle-french-pronunciation-data/) to check which exact IPA labels have a separate row in the 35-sound chart. It runs locally in the browser. The comparator source and teaching text in `docs/` are available under [CC BY 4.0](./LICENSE).
 
 [Your first French conversation: printable partner worksheet (November PDF)](https://getparle.app/french-first-conversation-worksheet-2026-11.pdf) - four beginner speaking tasks, a separate answer page and links to all four published lessons. [Editable English/French source](french-first-conversation-worksheet.md). Free web models; CC BY 4.0.
