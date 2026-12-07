@@ -8,6 +8,8 @@ Pour identifier cette collection dans une citation, consultez la [fiche officiel
 
 ## Commencer par une activité gratuite
 
+[La mauvaise date sur le billet](worksheets/ticket-date-roleplay.fr.md) — jeu de rôle A2 au guichet avec deux cartes séparées, un changement de situation et le corrigé. [Imprimer les trois pages A4](worksheets/ticket-date-roleplay.fr.pdf).
+
 Le [comparateur d’inventaires phonétiques](https://levindong2026.github.io/parle-french-pronunciation-data/), en anglais, indique quels symboles de l’API ont une entrée distincte dans le tableau de 35 sons. La comparaison se fait dans le navigateur. Le code et le texte pédagogique dans `docs/` sont disponibles sous [CC BY 4.0](./LICENSE).
 
 [Votre première conversation : fiche à imprimer en binôme (PDF de novembre)](https://getparle.app/french-first-conversation-worksheet-2026-11.pdf) - quatre tâches pour débutants, un corrigé séparé et les quatre vidéos publiées. [Source modifiable anglais/français](french-first-conversation-worksheet.md). Modèles web gratuits ; CC BY 4.0.

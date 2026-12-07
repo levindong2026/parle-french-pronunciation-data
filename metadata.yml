@@ -393,3 +393,36 @@
       encodingFormat: application/pdf
       contentSize: "102617"
       sha256: ef74be4e22194f96f850c90a2dbe1c7dfd4c7d80f782fe29b4fbae69ff122768
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/ticket-date-roleplay.fr.md
+  name: La mauvaise date sur le billet
+  description: >-
+    Jeu de rôle A2 de français langue étrangère en binôme. La personne
+    signale une erreur de date sur un billet, choisit un départ adapté
+    à sa contrainte, puis confirme la date et l'heure. Deux cartes
+    à distribuer et un corrigé commenté sont disponibles en français.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A2
+    - interaction orale
+    - billet de train
+  hasPart:
+    - id: https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/ticket-date-roleplay.fr.pdf
+      name: Deux cartes de jeu de rôle et corrigé (PDF A4)
+      inLanguage: fr
+      encodingFormat: application/pdf
