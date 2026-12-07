@@ -26,6 +26,8 @@ Les éditions antérieures de [la fiche de conversation](french-first-conversati
 
 [Y et ILL en français : activité H5P en six mots](https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/y-ill-h5p-v1.0.0) — importez le fichier `.h5p` dans un éditeur ou un cours compatible. Demandez aux apprenants de dire chaque mot avant de choisir /i/, /j/ ou /l/. Après le quiz, comparez les lettres mises en évidence dans *fille* et *ville* à l’aide du corrigé. L’exercice est écrit et évalue uniquement les réponses sélectionnées. Les consignes sont en anglais et le texte de l’activité est sous licence CC BY-SA 4.0. La [version web gratuite](https://getparle.app/blog/french-ill-y-sound-pronunciation/#a-six-word-y-and-ill-self-test) est accessible sans installer H5P.
 
+[Guide technique en anglais](examples/publishing-an-h5p-classroom-exercise.md) : vérifier le fichier importable, tester l’exercice au clavier et publier ses métadonnées dans un catalogue.
+
 [Les transports à Montréal : concevoir et vérifier une activité A1 en binôme](./worksheets/montreal-transit-a1-design-notes.md) — lecture et expression orale en 12 minutes, cartes à découper et corrigé séparé. Notes techniques et consignes en anglais.
 
 [Ouvrir la collection pédagogique officielle](https://getparle.app/ressources-pedagogiques-prononciation-francaise/?utm_source=github&utm_medium=referral&utm_campaign=worksheet_collection_20261009#collection) — téléchargement direct du PDF, fiche modifiable et références audio gratuites. Aucune installation de l'application n'est nécessaire.
