@@ -12,6 +12,8 @@ Use the [official publisher and product record](https://getparle.app/about/) to 
 
 [At the Market: Confirm a Price in French (A1)](https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-market-prices-a1-v1.0.0) — three questions with an answer review to distinguish €2.50 from €2.05, check the total, and ask the seller to repeat. Download the H5P classroom file or [play the browser version](https://games.betterthanhtml.com/357-at-the-market-confirm-a-price-in-french.html).
 
+[French vowel spellings in context](examples/french-vowel-spellings-in-context.ipynb) — a worked notebook for teachers. See why a spelling such as **o** or **eu** can occur in two sound rows, then turn the results into a four-minute classroom exercise. The saved outputs are readable without running Python.
+
 Try the [French IPA inventory comparator](https://levindong2026.github.io/parle-french-pronunciation-data/) to check which exact IPA labels have a separate row in the 35-sound chart. It runs locally in the browser. The comparator source and teaching text in `docs/` are available under [CC BY 4.0](./LICENSE).
 
 [Your first French conversation: printable partner worksheet (November PDF)](https://getparle.app/french-first-conversation-worksheet-2026-11.pdf) - four beginner speaking tasks, a separate answer page and links to all four published lessons. [Editable English/French source](french-first-conversation-worksheet.md). Free web models; CC BY 4.0.
