@@ -131,7 +131,7 @@ Ces leçons de première partie sont publiées par le développeur de Parle et o
 - Copie versionnée : [french-sound-chart.csv](./french-sound-chart.csv)
 - [Rechercher une graphie française ou un symbole API dans le CSV](./examples/french-sound-search.md) — exemple Python en anglais qui conserve les accents et la marque de nasalisation.
 - [Vérifier quelles oppositions vocaliques figurent dans le CSV](./examples/vowel-inventory-coverage.md) — un exemple en anglais pour préparer un exercice qui tient compte de la variété de français.
-- [Tableau imprimable en français avec un accès direct aux 35 sons](https://getparle.app/resources/tableau-35-sons-francais/)
+- [Télécharger le tableau des 35 sons en français (PDF A4 de 2 pages)](./worksheets/tableau-35-sons-francais.pdf) : symboles API, graphies, exemples et gestes articulatoires. CC BY 4.0. Le [tableau web en français](https://getparle.app/resources/tableau-35-sons-francais/) donne accès aux modèles audio.
 - [Référence imprimable pour enseignants en anglais (PDF A4 de 3 pages, CC BY 4.0)](https://getparle.app/french-sound-chart-teacher-reference.pdf)
 - Entraîneur interactif des voyelles avec 14 références audio locales : https://getparle.app/french-vowel-trainer/
 

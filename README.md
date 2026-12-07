@@ -133,7 +133,7 @@ These are first-party, AI-assisted lessons published by the Parle developer. Vid
 - [Check vowel contrast coverage before building an exercise](./examples/vowel-inventory-coverage.md) — a local Python check that shows what one chart leaves out.
 - Human-readable reference: https://getparle.app/french-sound-chart/
 - [Printable teacher reference in English (3-page A4 PDF, CC BY 4.0)](https://getparle.app/french-sound-chart-teacher-reference.pdf)
-- [Printable French-language table with direct links to the 35 sounds](https://getparle.app/resources/tableau-35-sons-francais/)
+- [Download the French-language sound chart (2-page A4 PDF)](./worksheets/tableau-35-sons-francais.pdf), with all 35 IPA labels, example words and articulation cues. CC BY 4.0. The [French web reference](https://getparle.app/resources/tableau-35-sons-francais/) links to the audio models.
 - Interactive vowel trainer with 14 local audio references: https://getparle.app/french-vowel-trainer/
 
 ### Complete open teaching pack
