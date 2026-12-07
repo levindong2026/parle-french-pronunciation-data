@@ -12,6 +12,8 @@ Pour identifier cette collection dans une citation, consultez la [fiche officiel
 
 [Changer la date d’un billet : exercice interactif A2](https://liascript.github.io/course/?https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/ticket-date-solo.fr.md) — entraînez-vous seul avec deux nouveaux trajets, puis comparez votre réponse à un modèle. [Source modifiable](worksheets/ticket-date-solo.fr.md) et [déroulé de classe en anglais](examples/teaching-a2-ticket-date-correction.md).
 
+[Au marché : confirmer un prix (A1)](https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-market-prices-a1-v1.0.0) — trois réponses à choisir pour lire un prix, confirmer le total et demander de répéter. Répliques en français et consignes en anglais. Le fichier H5P est téléchargeable.
+
 Le [comparateur d’inventaires phonétiques](https://levindong2026.github.io/parle-french-pronunciation-data/), en anglais, indique quels symboles de l’API ont une entrée distincte dans le tableau de 35 sons. La comparaison se fait dans le navigateur. Le code et le texte pédagogique dans `docs/` sont disponibles sous [CC BY 4.0](./LICENSE).
 
 [Votre première conversation : fiche à imprimer en binôme (PDF de novembre)](https://getparle.app/french-first-conversation-worksheet-2026-11.pdf) - quatre tâches pour débutants, un corrigé séparé et les quatre vidéos publiées. [Source modifiable anglais/français](french-first-conversation-worksheet.md). Modèles web gratuits ; CC BY 4.0.
