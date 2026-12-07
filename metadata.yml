@@ -168,3 +168,31 @@
   hasPart:
     - id: https://getparle.app/french-liaison-at-the-ticket-desk-en-fr.pdf
       name: Worksheet and answer key (English–French PDF)
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/french-nasal-vowels-listening-en-fr.md
+  name: "French nasal vowels: spot the word and use it"
+  description: >-
+    A 10–12 minute worksheet for an introductory French class. Partners
+    identify six heard words, then reuse banc, bon and bain in three short
+    replies and identify their vowel spellings. Includes English and French
+    instructions, a teacher script and explained answers. CC BY 4.0 covers
+    the written worksheet. Linked recordings retain their own licences.
+  inLanguage: [en, fr]
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - beginner French
+    - nasal vowels
+    - listening practice
+    - pair work
