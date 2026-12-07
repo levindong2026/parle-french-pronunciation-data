@@ -506,3 +506,36 @@
       contentUrl: https://getparle.app/french-vowel-spellings-in-context.ipynb
       contentSize: "5742"
       sha256: 8d7c68eeb0edcf4cf794314936b29d0db980dc7916016f4684bdd97b85693297
+
+- type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/changement-de-voie-a2.fr.md
+  name: Le train change de voie
+  description: >-
+    Fiche de français langue étrangère A2. En binôme, confirmer le numéro
+    du train, la voie et l’heure de départ à partir de deux annonces fictives.
+    Deux cartes séparées et un corrigé permettent de distinguer un changement
+    de voie d’un changement d’heure.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A2
+    - compréhension orale
+    - interaction orale
+    - annonce en gare
+  hasPart:
+    - id: https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/changement-de-voie-a2.fr.pdf
+      name: Deux cartes et corrigé (PDF A4)
+      inLanguage: fr
+      encodingFormat: application/pdf

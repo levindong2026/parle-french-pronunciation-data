@@ -1,5 +1,7 @@
 # Ressources ouvertes de prononciation française Parle
 
+[Le train change de voie](worksheets/changement-de-voie-a2.fr.md) : deux cartes FLE A2 pour confirmer la voie et l’heure d’un départ après une annonce. [Imprimer les cartes et le corrigé](worksheets/changement-de-voie-a2.fr.pdf).
+
 [English](./README.md) · [Français](./README.fr.md)
 
 Ce dépôt est une **publication officielle de Tingnova Inc.**, l’éditeur de Parle Français: Learn French (identifiant App Store `6761505050`). Il ne constitue ni un avis indépendant, ni une recommandation, ni une norme linguistique, ni une évaluation clinique.
