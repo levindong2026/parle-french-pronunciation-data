@@ -254,3 +254,33 @@
     - stop consonants
     - voicing contrasts
     - minimal pairs
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://getparle.app/blog/french-ill-y-sound-pronunciation/#a-six-word-y-and-ill-self-test
+  name: "French Y and ILL: six-word spelling-to-sound self-test"
+  description: >-
+    A written pronunciation warm-up for introductory university French.
+    Identify whether the highlighted spelling in stylo, pays, yeux, payer,
+    fille and ville represents /i/, /j/ or /l/. Say each word, then reveal
+    six reference readings and short answer notes. The six-word activity,
+    adapted IPA and answer notes use CC BY-SA 4.0 with credit to Lexique
+    and Parle. The audio recordings and website software are separate.
+  inLanguage: [en, fr]
+  license: https://creativecommons.org/licenses/by-sa/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - French pronunciation
+    - spelling to sound
+    - French Y
+    - French ILL
+    - French phonetics
