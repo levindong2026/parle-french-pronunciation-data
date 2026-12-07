@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>French IPA Inventory Comparator | Parle Open Teaching Resources</title>
+  <meta name="description" content="Compare a list of French IPA labels against Parle’s open 35-sound teaching chart. See exact matches, separate labels and reference entries to check before planning a lesson.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="masthead">
+    <span class="wordmark">Parle</span>
+    <a href="https://github.com/levindong2026/parle-french-pronunciation-data">Open teaching data</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>French IPA inventory comparator</h1>
+      <p>Paste the symbols from a lesson or another French sound inventory. See which labels have their own row in Parle’s 35-sound teaching chart.</p>
+    </div>
+    <div class="workbench">
+      <form id="compare-form" class="input-panel">
+        <label for="symbols">IPA labels to compare</label>
+        <p id="input-help">Separate symbols with spaces, commas or line breaks. Slashes and square brackets are optional.</p>
+        <textarea id="symbols" rows="5" maxlength="4000" aria-describedby="input-help" autocapitalize="off" autocomplete="off" spellcheck="false">/a/, /ɑ/, /e/, /ɛ/, /ɛ̃/, /œ̃/</textarea>
+        <div class="actions">
+          <button class="primary" type="submit">Compare labels</button>
+          <button class="secondary" type="button" id="example">Use example</button>
+        </div>
+        <p class="privacy">Comparison happens in your browser. Your input stays here.</p>
+        <noscript><p>Enable JavaScript to compare your list. You can also <a href="https://getparle.app/french-sound-chart/">read the original French sound chart</a>.</p></noscript>
+      </form>
+      <section id="results" class="result-panel" aria-labelledby="result-heading">
+        <div class="result-header">
+          <h2 id="result-heading">Comparison</h2>
+          <p id="status" role="status" aria-live="polite"></p>
+        </div>
+        <div id="result-content" hidden>
+          <div class="match-group">
+            <h3 id="matches-heading">Separate chart rows</h3>
+            <ul id="matches" aria-labelledby="matches-heading"></ul>
+            <p id="no-matches" hidden>No matching rows.</p>
+          </div>
+          <div class="match-group missing">
+            <h3 id="unlisted-heading">No separate row in this chart</h3>
+            <ul id="unlisted" aria-labelledby="unlisted-heading"></ul>
+            <p id="no-unlisted" hidden>Every entered label has a chart row.</p>
+          </div>
+          <details>
+            <summary id="chart-only-summary">Other chart rows</summary>
+            <ul id="chart-only" class="chart-only" aria-labelledby="chart-only-summary"></ul>
+          </details>
+        </div>
+      </section>
+    </div>
+    <section class="method" aria-labelledby="method-heading">
+      <h2 id="method-heading">Use the results to plan a lesson</h2>
+      <p>When a label has its own row, the example words show how this chart presents it. When a label has no separate row, use a second source if you need to teach that contrast. For instance, this chart includes <span lang="fr">pâte</span> under /a/. Teaching a model that distinguishes <span lang="fr">patte</span> and <span lang="fr">pâte</span> takes a source with both labels and recordings.</p>
+      <p>The comparison removes paired delimiters and normalizes equivalent Unicode spellings. It keeps distinct symbols such as /g/ and /ɡ/ separate. Results describe the chart’s coverage. Regional pronunciation and individual speech require their own evidence.</p>
+      <p><a href="https://getparle.app/french-sound-chart/#vowel-inventory-comparison">Read the source chart and its notes on regional variation</a>. The accompanying <a href="https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/examples/vowel-inventory-coverage.md">worked example</a> explains how to check the same labels in Python.</p>
+    </section>
+  </main>
+  <footer>Chart data by Parle / Tingnova Inc. under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</footer>
+  <script type="module" src="./compare.mjs"></script>
+</body>
+</html>
