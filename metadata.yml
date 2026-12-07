@@ -539,3 +539,35 @@
       name: Deux cartes et corrigé (PDF A4)
       inLanguage: fr
       encodingFormat: application/pdf
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/dernier-metro/
+  name: "Dernier métro ou bus de nuit ?"
+  description: >-
+    Exercice de français langue étrangère A2 pour l’apprentissage autonome
+    ou un atelier de langue. Trois situations fictives aident à confirmer
+    l’heure et le quai du dernier métro, à demander un bus de nuit et à
+    vérifier l’arrêt avant de partir. Les réponses s’ouvrent après l’essai.
+    Une variante à deux invite à faire confirmer d’autres détails.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A2
+    - interaction orale
+    - dernier métro
+    - bus de nuit
+  isBasedOn:
+    - id: https://getparle.app/french-speaking-course/travel-disruptions/#mission_a2_travel_disruptions_1-roleplay
+      name: Demander une solution après un retard (Parle)
