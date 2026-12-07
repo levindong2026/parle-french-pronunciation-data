@@ -196,3 +196,32 @@
     - nasal vowels
     - listening practice
     - pair work
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/
+  name: French IPA inventory comparator
+  description: >-
+    Free browser tool for introductory French phonetics courses and teachers.
+    Compare a list of IPA labels with a 35-sound pedagogical chart to check
+    which labels have distinct entries and plan when a second reference is
+    needed. Includes a worked example and sample words. All comparison runs
+    in the browser. The source and teaching text are available under CC BY 4.0.
+  inLanguage: en
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/application
+    - https://w3id.org/kim/hcrt/web_page
+  keywords:
+    - French phonetics
+    - international phonetic alphabet
+    - sound chart
+    - lesson preparation

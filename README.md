@@ -6,6 +6,8 @@ This repository is an **official first-party data publication maintained by Parl
 
 ## Start with one free exercise
 
+Try the [French IPA inventory comparator](https://levindong2026.github.io/parle-french-pronunciation-data/) to check which exact IPA labels have a separate row in the 35-sound chart. It runs locally in the browser. The comparator source and teaching text in `docs/` are available under [CC BY 4.0](./LICENSE).
+
 [Your first French conversation: printable partner worksheet (November PDF)](https://getparle.app/french-first-conversation-worksheet-2026-11.pdf) - four beginner speaking tasks, a separate answer page and links to all four published lessons. [Editable English/French source](french-first-conversation-worksheet.md). Free web models; CC BY 4.0.
 
 [Tu primera conversación en francés](worksheets/primera-conversacion-frances-es.md) is the Spanish adaptation. Read the four prompts online or download the printable with a separate Spanish answer key.
