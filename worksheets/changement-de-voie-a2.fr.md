@@ -2,6 +2,8 @@
 
 FLE A2 · Comprendre une annonce et confirmer un départ · 8 à 10 minutes
 
+[Télécharger les deux cartes et le corrigé (PDF A4)](https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/ccc7bff31dd9712c2e2e9018d13936c10ae85f62/worksheets/changement-de-voie-a2.fr.pdf)
+
 ## Carte A · Vous prenez le train
 
 ### Premier trajet
