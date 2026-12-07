@@ -30,7 +30,7 @@
   hasPart:
     - id: https://getparle.app/french-sound-chart.csv
       name: Tableau des sons du français (CSV)
-    - id: https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/tableau-35-sons-francais.pdf
+    - id: https://getparle.app/tableau-35-sons-francais.pdf
       name: Tableau pédagogique des 35 sons du français (PDF A4)
       inLanguage: fr
       encodingFormat: application/pdf
