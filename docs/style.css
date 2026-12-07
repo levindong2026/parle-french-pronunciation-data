@@ -32,6 +32,7 @@ h1 { max-width: 14ch; font-size: clamp(2.55rem, 7.1vw, 5.4rem); line-height: .99
 #input-help { margin-top: .3rem; max-width: 44ch; }
 textarea { display: block; margin: .9rem 0; padding: .85rem; width: 100%; min-height: 8rem; resize: vertical; color: var(--ink); border: 1px solid #9a91b5; border-radius: .55rem; background: #fbfaff; font: 1.35rem/1.5 Georgia, 'Times New Roman', serif; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+.actions[hidden] { display: none; }
 .actions button { min-height: 2.75rem; padding: .48rem 1rem; border: 1px solid transparent; border-radius: .5rem; font-weight: 650; }
 .actions .primary { background: var(--action); color: white; }
 .actions .primary:hover { background: #8b1d33; }
@@ -55,6 +56,12 @@ textarea { display: block; margin: .9rem 0; padding: .85rem; width: 100%; min-he
 .result-panel summary { width: fit-content; padding: .25rem 0; }
 .method { max-width: 71ch; padding-block: 2rem; }
 .method p { margin-top: .7rem; }
+.attribution { padding-block-start: 0; }
+.attribution details { margin-top: 1rem; }
+.attribution summary { width: fit-content; padding-block: .4rem; color: var(--action); font-weight: 650; }
+.attribution label { display: block; margin-top: .7rem; font-weight: 650; }
+.attribution textarea { min-height: 6rem; font: 1rem/1.45 system-ui, sans-serif; }
+.attribution .actions p { margin: 0; color: var(--quiet); }
 footer { border-top: 1px solid var(--line); padding-block: 1.2rem 2rem; color: var(--quiet); }
 @media (max-width: 48rem) {
   .workbench { grid-template-columns: 1fr; }

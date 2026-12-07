@@ -55,4 +55,13 @@ document.querySelector('#example').addEventListener('click', () => {
   renderComparison();
   symbols.focus();
 });
+const citation = document.querySelector('#citation-html');
+const citationActions = document.querySelector('#citation-actions');
+const citationStatus = document.querySelector('#citation-status');
+citationActions.hidden = false;
+document.querySelector('#select-citation').addEventListener('click', () => {
+  citation.focus();
+  citation.select();
+  citationStatus.textContent = 'Attribution selected. Use your keyboard or device’s Copy command.';
+});
 renderComparison();
