@@ -225,3 +225,32 @@
     - international phonetic alphabet
     - sound chart
     - lesson preparation
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://getparle.app/french-pronunciation-lessons/consonnes-non-aspirees-p-t-k/#stop-voicing-contrasts
+  name: "French stop voicing contrasts: four word pairs"
+  description: >-
+    Short drill for an introductory university French course. Compare pain
+    and bain, train and drain, car and gare, then pont and bon. Change the
+    initial consonant and keep the rest of the word steady. The activity
+    covers /p/ and /b/, /t/ and /d/, and /k/ and /ɡ/. Broad transcriptions
+    and notes, adapted from Lexique with attribution, use CC BY-SA 4.0.
+    The linked isolated sound references keep their listed licences.
+  inLanguage: [en, fr]
+  license: https://creativecommons.org/licenses/by-sa/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - French phonetics
+    - stop consonants
+    - voicing contrasts
+    - minimal pairs
