@@ -458,9 +458,14 @@
   isBasedOn:
     - id: https://games.betterthanhtml.com/357-at-the-market-confirm-a-price-in-french.html
       name: "At the Market: Confirm a Price in French (browser game)"
+  hasPart:
+    - id: https://getparle.app/french-market-prices-a1-v1.0.0.h5p
+      name: French-Market-Prices-A1.h5p (Parle download)
+      inLanguage: [en, fr]
+      encodingFormat: application/zip
   encoding:
     - type: MediaObject
-      contentUrl: https://github.com/levindong2026/parle-french-pronunciation-data/releases/download/french-market-prices-a1-v1.0.0/French-Market-Prices-A1.h5p
+      contentUrl: https://getparle.app/french-market-prices-a1-v1.0.0.h5p
       encodingFormat: application/zip
       contentSize: "834183"
       sha256: 8383fadd66d51cf34aa16e0a2d3c878676725286b420273a1bbe683442bb8090
