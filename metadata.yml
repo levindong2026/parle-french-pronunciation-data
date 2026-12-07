@@ -571,3 +571,12 @@
   isBasedOn:
     - id: https://getparle.app/french-speaking-course/travel-disruptions/#mission_a2_travel_disruptions_1-roleplay
       name: Demander une solution après un retard (Parle)
+  hasPart:
+    - id: https://getparle.app/french-last-metro-night-bus-roleplay-a2-fr.pdf
+      name: Cartes de rôle et corrigé (PDF A4)
+      inLanguage: fr
+      encodingFormat: application/pdf
+    - id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/dernier-metro-a2.fr.md
+      name: Cartes de rôle et corrigé (source Markdown)
+      inLanguage: fr
+      encodingFormat: text/markdown
