@@ -426,3 +426,41 @@
       name: Deux cartes de jeu de rôle et corrigé (PDF A4)
       inLanguage: fr
       encodingFormat: application/pdf
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-market-prices-a1-v1.0.0
+  name: "At the Market: Confirm a Price in French (A1)"
+  description: >-
+    Three A1 French choices for a market-stall exchange: confirm a price,
+    check the total for two items and ask the seller to repeat. The instructions
+    are in English and the replies are in French. The answer review includes a
+    new price to try aloud. The H5P package requires a compatible Single Choice
+    Set player and checks selected answers only. The exercise text is CC BY 4.0.
+  inLanguage: [en, fr]
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - French A1
+    - beginner French prices
+    - market shopping
+    - français langue étrangère
+    - H5P
+  isBasedOn:
+    - id: https://games.betterthanhtml.com/357-at-the-market-confirm-a-price-in-french.html
+      name: "At the Market: Confirm a Price in French (browser game)"
+  encoding:
+    - type: MediaObject
+      contentUrl: https://github.com/levindong2026/parle-french-pronunciation-data/releases/download/french-market-prices-a1-v1.0.0/French-Market-Prices-A1.h5p
+      encodingFormat: application/zip
+      contentSize: "834183"
+      sha256: 8383fadd66d51cf34aa16e0a2d3c878676725286b420273a1bbe683442bb8090
