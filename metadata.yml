@@ -267,6 +267,14 @@
     six reference readings and short answer notes. The six-word activity,
     adapted IPA and answer notes use CC BY-SA 4.0 with credit to Lexique
     and Parle. The audio recordings and website software are separate.
+    An optional H5P download lets teachers import the six written
+    questions into an H5P-compatible learning platform.
+  encoding:
+    - type: MediaObject
+      contentUrl: https://github.com/levindong2026/parle-french-pronunciation-data/releases/download/y-ill-h5p-v1.0.0/French-Y-and-ILL-Self-Test.h5p
+      encodingFormat: application/zip
+      contentSize: "833968"
+      sha256: "53f456afec1ab53ce6b184f06195f920c7a8a4ed8c1675975db683f6396a8f54"
   inLanguage: [en, fr]
   license: https://creativecommons.org/licenses/by-sa/4.0/
   creator:
