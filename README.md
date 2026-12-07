@@ -24,6 +24,8 @@ The earlier [first conversation PDF](french-first-conversation-worksheet.pdf) an
 
 [French liaison at the ticket desk](./worksheets/french-liaison-at-the-ticket-desk-en-fr.pdf) — six marked boundaries and a follow-up ticket-desk question, with a separate answer page. [Editable English/French worksheet](./worksheets/french-liaison-at-the-ticket-desk-en-fr.md). CC BY 4.0.
 
+[French Y and ILL: six-word H5P warm-up](https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/y-ill-h5p-v1.0.0) — import the `.h5p` file in a compatible H5P editor or course. Ask learners to say each word before choosing /i/, /j/ or /l/. After the quiz, compare the highlighted letters in *fille* and *ville* using the answer explanations. The exercise uses written prompts and scores the selected answers only. Prompts are in English and the activity text is CC BY-SA 4.0. For practice without an H5P installation, use the [free browser version](https://getparle.app/blog/french-ill-y-sound-pronunciation/#a-six-word-y-and-ill-self-test).
+
 [Montréal transit: design and verify an A1 pair activity](./worksheets/montreal-transit-a1-design-notes.md) — a 12-minute reading-and-speaking task with cut-apart role cards, a separate teacher key and a reproducible check for the two A4 files.
 
 [Use the official web resource collection](https://getparle.app/french-pronunciation-teaching-resources/?utm_source=github&utm_medium=referral&utm_campaign=worksheet_collection_20261009#resource-collection) — direct PDF download, editable worksheet and free audio references. No app installation is needed.
