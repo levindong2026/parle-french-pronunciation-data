@@ -2,6 +2,8 @@
 
 [A train changes platforms](worksheets/changement-de-voie-a2.fr.md): a French A2 pair activity about finding the right train and confirming an updated departure. [Printable role cards and teacher key](worksheets/changement-de-voie-a2.fr.pdf).
 
+[Last metro or night bus?](https://levindong2026.github.io/parle-french-pronunciation-data/dernier-metro/) Three A2 role-play situations with model replies. Verify the time, ask about a night bus, and confirm the correct stop.
+
 [English](./README.md) · [Français](./README.fr.md)
 
 This repository is an **official first-party data publication from Tingnova Inc.**, the publisher of Parle Français: Learn French (App Store ID `6761505050`). It does not represent an independent review, endorsement, linguistic standard, or clinical assessment.
