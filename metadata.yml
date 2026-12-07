@@ -422,7 +422,7 @@
     - interaction orale
     - billet de train
   hasPart:
-    - id: https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/ticket-date-roleplay.fr.pdf
+    - id: https://getparle.app/french-ticket-date-roleplay-fr.pdf
       name: Deux cartes de jeu de rôle et corrigé (PDF A4)
       inLanguage: fr
       encodingFormat: application/pdf
