@@ -469,3 +469,40 @@
       encodingFormat: application/zip
       contentSize: "834183"
       sha256: 8383fadd66d51cf34aa16e0a2d3c878676725286b420273a1bbe683442bb8090
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://getparle.app/french-vowel-spellings-in-context.ipynb
+  name: French vowel spellings in context
+  description: >-
+    A Jupyter notebook for planning a four-minute French vowel activity. Compare
+    vowel sounds in vélo and porte, then feu and peur. Two worked Python cells
+    show how to read the source inventory without merging o and ô or counting the
+    same spelling twice in one row. The saved output is readable without running
+    code. Instructions are in English with French examples; the notebook is CC BY 4.0.
+  inLanguage: [en, fr]
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - French vowels
+    - IPA
+    - spelling and pronunciation
+    - French teaching resources
+    - Jupyter notebook
+  isBasedOn:
+    - id: https://getparle.app/french-sound-chart/
+      name: Parle French sound chart
+  encoding:
+    - type: MediaObject
+      contentUrl: https://getparle.app/french-vowel-spellings-in-context.ipynb
+      contentSize: "5742"
+      sha256: 8d7c68eeb0edcf4cf794314936b29d0db980dc7916016f4684bdd97b85693297
