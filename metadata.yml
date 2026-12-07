@@ -535,7 +535,7 @@
     - interaction orale
     - annonce en gare
   hasPart:
-    - id: https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/changement-de-voie-a2.fr.pdf
+    - id: https://getparle.app/french-train-platform-announcement-a2-fr.pdf
       name: Deux cartes et corrigé (PDF A4)
       inLanguage: fr
       encodingFormat: application/pdf
