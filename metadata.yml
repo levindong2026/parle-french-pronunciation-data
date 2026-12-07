@@ -313,3 +313,32 @@
     - French spelling
     - French homophones
     - written questions
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://getparle.app/ressources-pedagogiques-prononciation-francaise/#u-ou-written-practice
+  name: "Classez les mots selon le son /u/ ou /y/"
+  description: >-
+    Activité écrite pour un cours universitaire d’initiation au français
+    langue étrangère. Classez huit mots, dont tout, où, lune et rue,
+    selon la voyelle /u/ ou /y/. Ouvrez le corrigé, puis écrivez une
+    phrase avec un mot du classement. Les consignes et les exemples
+    sont en français. Le classement et son corrigé sont sous CC BY 4.0.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - voyelles du français
+    - graphies u et ou
+    - alphabet phonétique international
+    - exercice écrit
