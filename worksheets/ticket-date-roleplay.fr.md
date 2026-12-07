@@ -2,6 +2,8 @@
 
 Jeu de rôle en binôme pour le niveau A2 · 12 minutes environ
 
+[Télécharger les deux cartes et le corrigé (PDF A4, 3 pages)](https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/62732e06be9f596e0288c77f42477a8320ac5889/worksheets/ticket-date-roleplay.fr.pdf)
+
 ## Carte A · Voyageur ou voyageuse
 
 Ne montrez pas votre carte. L’autre personne voit les départs disponibles. Demandez une correction, choisissez un départ et confirmez la nouvelle date et l’heure à voix haute.
