@@ -2,7 +2,9 @@
 
 [English](./README.md) · [Français](./README.fr.md)
 
-This repository is an **official first-party data publication maintained by Parle**. It does not represent an independent review, endorsement, linguistic standard, or clinical assessment.
+This repository is an **official first-party data publication from Tingnova Inc.**, the publisher of Parle Français: Learn French (App Store ID `6761505050`). It does not represent an independent review, endorsement, linguistic standard, or clinical assessment.
+
+Use the [official publisher and product record](https://getparle.app/about/) to identify this collection when citing it.
 
 ## Start with one free exercise
 

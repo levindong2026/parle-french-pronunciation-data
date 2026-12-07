@@ -2,7 +2,9 @@
 
 [English](./README.md) · [Français](./README.fr.md)
 
-Ce dépôt est une **publication officielle de données produite et maintenue par Parle**. Il ne constitue ni un avis indépendant, ni une recommandation, ni une norme linguistique, ni une évaluation clinique.
+Ce dépôt est une **publication officielle de Tingnova Inc.**, l’éditeur de Parle Français: Learn French (identifiant App Store `6761505050`). Il ne constitue ni un avis indépendant, ni une recommandation, ni une norme linguistique, ni une évaluation clinique.
+
+Pour identifier cette collection dans une citation, consultez la [fiche officielle de l’éditeur et de l’application](https://getparle.app/about/).
 
 ## Commencer par une activité gratuite
 
