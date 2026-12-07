@@ -284,3 +284,32 @@
     - French Y
     - French ILL
     - French phonetics
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/french-accent-meaning-practice-en-es.md
+  name: "French accents: spelling, meaning and two café questions"
+  description: >-
+    A written worksheet for introductory university French. Identify
+    four marks, choose a or à and ou or où from sentence meaning, then
+    write one question offering two drinks and one asking for a location.
+    English and Spanish instructions and explanations, with French examples
+    and possible answers. CC BY 4.0 applies to the original worksheet text.
+  inLanguage: [en, es, fr]
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - beginner French
+    - French accents
+    - French spelling
+    - French homophones
+    - written questions
