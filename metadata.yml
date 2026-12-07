@@ -350,3 +350,42 @@
     - graphies u et ou
     - alphabet phonétique international
     - exercice écrit
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://getparle.app/french-first-conversation-worksheet-es.pdf
+  name: "Tu primera conversación en francés: ficha con consignas en español"
+  description: >-
+    Ficha de dos páginas para practicar en pareja en un curso inicial de
+    francés. Saluda, di tu nombre, pide que repitan y despídete. La segunda
+    página ofrece respuestas posibles. Las consignas y las explicaciones de
+    la ficha están en español. Los ejercicios web enlazados muestran
+    instrucciones en inglés y modelos con voces sintetizadas en francés.
+    La licencia CC BY 4.0 se aplica a la ficha y a su clave de respuestas.
+  inLanguage: [es, fr]
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - francés para principiantes
+    - conversación en francés
+    - saludos y presentaciones
+    - pedir que repitan
+    - práctica oral en parejas
+  isPartOf:
+    - id: https://getparle.app/french-pronunciation-teaching-resources/#first-conversation-worksheet
+      name: "Your first French conversation: printable partner worksheet"
+  encoding:
+    - type: MediaObject
+      contentUrl: https://getparle.app/french-first-conversation-worksheet-es.pdf
+      encodingFormat: application/pdf
+      contentSize: "102617"
+      sha256: ef74be4e22194f96f850c90a2dbe1c7dfd4c7d80f782fe29b4fbae69ff122768
