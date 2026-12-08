@@ -161,6 +161,8 @@ These are first-party, AI-assisted lessons published by the Parle developer. Vid
 
 The GitHub `v2026.08.27` ZIP above is the fixed release. The [current website ZIP](https://getparle.app/parle-french-sound-chart-open-teaching-pack.zip) uses the same filename and replaces six audio references. Its Parle classroom materials and 29 synthesized clips use CC BY 4.0. The six recorded IPA samples retain their individual CC BY-SA 3.0 or 4.0 licences. Their [source credits](https://getparle.app/french-sound-chart/#audio-sources) and the ZIP's `LICENSE.txt` identify the licence for each recording.
 
+[Verify and cite the ZIP edition you actually downloaded](./examples/verify-french-teaching-pack-edition.md), with a streaming SHA-256 check and a worked example of attribution for a recorded IPA clip.
+
 ### A0–A2 speaking course map — 6 stages, 30 units, 120 missions
 
 The CSV follows the 120-mission website course. The eight seasonal missions are part of the iOS edition.

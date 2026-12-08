@@ -160,6 +160,8 @@ Ces leçons de première partie sont publiées par le développeur de Parle et o
 
 Le ZIP GitHub `v2026.08.27` ci-dessus correspond à la version archivée. Le [ZIP actuel du site](https://getparle.app/parle-french-sound-chart-open-teaching-pack.zip) porte le même nom et remplace six références audio. Les supports pédagogiques de Parle et 29 extraits de synthèse sont sous licence CC BY 4.0. Les six enregistrements de référence de l’API conservent leurs licences respectives CC BY-SA 3.0 ou 4.0. Les [crédits des enregistrements](https://getparle.app/french-sound-chart/#audio-sources) et le fichier `LICENSE.txt` du ZIP précisent la licence de chacun.
 
+[Identifier et citer l’édition du ZIP téléchargé](./examples/verify-french-teaching-pack-edition.md) (guide en anglais). Vérifiez les sommes SHA-256 avant de diffuser les fichiers et gardez la licence propre à chaque enregistrement.
+
 Le tableau présente, pour chaque entrée, le symbole API, des graphies fréquentes, des exemples et un repère articulatoire pratique. Les inventaires phonologiques du français varient selon les analyses et les variétés : cette sélection de 35 sons est un inventaire pédagogique délimité, et non l'unique analyse possible de la phonologie française.
 
 ### Parcours d'expression orale A0–A2 — 6 étapes, 30 unités, 120 missions
