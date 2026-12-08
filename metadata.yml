@@ -847,3 +847,35 @@
     - id: https://getparle.app/resources/tableau-35-sons-francais/#semi-voyelles
       name: "Tableau des semi-voyelles : le son [ɥ]"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/devis-ou-facture-a2.fr.md
+  name: "Un devis ou une facture ? Chez le réparateur de vélos"
+  description: >-
+    Fiche FLE A2 à partir de deux documents fictifs d’un atelier de vélos.
+    Les apprenants distinguent le prix prévu et le montant à payer,
+    demandent une confirmation à l’oral, puis réutilisent ces formulations
+    pour un écran de téléphone. Consignes et corrigé en français.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A2
+    - lire un devis
+    - comprendre une facture
+    - interaction orale
+  hasPart:
+    - id: https://getparle.app/french-speaking-course/everyday-services/#mission_a1_everyday_services_4-dialogue
+      name: "Dialogue Parle : prendre rendez-vous chez le réparateur de vélos"
+      encodingFormat: text/html
