@@ -4,6 +4,8 @@
 
 [Last metro or night bus?](https://levindong2026.github.io/parle-french-pronunciation-data/dernier-metro/) Three A2 role-play situations with model replies. Verify the time, ask about a night bus, and confirm the correct stop.
 
+[À Lyon, en France](https://levindong2026.github.io/parle-french-pronunciation-data/ville-et-pays/) An A1 French pair activity with four role cards, a model audio link, and answers. Learners ask where a partner lives and verify both city and country.
+
 [English](./README.md) · [Français](./README.fr.md)
 
 This repository is an **official first-party data publication from Tingnova Inc.**, the publisher of Parle Français: Learn French (App Store ID `6761505050`). It does not represent an independent review, endorsement, linguistic standard, or clinical assessment.

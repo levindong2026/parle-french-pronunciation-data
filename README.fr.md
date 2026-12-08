@@ -4,6 +4,8 @@
 
 [Dernier métro ou bus de nuit ?](https://levindong2026.github.io/parle-french-pronunciation-data/dernier-metro/) Trois situations FLE A2 pour vérifier l’heure, demander un bus de nuit et confirmer le bon arrêt.
 
+[À Lyon, en France](https://levindong2026.github.io/parle-french-pronunciation-data/ville-et-pays/) Quatre cartes FLE A1 pour retrouver la ville et le pays de son partenaire, avec un modèle audio et un corrigé.
+
 [English](./README.md) · [Français](./README.fr.md)
 
 Ce dépôt est une **publication officielle de Tingnova Inc.**, l’éditeur de Parle Français: Learn French (identifiant App Store `6761505050`). Il ne constitue ni un avis indépendant, ni une recommandation, ni une norme linguistique, ni une évaluation clinique.
