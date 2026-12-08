@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sound Chart Starter for French Classes | Parle French Lab</title>
+  <meta name="description" content="An editable A1 French spelling activity with a live IPA lookup, a five-minute teaching sequence, answer feedback and a fallback for course editors.">
+  <link rel="canonical" href="https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/classroom-template/">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #1d202a; background: #faf8f3; font: 1rem/1.6 system-ui, sans-serif; }
+    main { width: min(100% - 2rem, 48rem); margin: 1.5rem auto 3rem; }
+    h1 { line-height: 1.1; font-size: clamp(1.9rem, 5.5vw, 3.1rem); max-width: 23ch; }
+    h2 { line-height: 1.25; margin-block-start: 1.8rem; }
+    a { color: #8c2030; text-underline-offset: .18em; }
+    :focus-visible { outline: 3px solid #8c2030; outline-offset: 4px; }
+    iframe { display: block; width: 100%; height: 42.5rem; border: 1px solid #ac9e91; border-radius: .65rem; background: white; }
+    summary { min-height: 44px; display: list-item; padding: .55rem .7rem; font-weight: 650; cursor: pointer; }
+    details { border: 1px solid #ac9e91; border-radius: .65rem; padding: .15rem; background: white; }
+    details p { margin: .3rem .7rem 1rem; }
+    footer { border-top: 1px solid #ac9e91; margin-top: 2rem; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+<main>
+  <p>A1 French · About five minutes</p>
+  <h1>Can the letter <span lang="fr">o</span> represent two sounds?</h1>
+  <p>Say <span lang="fr">vélo</span> and <span lang="fr">porte</span> aloud. Find both in the chart, then use one in a question.</p>
+
+  <h2 id="predict">Predict</h2>
+  <p>Underline <strong>o</strong> in each word. Before looking it up, decide whether you expect the same vowel in both.</p>
+
+  <h2 id="lookup">Check the spelling</h2>
+  <p>In the box, choose <strong>Spelling</strong>, enter <strong>o</strong> and choose <strong>Find sounds</strong>. Find <span lang="fr">vélo</span> in one row and <span lang="fr">porte</span> in the other. Then switch to <strong>IPA symbol</strong> and enter <strong>/ɔ/</strong> to find the <span lang="fr">porte</span> row again.</p>
+  <p><a href="https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/">Open the lookup on its own page</a> if the embedded box is unavailable.</p>
+  <iframe title="French sound lookup by spelling or IPA"
+    src="https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/#embed"
+    width="720" height="680" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-forms">
+  </iframe>
+  <p>Compare the vowels in the <a href="https://getparle.app/french-sound-chart/">official chart with reference audio</a>. Open the /o/ and /ɔ/ cards and choose Hear.</p>
+
+  <h2 id="use">Use one word in a question</h2>
+  <p>Your partner is looking for a bike or a door. Choose one object and ask where it is. Trade roles and choose the other word.</p>
+  <details>
+    <summary>Check the chart answers and sample questions</summary>
+    <p>The <strong>/o/</strong> row includes <span lang="fr">vélo</span>, and the <strong>/ɔ/</strong> row includes <span lang="fr">porte</span>. These are the chart’s reference examples. A single letter does not determine the vowel in every word.</p>
+    <p><span lang="fr">Où est le vélo&nbsp;?</span> asks where the bike is. <span lang="fr">Où est la porte&nbsp;?</span> asks where the door is.</p>
+  </details>
+
+  <h2 id="reuse">Reuse this activity in your course</h2>
+  <ol>
+    <li>Copy this page or open the <a href="https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/#embed-instructions">short embed snippet</a> if you only need the lookup.</li>
+    <li>Keep the direct lookup link outside the frame. Some learning platforms strip iframes, and the link gives learners another way to open the activity.</li>
+    <li>Preview the page as a student. Press Tab to reach the lookup, enter <strong>o</strong>, then check that both results and the answer panel work on a phone-sized screen.</li>
+    <li>For a room without reliable internet, <a href="https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-sound-lookup-v1.0.0">download the offline spelling and IPA lookup</a> before class. It contains the text data. The separate audio chart requires internet.</li>
+  </ol>
+  <footer>Activity and written data by Tingnova Inc., Parle French Lab. Share or adapt with attribution under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Audio follows the individual credits listed on the official chart.</footer>
+</main>
+</body>
+</html>
