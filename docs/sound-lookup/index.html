@@ -14,7 +14,7 @@
     <a class="wordmark" href="../">Parle</a>
     <a href="../atelier/" lang="fr">Fiches A1–A2</a>
   </header>
-  <main>
+  <main id="embed">
     <div class="intro">
       <h1>French sound lookup</h1>
       <p>Find the sound rows that list a spelling, or look up an IPA symbol to see its spellings and example words.</p>
@@ -70,6 +70,18 @@
       </details>
       <p><strong>Optional listening follow-up.</strong> Open the reference cards for <a href="https://getparle.app/french-sound-chart/#phoneme_u">/u/</a> and <a href="https://getparle.app/french-sound-chart/#phoneme_semi_w">/w/</a> and choose Hear. For a new spelling, use the <a href="https://getparle.app/french-sound-chart/#sound-lookup">French sound lookup with audio cards</a> to compare its matches.</p>
       <p>For a classroom with limited connectivity, <a href="https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-sound-lookup-v1.0.0">download the single-file edition</a> before class.</p>
+    </section>
+    <section class="method" id="embed-instructions" aria-labelledby="embed-heading">
+      <h2 id="embed-heading">Embed the lookup in a class page</h2>
+      <p>Paste this HTML into an editor that accepts iframes. The lookup opens in a compact view with the same spelling and IPA searches. Keep the source credit below the frame so students can reach the full audio chart.</p>
+      <label for="embed-code">HTML to paste</label>
+      <textarea readonly id="embed-code" rows="8" spellcheck="false">&lt;iframe title="French sound lookup by spelling or IPA"
+  src="https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/#embed"
+  width="720" height="660" style="width:100%;border:0"
+  loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-forms"&gt;&lt;/iframe&gt;
+&lt;p&gt;Source: &lt;a href="https://getparle.app/french-sound-chart/"&gt;Parle French sound chart&lt;/a&gt;
+  by Tingnova Inc. (&lt;a href="https://creativecommons.org/licenses/by/4.0/"&gt;CC BY 4.0&lt;/a&gt;).&lt;/p&gt;</textarea>
+      <p>If your editor blocks iframes, link to the <a href="./">standalone French sound lookup</a> instead.</p>
     </section>
   </main>
   <footer>Data from Parle / Tingnova Inc.’s 35-sound teaching chart. <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.</footer>
