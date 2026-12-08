@@ -2,6 +2,8 @@
 
 [Peut-on encore entrer au musée ?](worksheets/visite-au-musee-a2.fr.md) — douze minutes en binôme. Comparez les horaires, la dernière entrée et le tarif en deux tours, puis faites confirmer un créneau. Cartes modifiables et corrigé.
 
+[L’atelier change de salle ou d’heure ?](worksheets/atelier-salle-ou-heure-a2.fr.md) — dix minutes pour distinguer ce qui change de ce qui reste prévu. Deux tours en binôme, un message individuel et un corrigé.
+
 [Fiches de français A1–A2](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/) — trouvez un PDF, un exercice web ou une fiche modifiable, puis essayez le déroulé A1 de 20 minutes.
 
 [Le train change de voie](worksheets/changement-de-voie-a2.fr.md) : deux cartes FLE A2 pour confirmer la voie et l’heure d’un départ après une annonce. [Imprimer les cartes et le corrigé](worksheets/changement-de-voie-a2.fr.pdf).

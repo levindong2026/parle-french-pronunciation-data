@@ -652,3 +652,35 @@
     - id: https://parle-french-museum-visit.deed.page/
       name: Reprise individuelle avec une affiche d’horaires fictive
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/atelier-salle-ou-heure-a2.fr.md
+  name: "L’atelier change de salle ou d’heure ?"
+  description: >-
+    Jeu de rôle FLE A2 en binôme avec deux annonces fictives. Les apprenants
+    vérifient l’heure et la salle d’un atelier, puis résument le changement.
+    Un court message individuel et un corrigé permettent de vérifier le
+    transfert. Fiche modifiable sous licence CC BY 4.0.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A2
+    - interaction orale
+    - changement de salle
+    - confirmer un horaire
+  hasPart:
+    - id: https://getparle.app/blog/ask-for-clarification-at-work-in-french/#work-instruction-practice
+      name: "Pratique complémentaire : demander une clarification au travail"
+      encodingFormat: text/html
