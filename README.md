@@ -10,6 +10,8 @@
 
 [Confirm a schedule change](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/confirmer-un-changement/) — a 15-minute A2 lesson in French, with partner roles, an individual message task and feedback.
 
+[À la gare : trois sens de manquer](examples/a-la-gare-trois-sens-de-manquer-a2.md) — a French A2 classroom activity and [reusable H5P download](https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-manquer-a2-v1.0.0) for explaining a missed connection, identifying missing information and asking for an alternative.
+
 [A train changes platforms](worksheets/changement-de-voie-a2.fr.md): a French A2 pair activity about finding the right train and confirming an updated departure. [Printable role cards and teacher key](worksheets/changement-de-voie-a2.fr.pdf).
 
 [Last metro or night bus?](https://levindong2026.github.io/parle-french-pronunciation-data/dernier-metro/) Three A2 role-play situations with model replies. Verify the time, ask about a night bus, and confirm the correct stop.
