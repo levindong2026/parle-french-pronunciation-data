@@ -1018,3 +1018,33 @@
     - id: https://getparle.app/french-phrases/c-est-le-zero-six-douze-trente-quatre-cinquante-six-soixante-dix-huit/
       name: "Modèle audio : dernier groupe soixante-dix-huit"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/confirmer-une-consigne-au-travail-a2.fr.md
+  name: "« Vous devez » ou « vous pouvez » ? Confirmer une consigne au travail"
+  description: >-
+    Fiche FLE A2 pour distinguer une obligation et une option, demander quel
+    document utiliser et reformuler la consigne. Deux cartes pour jouer en
+    binôme, une situation ambiguë et trois corrigés à ouvrir après la pratique.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - français professionnel
+    - reformulation
+    - consigne et clarification
+  hasPart:
+    - id: https://getparle.app/french-phrases/bien-sur-vous-devez-verifier-les-chiffres/
+      name: "Modèle audio : vous devez vérifier les chiffres"
+      encodingFormat: text/html
