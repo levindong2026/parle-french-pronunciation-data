@@ -1,0 +1,19 @@
+.exercise { max-width: 44rem; margin-inline: auto; }
+.exercise form { display: block; max-width: none; }
+.exercise h2 { font-size: 1.28rem; }
+fieldset { min-inline-size: 0; margin: 0 0 1.2rem; padding: .85rem; border: 1px solid var(--line); border-radius: 8px; }
+legend { font-weight: 700; padding-inline: .25rem; }
+fieldset p { margin-bottom: .5rem; }
+fieldset label { display: flex; align-items: center; gap: .7rem; min-height: 44px; font-size: 1rem; font-weight: 500; padding: .35rem .5rem; cursor: pointer; }
+fieldset label:has(input:checked) { background: var(--ground); }
+input[type="radio"] { flex: none; margin: 0; accent-color: var(--action); }
+.actions { display: flex; flex-wrap: wrap; gap: .55rem; }
+.actions button { min-height: 44px; padding: .3rem .7rem; border: 1px solid var(--action); border-radius: 6px; color: var(--action); background: var(--surface); cursor: pointer; }
+.actions button[type="submit"] { color: white; background: var(--action); font-weight: 650; }
+#result:not(:empty) { padding-block: .65rem; font-weight: 650; }
+details { margin-top: .65rem; }
+summary { display: list-item; color: var(--action); cursor: pointer; min-height: 44px; padding-block: .5rem; }
+details ol { padding-inline-start: 1.4rem; margin-block: .4rem .6rem; }
+details li + li, .lesson p + p, .classroom p { margin-top: .4rem; }
+.lesson details + p { margin-top: .6rem; }
+.classroom { margin-bottom: 1.2rem; }
