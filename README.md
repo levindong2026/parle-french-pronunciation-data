@@ -1,5 +1,7 @@
 # Parle French pronunciation datasets
 
+[Can we still get into the museum?](worksheets/visite-au-musee-a2.fr.md) — an editable A2 pair activity in French. Negotiate opening hours, last admission and ticket price in two rounds, then confirm a workable visit. Includes a teacher key.
+
 [Classroom activities by level and format](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/) — seven open French resources and a 20-minute A1 lesson plan (interface in French).
 
 [A train changes platforms](worksheets/changement-de-voie-a2.fr.md): a French A2 pair activity about finding the right train and confirming an updated departure. [Printable role cards and teacher key](worksheets/changement-de-voie-a2.fr.pdf).

@@ -617,3 +617,38 @@
       encodingFormat: application/pdf
     - id: https://levindong2026.github.io/parle-french-pronunciation-data/ville-et-pays/
       name: À Lyon, en France (activité en binôme)
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/visite-au-musee-a2.fr.md
+  name: "Peut-on encore entrer au musée ?"
+  description: >-
+    Cartes de jeu de rôle et corrigé pour un échange FLE de 12 minutes.
+    Deux partenaires comparent des disponibilités, une heure de dernière
+    entrée et un tarif. Au deuxième tour, ils doivent proposer et confirmer
+    un autre créneau. Les cartes et le corrigé sont sous licence CC BY 4.0.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A2
+    - interaction orale
+    - horaires de visite
+    - dernière entrée
+  hasPart:
+    - id: https://getparle.app/french-speaking-course/town-directions/#mission_a1_town_directions_3-dialogue
+      name: "Échauffement audio facultatif : près du musée"
+      encodingFormat: text/html
+    - id: https://parle-french-museum-visit.deed.page/
+      name: Reprise individuelle avec une affiche d’horaires fictive
+      encodingFormat: text/html
