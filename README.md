@@ -153,6 +153,10 @@ The videos and matching web exercises are free. In Parle for iPhone and iPad, th
 
 These are first-party, AI-assisted lessons published by the Parle developer. Video audio and graphics are separate works; the repository's CC BY 4.0 data/worksheet licence does not relicense the videos. See each video's description for its sources and reuse boundaries.
 
+## Search the sounds in a browser
+
+[Look up a French spelling or IPA symbol](https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/) and compare all matching rows and their example words. Try `ou` to find more than one sound in the chart. The browser tool uses the same CSV as the Python query example. Regenerate the bundled lookup data with `python3 examples/build_sound_lookup.py` after a chart revision.
+
 ## Public datasets
 
 ### French sound chart — 35 core sounds

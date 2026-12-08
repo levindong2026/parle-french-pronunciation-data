@@ -153,6 +153,10 @@ Les vidéos et les exercices web associés sont gratuits. Dans Parle sur iPhone 
 
 Ces leçons de première partie sont publiées par le développeur de Parle et ont été produites avec l’aide de l’IA. Les sons et les visuels des vidéos sont des œuvres séparées : la licence CC BY 4.0 des données et des fiches de ce dépôt ne s’étend pas aux vidéos. Leurs descriptions précisent les sources et les limites de réutilisation.
 
+## Rechercher un son dans le navigateur
+
+Le [moteur de recherche des sons](https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/) affiche, en anglais, toutes les entrées correspondantes et leurs exemples. Essayez la graphie `ou` ou un symbole de l’API. Le moteur utilise le même CSV que l’exemple de recherche en Python.
+
 ## Ressources publiques
 
 ### Tableau des 35 sons français

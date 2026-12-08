@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>French Sound Lookup by Spelling or IPA | Parle Open Teaching Resources</title>
+  <meta name="description" content="Look up French spellings such as ou and é, or exact IPA labels such as /ɛ̃/. Compare example words from a free, reusable 35-sound teaching chart.">
+  <link rel="canonical" href="https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./lookup.css">
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="../">Parle</a>
+    <a href="../atelier/" lang="fr">Fiches A1–A2</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>French sound lookup</h1>
+      <p>Find the sound rows that list a spelling, or look up an IPA symbol to see its spellings and example words.</p>
+    </div>
+    <div class="workbench">
+      <form id="sound-lookup" class="input-panel">
+        <fieldset>
+          <legend>Look up by</legend>
+          <div class="modes">
+            <label><input type="radio" name="mode" value="spelling" checked> Spelling</label>
+            <label><input type="radio" name="mode" value="ipa"> IPA symbol</label>
+          </div>
+        </fieldset>
+        <label for="query" class="query-label">Spelling or symbol</label>
+        <p id="input-help">Keep accents when typing a spelling. IPA symbols can be entered with or without slashes.</p>
+        <div class="actions query">
+          <input id="query" aria-describedby="input-help" type="text" value="ou" maxlength="32" autocomplete="off" autocapitalize="off" spellcheck="false">
+          <button class="primary" type="submit">Find sounds</button>
+        </div>
+        <div class="actions examples" aria-label="Example searches">
+          <button class="secondary" type="button" data-mode="spelling" data-query="o"><span lang="fr">o</span></button>
+          <button class="secondary" type="button" data-mode="spelling" data-query="é"><span lang="fr">é</span></button>
+          <button class="secondary" type="button" data-mode="ipa" data-query="/ɛ̃/">/ɛ̃/</button>
+        </div>
+        <p class="privacy">The lookup runs in your browser.</p>
+        <noscript><p>JavaScript is needed to search. You can still <a href="https://getparle.app/french-sound-chart/">read the full sound chart</a>.</p></noscript>
+      </form>
+      <section class="result-panel" aria-labelledby="result-heading">
+        <div class="result-header">
+          <h2 id="result-heading">Matching sounds</h2>
+          <p id="status" role="status"></p>
+        </div>
+        <ul class="sound-results" id="sound-results"></ul>
+      </section>
+    </div>
+    <section class="method" aria-labelledby="lesson-heading">
+      <h2 id="lesson-heading">Try the spelling <span lang="fr">ou</span></h2>
+      <p>Compare <span lang="fr">tout</span>, listed under /u/, with <span lang="fr">oui</span>, listed under /w/. The match tells you what the chart contains. To learn a new word’s complete pronunciation, check the word in context or use a recording.</p>
+      <p>Use the <a href="https://getparle.app/french-sound-chart/#reading-the-csv">original Parle sound chart and its CSV guide</a> or the <a href="../">IPA inventory comparator</a> to compare a whole list of symbols.</p>
+    </section>
+  </main>
+  <footer>Data from Parle / Tingnova Inc.’s 35-sound teaching chart. <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.</footer>
+  <script type="module" src="./lookup.mjs"></script>
+</body>
+</html>
