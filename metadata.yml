@@ -879,3 +879,40 @@
     - id: https://getparle.app/french-speaking-course/everyday-services/#mission_a1_everyday_services_4-dialogue
       name: "Dialogue Parle : prendre rendez-vous chez le réparateur de vélos"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/deja-envoye-pas-encore-a2.fr.md
+  name: "Déjà envoyé ou pas encore ?"
+  description: >-
+    Fiche de français langue étrangère A2 avec deux cartes de rôle,
+    une situation de transfert et un corrigé séparé. Les apprenants
+    distinguent un document prêt, un envoi effectué et un délai d’envoi
+    proposé. Source modifiable et PDF A4 prêt à imprimer.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A2
+    - interaction orale
+    - déjà et pas encore
+    - mise à jour professionnelle
+  hasPart:
+    - id: https://getparle.app/blog/french-work-progress-update/#work-progress-practice
+      name: "Pratique Parle : donner des nouvelles d’un rapport"
+      encodingFormat: text/html
+  encoding:
+    - id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/deja-envoye-pas-encore-a2.fr.pdf
+      name: Cartes de rôle et corrigé (PDF A4)
+      inLanguage: fr
+      encodingFormat: application/pdf
