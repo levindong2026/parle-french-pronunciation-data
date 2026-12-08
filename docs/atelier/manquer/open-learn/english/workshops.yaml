@@ -1,0 +1,8 @@
+workshops:
+  - folder: french-missed-train
+    code: fr-FR
+    title: "À la gare: three ways to use manquer"
+    description: "Read three station situations, choose what to say in French, then ask for another bus. A2 French with English guidance."
+    labels: ["Languages/French", "A2"]
+    color: "349 49% 94%"
+    primaryColor: "346 61% 35%"

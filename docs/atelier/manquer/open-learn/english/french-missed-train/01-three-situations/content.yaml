@@ -1,0 +1,47 @@
+number: 1
+title: "À la gare: missed a train, missing a detail"
+description: "Three choices, then a short role-play."
+sections:
+  - title: "Choose what you would say"
+    explanation: |
+      Read the situation and say your own French sentence before opening the choices. Then select the best match. Use the three clues: has the train already left, is information missing, or do you need more money?
+    examples:
+      - type: select
+        q: "Vous arrivez sur le quai après le départ du train pour Lille. Vous avez déjà votre billet. Que dites-vous à un ami ?"
+        options:
+          - text: "Il manque un billet pour Lille."
+            correct: false
+          - text: "J’ai manqué le train pour Lille."
+            correct: true
+          - text: "Le train pour Lille est annulé."
+            correct: false
+      - type: select
+        q: "Le panneau indique la destination et l’heure. Le numéro de voie n’est pas affiché. Que dites-vous ?"
+        options:
+          - text: "Il manque le numéro de voie."
+            correct: true
+          - text: "Il manque l’heure du départ."
+            correct: false
+          - text: "Le train a changé de voie."
+            correct: false
+      - type: select
+        q: "Votre billet coûte dix euros. Vous avez huit euros. Comment expliquez-vous la situation ?"
+        options:
+          - text: "Il me reste deux euros."
+            correct: false
+          - text: "J’ai deux euros de trop."
+            correct: false
+          - text: "Il me manque deux euros."
+            correct: true
+  - title: "Explain a new problem"
+    explanation: |
+      **J’ai manqué le train** means you didn’t catch it. In this situation, you arrived too late. **Il manque le numéro de voie** identifies what is missing from the board. **Il me manque deux euros** means you need two more euros. **Il me reste deux euros** means you have two euros left.
+
+      Now imagine that the last bus has already left. Say what happened and ask a staff member if you can take another bus to the station. Compare your reply with the example after you try.
+
+      [Continue with the French role-play on Parle](https://getparle.app/french-speaking-course/travel-disruptions/#mission_a2_travel_disruptions_1-roleplay) or [download the classroom H5P package](https://getparle.app/french-manquer-a2-v1.0.0.h5p).
+
+      Original fictional exercise by Parle / Tingnova Inc., with AI assistance. Lesson text is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+    examples:
+      - q: "Le dernier bus est parti. Expliquez le problème et demandez une autre solution pour aller à la gare."
+        a: "Excusez-moi, j’ai manqué le dernier bus. Est-ce qu’il y a un autre bus pour aller à la gare ?"
