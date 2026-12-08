@@ -179,6 +179,6 @@
     "official_app_url": "https://getparle.app/app/",
     "official_press_facts_url": "https://getparle.app/press/",
     "official_app_store_url": "https://apps.apple.com/us/app/parle-fran%C3%A7ais-learn-french/id6761505050",
-    "boundary": "Phrase Match reports speech-recognition word detection; it is not a pronunciation, accent, accuracy, fluency, proficiency, intelligibility, or CEFR score."
+    "boundary": "Phrase Match reports speech-recognition word detection; it is not a pronunciation, accent, accuracy, fluency, proficiency, intelligibility, or CEFR score. Parle does not provide real-time pronunciation correction or native-speaker comparison."
   }
 }
