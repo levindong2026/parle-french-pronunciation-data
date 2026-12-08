@@ -28,6 +28,8 @@ Pour identifier cette collection dans une citation, consultez la [fiche officiel
 
 [Au marché : confirmer un prix (A1)](https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-market-prices-a1-v1.0.0) — trois réponses à choisir pour lire un prix, confirmer le total et demander de répéter. Répliques en français et consignes en anglais. Le fichier H5P est téléchargeable.
 
+[Du marché à la caisse](worksheets/du-marche-a-la-caisse-a1.fr.md) — quinze minutes d’oral A1, deux cartes à distribuer séparément et un corrigé. Comparez des prix au kilo et par lot, vérifiez le total et répondez quand on vous demande si vous avez l’appoint. [Imprimer les trois pages A4](worksheets/du-marche-a-la-caisse-a1.fr.pdf).
+
 Le [comparateur d’inventaires phonétiques](https://levindong2026.github.io/parle-french-pronunciation-data/), en anglais, indique quels symboles de l’API ont une entrée distincte dans le tableau de 35 sons. La comparaison se fait dans le navigateur. Le code et le texte pédagogique dans `docs/` sont disponibles sous [CC BY 4.0](./LICENSE).
 
 [Votre première conversation : fiche à imprimer en binôme (PDF de novembre)](https://getparle.app/french-first-conversation-worksheet-2026-11.pdf) - quatre tâches pour débutants, un corrigé séparé et les quatre vidéos publiées. [Source modifiable anglais/français](french-first-conversation-worksheet.md). Modèles web gratuits ; CC BY 4.0.

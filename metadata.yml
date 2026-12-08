@@ -917,3 +917,41 @@
       name: Cartes de rôle et corrigé (PDF A4)
       inLanguage: fr
       encodingFormat: application/pdf
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/du-marche-a-la-caisse-a1.fr.md
+  name: "Du marché à la caisse"
+  description: >-
+    Activité orale FLE A1 de quinze minutes, avec deux cartes séparées,
+    un déroulé et un corrigé. Les apprenants commandent la bonne quantité,
+    comparent des prix au kilo ou par lot et répondent à une demande
+    d’appoint. Source modifiable et PDF A4.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A1
+    - interaction orale
+    - prix au kilo
+    - faire l’appoint
+  hasPart:
+    - id: https://getparle.app/french-speaking-course/food-shopping/#mission_a1_food_shopping_3-dialogue
+      name: "Dialogue Parle : Je voudrais payer"
+      encodingFormat: text/html
+  encoding:
+    - type: MediaObject
+      contentUrl: https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/refs/heads/main/worksheets/du-marche-a-la-caisse-a1.fr.pdf
+      name: Cartes du marché et corrigé (PDF A4)
+      inLanguage: fr
+      encodingFormat: application/pdf
