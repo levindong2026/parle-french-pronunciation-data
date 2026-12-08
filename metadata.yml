@@ -1093,3 +1093,49 @@
       encodingFormat: application/zip
       contentSize: "834176"
       sha256: 931ab4a5f5d8ff021572d05b0156d3c007f479498e73c5d6e28e210252a9ee5f
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/
+  name: French Sound Lookup by Spelling or IPA
+  description: >-
+    Open, browser-based lookup for introductory French in university and adult
+    language courses. Search 72 exact spelling keys or 35 IPA labels, compare
+    the matching example words, and use a 12-minute paired lab with answer
+    guidance. English interface with French examples. The tool reports chart
+    entries and does not predict complete pronunciations or record learners.
+  inLanguage: en
+  isAccessibleForFree: true
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/web_page
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - French as a foreign language
+    - French sound-spelling correspondence
+    - International Phonetic Alphabet
+    - phonetics and pronunciation
+  hasPart:
+    - id: https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/#classroom-task
+      name: A 12-minute lab for a beginner French class
+      inLanguage: en
+      encodingFormat: text/html
+    - id: https://getparle.app/french-sound-chart/#reading-the-csv
+      name: Parle sound chart and teaching CSV documentation
+      encodingFormat: text/html
+  encoding:
+    - type: MediaObject
+      contentUrl: https://github.com/levindong2026/parle-french-pronunciation-data/releases/download/french-sound-lookup-v1.0.0/parle-french-sound-lookup.html
+      name: French Sound Lookup offline edition 1.0.0
+      inLanguage: en
+      encodingFormat: text/html
+      contentSize: "21358"
+      sha256: 908853cad5a07d45b4b1e1ad3ef518229f4d0ed5d5b1e724751cc3c0bf79055b
