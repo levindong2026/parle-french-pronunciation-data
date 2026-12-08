@@ -52,6 +52,8 @@ Les éditions antérieures de [la fiche de conversation](french-first-conversati
 
 [Un brouillon ou la version finale ? (A2)](./worksheets/brouillon-ou-version-finale-a2.fr.md) — clarifier une consigne de travail en binôme, puis confirmer le destinataire et le moment de chaque envoi. Deux situations et un corrigé. CC BY 4.0.
 
+[Au restaurant, chacun paie sa commande ? (A2)](./worksheets/partager-ou-payer-separement-a2.fr.md) — demander l’addition, choisir une répartition et vérifier le montant à payer. Deux rôles, trois situations et un corrigé. CC BY 4.0.
+
 [Ouvrir la collection pédagogique officielle](https://getparle.app/ressources-pedagogiques-prononciation-francaise/?utm_source=github&utm_medium=referral&utm_campaign=worksheet_collection_20261009#collection) — téléchargement direct du PDF, fiche modifiable et références audio gratuites. Aucune installation de l'application n'est nécessaire.
 
 ## Essayer une commande au café avec des explications en anglais ou en espagnol
