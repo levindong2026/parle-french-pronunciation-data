@@ -129,6 +129,7 @@ Le [catalogue des leçons guidées de Parle](https://getparle.app/videos/#guided
 
 ### Prononciation et graphies
 
+- [Exécuter le carnet sur les graphies vocaliques dans Basthon](https://notebook.basthon.fr/?from=https%3A%2F%2Fraw.githubusercontent.com%2Flevindong2026%2Fparle-french-pronunciation-data%2F13d9fdc5bb9d236903f2e1dd87332c7249dc34c8%2Fexamples%2Ffrench-vowel-spellings-in-context.ipynb&aux=https%3A%2F%2Fraw.githubusercontent.com%2Flevindong2026%2Fparle-french-pronunciation-data%2F13d9fdc5bb9d236903f2e1dd87332c7249dc34c8%2Ffrench-sound-chart.csv&lang=en) — activité en anglais avec le tableau d’origine, sans installer Python. Comparez les sons associés à **o** et à **eu**, puis reprenez l’exercice de quatre minutes en classe.
 - [Le groupe GN en français, avec consignes en portugais du Brésil](./worksheets/gn-em-frances-a1.pt-BR.md) — fiche A1 de 12 minutes pour reconnaître /ɲ/, repérer une exception et interroger un partenaire sur sa préférence de voyage.
 
 | Objectif | Vidéo | Exercice web gratuit |
