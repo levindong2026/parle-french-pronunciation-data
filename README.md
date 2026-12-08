@@ -52,6 +52,8 @@ The earlier [first conversation PDF](french-first-conversation-worksheet.pdf) an
 
 [Use the official web resource collection](https://getparle.app/french-pronunciation-teaching-resources/?utm_source=github&utm_medium=referral&utm_campaign=worksheet_collection_20261009#resource-collection) — direct PDF download, editable worksheet and free audio references. No app installation is needed.
 
+[French A1 sandwich-order role cards](./worksheets/sandwich-aux-legumes-sans-fromage-a1.fr.md) — ask about ingredients, choose an available filling and confirm the order. Two separate role cards, a teacher key and a printable PDF. CC BY 4.0.
+
 ## Try a café order with English or Spanish explanations
 
 The server asks **« Sur place ou à emporter ? »**. Swap your coffee for apple juice, keep the cheese sandwich and take your order to the park. Say both replies in French before opening the explained model and acceptable alternatives.

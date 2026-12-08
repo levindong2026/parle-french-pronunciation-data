@@ -748,3 +748,38 @@
     - id: https://getparle.app/blog/french-restaurant-pronunciation/#3-ask-for-the-bill
       name: "Pratique complémentaire pour demander l’addition"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/sandwich-aux-legumes-sans-fromage-a1.fr.md
+  name: "Au poulet ou aux légumes ? Commander un sandwich en français"
+  description: >-
+    Jeu de rôle FLE A1 en binôme : vérifier un ingrédient,
+    choisir une option disponible et confirmer une commande.
+    Deux tours, deux cartes séparées, une variante de transfert
+    et un corrigé. Fiche modifiable et PDF sous licence CC BY 4.0.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A1
+    - interaction orale
+    - commander un sandwich
+    - vérifier les ingrédients
+  hasPart:
+    - id: https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/sandwich-aux-legumes-sans-fromage-a1.fr.pdf
+      name: "Cartes et corrigé à imprimer"
+      encodingFormat: application/pdf
+    - id: https://getparle.app/blog/french-restaurant-pronunciation/#1-choose-your-main-dish
+      name: "Échauffement audio : choisir un plat"
+      encodingFormat: text/html

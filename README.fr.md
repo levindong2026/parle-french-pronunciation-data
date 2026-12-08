@@ -56,6 +56,8 @@ Les éditions antérieures de [la fiche de conversation](french-first-conversati
 
 [Ouvrir la collection pédagogique officielle](https://getparle.app/ressources-pedagogiques-prononciation-francaise/?utm_source=github&utm_medium=referral&utm_campaign=worksheet_collection_20261009#collection) — téléchargement direct du PDF, fiche modifiable et références audio gratuites. Aucune installation de l'application n'est nécessaire.
 
+[Au poulet ou aux légumes ? (A1)](./worksheets/sandwich-aux-legumes-sans-fromage-a1.fr.md) — demander les ingrédients, choisir une garniture disponible et confirmer la commande. Deux cartes de jeu, un corrigé et un PDF à imprimer. CC BY 4.0.
+
 ## Essayer une commande au café avec des explications en anglais ou en espagnol
 
 Le serveur demande **« Sur place ou à emporter ? »**. Remplacez le café par un jus de pomme, gardez le sandwich au fromage dans votre commande et emportez le tout au parc. Donnez vos deux réponses en français avant d'ouvrir le modèle expliqué et les autres réponses possibles.
