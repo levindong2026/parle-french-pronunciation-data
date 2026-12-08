@@ -4,6 +4,8 @@ Fiche de conversation FLE A2. Durée : 10 minutes. Parle French Lab / Tingnova I
 
 **But.** Dire ce qui est prêt, ce qui a été envoyé et à quelle heure on pourra envoyer le reste.
 
+[Télécharger les cartes de rôle et le corrigé (PDF A4)](deja-envoye-pas-encore-a2.fr.pdf)
+
 ## Cartes à distribuer
 
 Travaillez à deux. Gardez votre carte cachée. Une personne pose les questions, l’autre donne les nouvelles. Comparez vos notes à la fin.

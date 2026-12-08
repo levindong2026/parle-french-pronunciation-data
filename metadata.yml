@@ -912,7 +912,8 @@
       name: "Pratique Parle : donner des nouvelles d’un rapport"
       encodingFormat: text/html
   encoding:
-    - id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/deja-envoye-pas-encore-a2.fr.pdf
+    - type: MediaObject
+      contentUrl: https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/7ae310fa5736a9a376b6cd44a9b0ae16b36bdde2/worksheets/deja-envoye-pas-encore-a2.fr.pdf
       name: Cartes de rôle et corrigé (PDF A4)
       inLanguage: fr
       encodingFormat: application/pdf
