@@ -815,3 +815,35 @@
     - id: https://getparle.app/blog/ask-for-clarification-at-work-in-french/#work-instruction-practice
       name: "Exercice complémentaire : clarifier une consigne de travail"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/huit-heures-huit-cartes-a1.fr.md
+  name: "Huit, huit cartes, huit heures : quand entendre le t ?"
+  description: >-
+    Fiche de prononciation FLE A1 pour distinguer la fin de huit
+    seul, devant une consonne et dans huit heures. Deux échanges
+    en binôme, un transfert à l’oral et un corrigé avec repères.
+    Consignes en français. Fiche modifiable sous licence CC BY 4.0.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A1
+    - prononciation de huit
+    - huit heures
+    - consonne finale
+  hasPart:
+    - id: https://getparle.app/resources/tableau-35-sons-francais/#semi-voyelles
+      name: "Tableau des semi-voyelles : le son [ɥ]"
+      encodingFormat: text/html
