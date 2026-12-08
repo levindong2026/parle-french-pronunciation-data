@@ -4,6 +4,8 @@ Activité de français A2, 8 à 10 minutes. À la fin, l’apprenant peut expliq
 
 **À préparer.** Téléchargez le fichier `French-Manquer-A2.h5p` dans la [publication versionnée](https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-manquer-a2-v1.0.0). Importez-le dans un environnement H5P qui accepte **Single Choice Set 1.11**. Vous pouvez aussi jouer les scènes ci-dessous sans logiciel. Le score de l’activité porte uniquement sur les trois choix écrits.
 
+**Sans import.** [Ouvrez les trois questions dans Digiquiz](https://ladigitale.dev/digiquiz/q/95ef18ae6995a1d6) ou récupérez le code d’intégration dans son menu de partage. Le jeu de rôle et son exemple de réponse restent dans ce guide.
+
 ## 1. Trois situations, trois réponses
 
 1. **Vous arrivez après le départ du train pour Lille. Vous avez votre billet.** Dites à un ami ce qui s’est passé.
