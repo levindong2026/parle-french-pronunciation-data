@@ -6,6 +6,8 @@
 
 [Fiches de français A1–A2](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/) — trouvez un PDF, un exercice web ou une fiche modifiable, puis essayez le déroulé A1 de 20 minutes.
 
+[Confirmer un changement de programme](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/confirmer-un-changement/) — séance A2 de 15 minutes avec cartes de rôle, transfert écrit et corrigé.
+
 [Le train change de voie](worksheets/changement-de-voie-a2.fr.md) : deux cartes FLE A2 pour confirmer la voie et l’heure d’un départ après une annonce. [Imprimer les cartes et le corrigé](worksheets/changement-de-voie-a2.fr.pdf).
 
 [Dernier métro ou bus de nuit ?](https://levindong2026.github.io/parle-french-pronunciation-data/dernier-metro/) Trois situations FLE A2 pour vérifier l’heure, demander un bus de nuit et confirmer le bon arrêt.

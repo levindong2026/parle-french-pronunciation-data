@@ -6,6 +6,8 @@
 
 [Classroom activities by level and format](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/) — seven open French resources and a 20-minute A1 lesson plan (interface in French).
 
+[Confirm a schedule change](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/confirmer-un-changement/) — a 15-minute A2 lesson in French, with partner roles, an individual message task and feedback.
+
 [A train changes platforms](worksheets/changement-de-voie-a2.fr.md): a French A2 pair activity about finding the right train and confirming an updated departure. [Printable role cards and teacher key](worksheets/changement-de-voie-a2.fr.pdf).
 
 [Last metro or night bus?](https://levindong2026.github.io/parle-french-pronunciation-data/dernier-metro/) Three A2 role-play situations with model replies. Verify the time, ask about a night bus, and confirm the correct stop.

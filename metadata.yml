@@ -783,3 +783,35 @@
     - id: https://getparle.app/blog/french-restaurant-pronunciation/#1-choose-your-main-dish
       name: "Échauffement audio : choisir un plat"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/confirmer-un-changement/
+  name: "Confirmer un changement de programme"
+  description: >-
+    Déroulé FLE A2 de quinze minutes. Un modèle, deux cartes en binôme
+    et un message individuel font travailler la confirmation du lieu
+    et de l’heure après un changement de programme. Le corrigé inclut
+    un modèle et des critères de vérification. Consignes en français.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A2
+    - interaction orale
+    - confirmer un changement
+    - heure et salle
+  hasPart:
+    - id: https://getparle.app/blog/ask-for-clarification-at-work-in-french/#work-instruction-practice
+      name: "Exercice complémentaire : clarifier une consigne de travail"
+      encodingFormat: text/html
