@@ -2,10 +2,12 @@ number: 1
 title: "À la gare: missed a train, missing a detail"
 description: "Three choices, then a short role-play."
 sections:
-  - title: "Choose what you would say"
+  - title: "The train has left"
     explanation: |
-      Read the situation and say your own French sentence before opening the choices. Then select the best match. Use the three clues: has the train already left, is information missing, or do you need more money?
+      Read the situation and say your own French sentence before choosing an answer. Then select the best match. Use the three clues: has the train already left, is information missing, or do you need more money?
     examples:
+      - q: "Vous arrivez sur le quai après le départ du train pour Lille. Vous avez déjà votre billet. Que dites-vous à un ami ?"
+        labels: ["Test"]
       - type: select
         q: "Vous arrivez sur le quai après le départ du train pour Lille. Vous avez déjà votre billet. Que dites-vous à un ami ?"
         options:
@@ -15,6 +17,10 @@ sections:
             correct: true
           - text: "Le train pour Lille est annulé."
             correct: false
+  - title: "The departure board"
+    examples:
+      - q: "Le panneau indique la destination et l’heure. Le numéro de voie n’est pas affiché. Que dites-vous ?"
+        labels: ["Test"]
       - type: select
         q: "Le panneau indique la destination et l’heure. Le numéro de voie n’est pas affiché. Que dites-vous ?"
         options:
@@ -24,6 +30,10 @@ sections:
             correct: false
           - text: "Le train a changé de voie."
             correct: false
+  - title: "Paying for a ticket"
+    examples:
+      - q: "Votre billet coûte dix euros. Vous avez huit euros. Comment expliquez-vous la situation ?"
+        labels: ["Test"]
       - type: select
         q: "Votre billet coûte dix euros. Vous avez huit euros. Comment expliquez-vous la situation ?"
         options:
