@@ -4,7 +4,7 @@
 
 [Did the workshop move rooms or change time?](worksheets/atelier-salle-ou-heure-a2.fr.md) — an editable A2 information-gap activity in French. Two pairs of cards and a short written follow-up practise confirming which details changed.
 
-[Classroom activities by level and format](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/) — seven open French resources and a 20-minute A1 lesson plan (interface in French).
+[Classroom activities by level and format](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/) — open French resources by level, format and instruction language, with a 20-minute A1 lesson plan (interface in French).
 
 [Confirm a schedule change](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/confirmer-un-changement/) — a 15-minute A2 lesson in French, with partner roles, an individual message task and feedback.
 
