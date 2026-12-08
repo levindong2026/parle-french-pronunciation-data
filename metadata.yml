@@ -684,3 +684,35 @@
     - id: https://getparle.app/blog/ask-for-clarification-at-work-in-french/#work-instruction-practice
       name: "Pratique complémentaire : demander une clarification au travail"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/brouillon-ou-version-finale-a2.fr.md
+  name: "Un brouillon ou la version finale ?"
+  description: >-
+    Jeu de rôle FLE A2 de 12 minutes. Deux partenaires clarifient une
+    consigne de travail et confirment le destinataire et le moment de
+    chaque envoi. Deux situations, un message de confirmation et un
+    corrigé. Fiche écrite modifiable sous licence CC BY 4.0.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A2
+    - français professionnel
+    - clarification de consignes
+    - brouillon et version finale
+  hasPart:
+    - id: https://getparle.app/french-speaking-course/workplace/#mission_a2_workplace_1-dialogue
+      name: "Échauffement audio : faire le point sur un rapport"
+      encodingFormat: text/html

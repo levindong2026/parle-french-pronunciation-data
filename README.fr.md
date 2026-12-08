@@ -50,6 +50,8 @@ Les éditions antérieures de [la fiche de conversation](french-first-conversati
 
 [Les transports à Montréal : concevoir et vérifier une activité A1 en binôme](./worksheets/montreal-transit-a1-design-notes.md) — lecture et expression orale en 12 minutes, cartes à découper et corrigé séparé. Notes techniques et consignes en anglais.
 
+[Un brouillon ou la version finale ? (A2)](./worksheets/brouillon-ou-version-finale-a2.fr.md) — clarifier une consigne de travail en binôme, puis confirmer le destinataire et le moment de chaque envoi. Deux situations et un corrigé. CC BY 4.0.
+
 [Ouvrir la collection pédagogique officielle](https://getparle.app/ressources-pedagogiques-prononciation-francaise/?utm_source=github&utm_medium=referral&utm_campaign=worksheet_collection_20261009#collection) — téléchargement direct du PDF, fiche modifiable et références audio gratuites. Aucune installation de l'application n'est nécessaire.
 
 ## Essayer une commande au café avec des explications en anglais ou en espagnol
