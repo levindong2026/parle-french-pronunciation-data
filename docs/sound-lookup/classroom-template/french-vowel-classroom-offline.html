@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>French Vowel Classroom Starter | Parle French Lab</title>
+  <meta name="description" content="Look up French spellings such as ou and é, or exact IPA labels such as /ɛ̃/. Compare example words from a free, reusable 35-sound teaching chart.">
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #232044;
+  --quiet: #55546c;
+  --paper: #f2f0fa;
+  --sheet: #fff;
+  --line: #ccc7df;
+  --action: #ad2440;
+  font: 100%/1.55 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #88223a; text-underline-offset: .2em; }
+button, textarea { font: inherit; }
+button, summary { cursor: pointer; }
+:focus-visible { outline: 3px solid #5232b8; outline-offset: 3px; }
+.masthead, main, footer { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+.masthead { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-block: 1.2rem; border-bottom: 1px solid var(--line); }
+.wordmark { color: var(--action); font: bold 1.65rem/1 Georgia, serif; }
+.masthead a, footer { font-size: .92rem; }
+.intro { padding-block: clamp(2rem, 6vw, 4.25rem) 1.6rem; }
+h1, h2, h3, p, ul { margin: 0; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; }
+h1 { max-width: 14ch; font-size: clamp(2.55rem, 7.1vw, 5.4rem); line-height: .99; letter-spacing: -.045em; }
+.intro p { margin-top: 1.15rem; max-width: 55ch; font-size: 1.15rem; }
+.workbench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1px; border: 1px solid var(--line); border-radius: 1rem; overflow: clip; background: var(--line); }
+.input-panel, .result-panel { min-width: 0; padding: clamp(1rem, 3.4vw, 2.3rem); background: var(--sheet); }
+.input-panel label { display: block; font-size: 1.18rem; font-weight: 720; }
+#input-help, .privacy, #status { color: var(--quiet); font-size: .94rem; }
+#input-help { margin-top: .3rem; max-width: 44ch; }
+textarea { display: block; margin: .9rem 0; padding: .85rem; width: 100%; min-height: 8rem; resize: vertical; color: var(--ink); border: 1px solid #9a91b5; border-radius: .55rem; background: #fbfaff; font: 1.35rem/1.5 Georgia, 'Times New Roman', serif; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+.actions[hidden] { display: none; }
+.actions button { min-height: 2.75rem; padding: .48rem 1rem; border: 1px solid transparent; border-radius: .5rem; font-weight: 650; }
+.actions .primary { background: var(--action); color: white; }
+.actions .primary:hover { background: #8b1d33; }
+.actions .secondary { color: var(--ink); background: var(--paper); border-color: var(--line); }
+.actions .secondary:hover { background: #e5e0f7; }
+.privacy { margin-top: .9rem; }
+.result-header { margin-bottom: 1.05rem; }
+.result-header h2, .method h2 { font-size: 1.65rem; line-height: 1.15; }
+#status { margin-top: .24rem; }
+.match-group { padding-block: .7rem; border-top: 1px solid var(--line); }
+.match-group h3 { font-size: 1rem; }
+.match-group ul, .chart-only { list-style: none; padding: 0; }
+#matches li { display: flex; align-items: baseline; gap: .8rem; padding-block: .22rem; }
+#matches .symbol { flex: 0 0 2.45rem; }
+.symbol { color: #693285; font: 1.3rem/1.45 Georgia, 'Times New Roman', serif; overflow-wrap: anywhere; }
+#unlisted, .chart-only { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .4rem; }
+#unlisted:empty { margin-top: 0; }
+#unlisted li, .chart-only li { max-width: 100%; padding: .13rem .68rem; background: var(--paper); border-radius: .4rem; overflow-wrap: anywhere; }
+#unlisted li { color: var(--ink); }
+.result-panel details { border-top: 1px solid var(--line); padding-top: .6rem; }
+.result-panel summary { width: fit-content; padding: .25rem 0; }
+.method { max-width: 71ch; padding-block: 2rem; }
+.method p { margin-top: .7rem; }
+.attribution { padding-block-start: 0; }
+.attribution details { margin-top: 1rem; }
+.attribution summary { width: fit-content; padding-block: .4rem; color: var(--action); font-weight: 650; }
+.attribution label { display: block; margin-top: .7rem; font-weight: 650; }
+.attribution textarea { min-height: 6rem; font: 1rem/1.45 system-ui, sans-serif; }
+.attribution .actions p { margin: 0; color: var(--quiet); }
+footer { border-top: 1px solid var(--line); padding-block: 1.2rem 2rem; color: var(--quiet); }
+@media (max-width: 48rem) {
+  .workbench { grid-template-columns: 1fr; }
+  .intro p { font-size: 1rem; }
+}
+@media print {
+  :root { background: white; color: black; }
+  .actions, .privacy { display: none; }
+  .workbench { overflow: visible; }
+  .intro { padding-top: 1rem; }
+}
+.intro h1 { max-width: 20ch; }
+fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+legend, .query-label { color: var(--ink); font-weight: 730; }
+.modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.35rem;
+  margin-block: .3rem 1.05rem;
+}
+.modes label {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: .5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.modes input { accent-color: var(--action); }
+.query { display: grid; grid-template-columns: minmax(0, 1fr) auto; margin-block: .75rem; }
+#query {
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: .4rem .65rem;
+  border: 1px solid #9a91b5;
+  border-radius: .5rem;
+  color: var(--ink);
+  background: #fbfaff;
+  font: inherit;
+  font-size: 1.15rem;
+}
+.examples .secondary { min-width: 3rem; padding-inline: .65rem; }
+.sound-results { padding: 0; list-style: none; }
+.sound-result {
+  display: grid;
+  grid-template-columns: minmax(3.6rem, auto) minmax(0, 1fr);
+  align-items: start;
+  gap: .75rem 1rem;
+  padding-block: .85rem;
+  border-top: 1px solid var(--line);
+}
+.sound-result .symbol { font-size: 1.65rem; line-height: 1.1; }
+.sound-category { display: block; margin-top: .2rem; color: var(--quiet); font: .85rem/1.3 system-ui, sans-serif; }
+.sound-result p + p { margin-top: .25rem; }
+.sound-result p { overflow-wrap: anywhere; }
+@media (max-width: 24rem) {
+  .query { grid-template-columns: 1fr; }
+}
+
+.intro { padding-block-start: clamp(1.5rem, 5vw, 3rem); }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="https://levindong2026.github.io/parle-french-pronunciation-data/" target="_blank" rel="noopener">Parle</a>
+    <a href="https://levindong2026.github.io/parle-french-pronunciation-data/atelier/" target="_blank" rel="noopener" lang="fr">Fiches A1–A2</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Can the letter <span lang="fr">o</span> represent two sounds?</h1>
+      <p>A1 French · About five minutes · Offline classroom edition</p>
+    </div>
+    <section class="method" aria-labelledby="predict">
+      <h2 id="predict">Predict</h2>
+  <p>Underline <strong>o</strong> in each word. Before looking it up, decide whether you expect the same vowel in both.</p>
+      <p>Say <span lang="fr">vélo</span> and <span lang="fr">porte</span> aloud, then choose <strong>o</strong> in the lookup. Find one word in each result.</p>
+    </section>
+    <div class="workbench">
+      <form id="sound-lookup" class="input-panel">
+        <fieldset>
+          <legend>Look up by</legend>
+          <div class="modes">
+            <label><input type="radio" name="mode" value="spelling" checked> Spelling</label>
+            <label><input type="radio" name="mode" value="ipa"> IPA symbol</label>
+          </div>
+        </fieldset>
+        <label for="query" class="query-label">Spelling or symbol</label>
+        <p id="input-help">Keep accents when typing a spelling. IPA symbols can be entered with or without slashes.</p>
+        <div class="actions query">
+          <input id="query" aria-describedby="input-help" type="text" value="" maxlength="32" autocomplete="off" autocapitalize="off" spellcheck="false">
+          <button class="primary" type="submit">Find sounds</button>
+        </div>
+        <div class="actions examples" aria-label="Example searches">
+          <button class="secondary" type="button" data-mode="spelling" data-query="o"><span lang="fr">o</span></button>
+          <button class="secondary" type="button" data-mode="spelling" data-query="é"><span lang="fr">é</span></button>
+          <button class="secondary" type="button" data-mode="ipa" data-query="/ɛ̃/">/ɛ̃/</button>
+        </div>
+        <p class="privacy">The lookup runs in your browser.</p>
+        <noscript><p>JavaScript is needed to search. You can still <a href="https://getparle.app/french-sound-chart/" target="_blank" rel="noopener">read the full sound chart</a>.</p></noscript>
+      </form>
+      <section class="result-panel" aria-labelledby="result-heading">
+        <div class="result-header">
+          <h2 id="result-heading">Matching sounds</h2>
+          <p id="status" role="status"></p>
+        </div>
+        <ul class="sound-results" id="sound-results"></ul>
+      </section>
+    </div>
+    <section class="method" aria-labelledby="use">
+      <h2 id="use">Use one word in a question</h2>
+  <p>Your partner is looking for a bike or a door. Choose one object and ask where it is. Trade roles and choose the other word.</p>
+  <details>
+    <summary>Check the chart answers and sample questions</summary>
+    <p>The <strong>/o/</strong> row includes <span lang="fr">vélo</span>, and the <strong>/ɔ/</strong> row includes <span lang="fr">porte</span>. These are the chart’s reference examples. A single letter does not determine the vowel in every word.</p>
+    <p><span lang="fr">Où est le vélo&nbsp;?</span> asks where the bike is. <span lang="fr">Où est la porte&nbsp;?</span> asks where the door is.</p>
+  </details>
+      <p>The activity and lookup work offline. When you have internet, compare the two vowels on the <a href="https://getparle.app/french-sound-chart/">Parle chart with reference audio</a>.</p>
+    </section>
+  </main>
+  <footer>Data from Parle / Tingnova Inc.’s 35-sound teaching chart. <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a>.</footer>
+  <script type="module">
+function parseLabels(input) {
+  const labels = input.split(/[\s,;|]+/u).filter(Boolean).map((token) => {
+    const paired = (token.startsWith('/') && token.endsWith('/')) ||
+      (token.startsWith('[') && token.endsWith(']'));
+    return (paired ? token.slice(1, -1) : token).normalize('NFC');
+  });
+  return [...new Set(labels.filter(Boolean))];
+}
+
+function compareLabels(labels, chart) {
+  const byLabel = new Map(chart.map((row) => [row.label, row]));
+  const requested = new Set(labels);
+  return {
+    matches: labels.filter((label) => byLabel.has(label)).map((label) => byLabel.get(label)),
+    unlisted: labels.filter((label) => !byLabel.has(label)),
+    other: chart.filter((row) => !requested.has(row.label)),
+  };
+}
+
+// Generated by examples/build_sound_lookup.py. Teaching data: CC BY 4.0.
+const sounds = [
+  {
+    "ipa": "/a/",
+    "category": "vowels",
+    "spellings": [
+      "a",
+      "à",
+      "â"
+    ],
+    "examples": [
+      "chat",
+      "là",
+      "pâte"
+    ]
+  },
+  {
+    "ipa": "/e/",
+    "category": "vowels",
+    "spellings": [
+      "é",
+      "er",
+      "ez"
+    ],
+    "examples": [
+      "été",
+      "parler",
+      "chez"
+    ]
+  },
+  {
+    "ipa": "/ɛ/",
+    "category": "vowels",
+    "spellings": [
+      "è",
+      "ê",
+      "ai"
+    ],
+    "examples": [
+      "mère",
+      "être",
+      "lait"
+    ]
+  },
+  {
+    "ipa": "/i/",
+    "category": "vowels",
+    "spellings": [
+      "i",
+      "î",
+      "y"
+    ],
+    "examples": [
+      "lit",
+      "île",
+      "style"
+    ]
+  },
+  {
+    "ipa": "/o/",
+    "category": "vowels",
+    "spellings": [
+      "o",
+      "ô",
+      "au"
+    ],
+    "examples": [
+      "vélo",
+      "hôtel",
+      "beau"
+    ]
+  },
+  {
+    "ipa": "/ɔ/",
+    "category": "vowels",
+    "spellings": [
+      "o"
+    ],
+    "examples": [
+      "porte",
+      "bonne",
+      "homme"
+    ]
+  },
+  {
+    "ipa": "/u/",
+    "category": "vowels",
+    "spellings": [
+      "ou",
+      "où",
+      "oû"
+    ],
+    "examples": [
+      "tout",
+      "où",
+      "goût"
+    ]
+  },
+  {
+    "ipa": "/y/",
+    "category": "vowels",
+    "spellings": [
+      "u",
+      "û"
+    ],
+    "examples": [
+      "lune",
+      "sûr",
+      "rue"
+    ]
+  },
+  {
+    "ipa": "/ø/",
+    "category": "vowels",
+    "spellings": [
+      "eu",
+      "œu"
+    ],
+    "examples": [
+      "feu",
+      "vœu",
+      "deux"
+    ]
+  },
+  {
+    "ipa": "/œ/",
+    "category": "vowels",
+    "spellings": [
+      "eu",
+      "œu"
+    ],
+    "examples": [
+      "peur",
+      "cœur",
+      "jeune"
+    ]
+  },
+  {
+    "ipa": "/ə/",
+    "category": "vowels",
+    "spellings": [
+      "e"
+    ],
+    "examples": [
+      "le",
+      "petit",
+      "demain"
+    ]
+  },
+  {
+    "ipa": "/ɑ̃/",
+    "category": "vowels",
+    "spellings": [
+      "an",
+      "am",
+      "en"
+    ],
+    "examples": [
+      "enfant",
+      "champagne",
+      "vent"
+    ]
+  },
+  {
+    "ipa": "/ɔ̃/",
+    "category": "vowels",
+    "spellings": [
+      "on",
+      "om",
+      "ont"
+    ],
+    "examples": [
+      "bon",
+      "tomber",
+      "ont"
+    ]
+  },
+  {
+    "ipa": "/ɛ̃/",
+    "category": "vowels",
+    "spellings": [
+      "in",
+      "im",
+      "ain"
+    ],
+    "examples": [
+      "vin",
+      "simple",
+      "pain"
+    ]
+  },
+  {
+    "ipa": "/j/",
+    "category": "semi-vowels",
+    "spellings": [
+      "i",
+      "y",
+      "ill"
+    ],
+    "examples": [
+      "piano",
+      "payer",
+      "fille"
+    ]
+  },
+  {
+    "ipa": "/w/",
+    "category": "semi-vowels",
+    "spellings": [
+      "ou",
+      "oi",
+      "w"
+    ],
+    "examples": [
+      "oui",
+      "roi",
+      "week-end"
+    ]
+  },
+  {
+    "ipa": "/ɥ/",
+    "category": "semi-vowels",
+    "spellings": [
+      "ui"
+    ],
+    "examples": [
+      "lui",
+      "nuit",
+      "puis"
+    ]
+  },
+  {
+    "ipa": "/p/",
+    "category": "consonants",
+    "spellings": [
+      "p",
+      "pp"
+    ],
+    "examples": [
+      "papa",
+      "nappe",
+      "pont"
+    ]
+  },
+  {
+    "ipa": "/b/",
+    "category": "consonants",
+    "spellings": [
+      "b",
+      "bb"
+    ],
+    "examples": [
+      "bateau",
+      "abbaye",
+      "robe"
+    ]
+  },
+  {
+    "ipa": "/t/",
+    "category": "consonants",
+    "spellings": [
+      "t",
+      "tt",
+      "th"
+    ],
+    "examples": [
+      "table",
+      "cette",
+      "thé"
+    ]
+  },
+  {
+    "ipa": "/d/",
+    "category": "consonants",
+    "spellings": [
+      "d",
+      "dd"
+    ],
+    "examples": [
+      "date",
+      "addition",
+      "deux"
+    ]
+  },
+  {
+    "ipa": "/k/",
+    "category": "consonants",
+    "spellings": [
+      "c",
+      "k",
+      "qu"
+    ],
+    "examples": [
+      "café",
+      "kilo",
+      "queue"
+    ]
+  },
+  {
+    "ipa": "/ɡ/",
+    "category": "consonants",
+    "spellings": [
+      "g",
+      "gu"
+    ],
+    "examples": [
+      "gare",
+      "guerre",
+      "bague"
+    ]
+  },
+  {
+    "ipa": "/f/",
+    "category": "consonants",
+    "spellings": [
+      "f",
+      "ff",
+      "ph"
+    ],
+    "examples": [
+      "feu",
+      "effet",
+      "photo"
+    ]
+  },
+  {
+    "ipa": "/v/",
+    "category": "consonants",
+    "spellings": [
+      "v",
+      "w"
+    ],
+    "examples": [
+      "vie",
+      "wagon",
+      "vert"
+    ]
+  },
+  {
+    "ipa": "/s/",
+    "category": "consonants",
+    "spellings": [
+      "s",
+      "c",
+      "ç"
+    ],
+    "examples": [
+      "sac",
+      "ceci",
+      "garçon"
+    ]
+  },
+  {
+    "ipa": "/z/",
+    "category": "consonants",
+    "spellings": [
+      "z",
+      "s",
+      "x"
+    ],
+    "examples": [
+      "zéro",
+      "rose",
+      "deuxième"
+    ]
+  },
+  {
+    "ipa": "/ʃ/",
+    "category": "consonants",
+    "spellings": [
+      "ch",
+      "sch"
+    ],
+    "examples": [
+      "chat",
+      "cher",
+      "schéma"
+    ]
+  },
+  {
+    "ipa": "/ʒ/",
+    "category": "consonants",
+    "spellings": [
+      "j",
+      "g",
+      "ge"
+    ],
+    "examples": [
+      "je",
+      "gentil",
+      "rouge"
+    ]
+  },
+  {
+    "ipa": "/m/",
+    "category": "consonants",
+    "spellings": [
+      "m",
+      "mm"
+    ],
+    "examples": [
+      "maman",
+      "femme",
+      "merci"
+    ]
+  },
+  {
+    "ipa": "/n/",
+    "category": "consonants",
+    "spellings": [
+      "n",
+      "nn"
+    ],
+    "examples": [
+      "nous",
+      "anneau",
+      "nez"
+    ]
+  },
+  {
+    "ipa": "/ɲ/",
+    "category": "consonants",
+    "spellings": [
+      "gn"
+    ],
+    "examples": [
+      "montagne",
+      "signe",
+      "ligne"
+    ]
+  },
+  {
+    "ipa": "/ŋ/",
+    "category": "consonants",
+    "spellings": [
+      "ng"
+    ],
+    "examples": [
+      "parking",
+      "camping",
+      "shopping"
+    ]
+  },
+  {
+    "ipa": "/l/",
+    "category": "consonants",
+    "spellings": [
+      "l",
+      "ll"
+    ],
+    "examples": [
+      "lire",
+      "belle",
+      "la"
+    ]
+  },
+  {
+    "ipa": "/ʁ/",
+    "category": "consonants",
+    "spellings": [
+      "r",
+      "rr"
+    ],
+    "examples": [
+      "rouge",
+      "terre",
+      "Paris"
+    ]
+  }
+];
+const bySpelling = {
+  "a": [
+    "/a/"
+  ],
+  "à": [
+    "/a/"
+  ],
+  "â": [
+    "/a/"
+  ],
+  "é": [
+    "/e/"
+  ],
+  "er": [
+    "/e/"
+  ],
+  "ez": [
+    "/e/"
+  ],
+  "è": [
+    "/ɛ/"
+  ],
+  "ê": [
+    "/ɛ/"
+  ],
+  "ai": [
+    "/ɛ/"
+  ],
+  "i": [
+    "/i/",
+    "/j/"
+  ],
+  "î": [
+    "/i/"
+  ],
+  "y": [
+    "/i/",
+    "/j/"
+  ],
+  "o": [
+    "/o/",
+    "/ɔ/"
+  ],
+  "ô": [
+    "/o/"
+  ],
+  "au": [
+    "/o/"
+  ],
+  "ou": [
+    "/u/",
+    "/w/"
+  ],
+  "où": [
+    "/u/"
+  ],
+  "oû": [
+    "/u/"
+  ],
+  "u": [
+    "/y/"
+  ],
+  "û": [
+    "/y/"
+  ],
+  "eu": [
+    "/ø/",
+    "/œ/"
+  ],
+  "œu": [
+    "/ø/",
+    "/œ/"
+  ],
+  "e": [
+    "/ə/"
+  ],
+  "an": [
+    "/ɑ̃/"
+  ],
+  "am": [
+    "/ɑ̃/"
+  ],
+  "en": [
+    "/ɑ̃/"
+  ],
+  "on": [
+    "/ɔ̃/"
+  ],
+  "om": [
+    "/ɔ̃/"
+  ],
+  "ont": [
+    "/ɔ̃/"
+  ],
+  "in": [
+    "/ɛ̃/"
+  ],
+  "im": [
+    "/ɛ̃/"
+  ],
+  "ain": [
+    "/ɛ̃/"
+  ],
+  "ill": [
+    "/j/"
+  ],
+  "oi": [
+    "/w/"
+  ],
+  "w": [
+    "/w/",
+    "/v/"
+  ],
+  "ui": [
+    "/ɥ/"
+  ],
+  "p": [
+    "/p/"
+  ],
+  "pp": [
+    "/p/"
+  ],
+  "b": [
+    "/b/"
+  ],
+  "bb": [
+    "/b/"
+  ],
+  "t": [
+    "/t/"
+  ],
+  "tt": [
+    "/t/"
+  ],
+  "th": [
+    "/t/"
+  ],
+  "d": [
+    "/d/"
+  ],
+  "dd": [
+    "/d/"
+  ],
+  "c": [
+    "/k/",
+    "/s/"
+  ],
+  "k": [
+    "/k/"
+  ],
+  "qu": [
+    "/k/"
+  ],
+  "g": [
+    "/ɡ/",
+    "/ʒ/"
+  ],
+  "gu": [
+    "/ɡ/"
+  ],
+  "f": [
+    "/f/"
+  ],
+  "ff": [
+    "/f/"
+  ],
+  "ph": [
+    "/f/"
+  ],
+  "v": [
+    "/v/"
+  ],
+  "s": [
+    "/s/",
+    "/z/"
+  ],
+  "ç": [
+    "/s/"
+  ],
+  "z": [
+    "/z/"
+  ],
+  "x": [
+    "/z/"
+  ],
+  "ch": [
+    "/ʃ/"
+  ],
+  "sch": [
+    "/ʃ/"
+  ],
+  "j": [
+    "/ʒ/"
+  ],
+  "ge": [
+    "/ʒ/"
+  ],
+  "m": [
+    "/m/"
+  ],
+  "mm": [
+    "/m/"
+  ],
+  "n": [
+    "/n/"
+  ],
+  "nn": [
+    "/n/"
+  ],
+  "gn": [
+    "/ɲ/"
+  ],
+  "ng": [
+    "/ŋ/"
+  ],
+  "l": [
+    "/l/"
+  ],
+  "ll": [
+    "/l/"
+  ],
+  "r": [
+    "/ʁ/"
+  ],
+  "rr": [
+    "/ʁ/"
+  ]
+};
+
+
+const byIpa = new Map(sounds.map((sound) => [sound.ipa, sound]));
+const spellingMap = new Map(Object.entries(bySpelling));
+const categories = new Map([['vowels', 'Vowel'], ['semi-vowels', 'Semivowel'], ['consonants', 'Consonant']]);
+
+function findSounds(mode, query) {
+  if (mode === 'spelling') {
+    const key = query.trim().toLowerCase().normalize('NFC');
+    return (spellingMap.get(key) ?? []).map((label) => byIpa.get(label));
+  }
+
+  const labels = parseLabels(query);
+  if (labels.length !== 1 || !byIpa.has('/' + labels[0] + '/')) return [];
+  return [byIpa.get('/' + labels[0] + '/')];
+}
+
+function renderSound(sound) {
+  const item = document.createElement('li');
+  item.className = 'sound-result';
+
+  const symbol = document.createElement('div');
+  const label = document.createElement('span');
+  label.className = 'symbol';
+  label.textContent = sound.ipa;
+  const category = document.createElement('span');
+  category.className = 'sound-category';
+  category.textContent = categories.get(sound.category);
+  symbol.append(label, category);
+
+  const details = document.createElement('div');
+  for (const [labelText, values] of [['Spellings', sound.spellings], ['Examples', sound.examples]]) {
+    const line = document.createElement('p');
+    const caption = document.createElement('strong');
+    caption.textContent = labelText + ' ';
+    const text = document.createElement('span');
+    text.lang = 'fr';
+    text.textContent = values.join(', ');
+    line.append(caption, text);
+    details.append(line);
+  }
+  item.append(symbol, details);
+  return item;
+}
+
+if (typeof document !== 'undefined') {
+  const form = document.querySelector('#sound-lookup');
+  const query = document.querySelector('#query');
+  const status = document.querySelector('#status');
+  const results = document.querySelector('#sound-results');
+
+  function showMatches() {
+    const mode = form.elements.mode.value;
+    const term = query.value.trim();
+    const matches = findSounds(mode, term);
+    results.replaceChildren(...matches.map(renderSound));
+    if (!term) {
+      status.textContent = 'Enter one spelling or IPA symbol.';
+    } else if (matches.length === 0) {
+      status.textContent = 'No exact match in this chart. Check the spelling or try an example.';
+    } else {
+      const rows = matches.length === 1 ? 'row' : 'rows';
+      status.textContent = matches.length + ' chart ' + rows + ' for “' + term + '”.';
+    }
+  }
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    showMatches();
+  });
+  for (const button of form.querySelectorAll('[data-query]')) {
+    button.addEventListener('click', () => {
+      form.elements.mode.value = button.dataset.mode;
+      query.value = button.dataset.query;
+      showMatches();
+    });
+  }
+  showMatches();
+}
+</script>
+</body>
+</html>
