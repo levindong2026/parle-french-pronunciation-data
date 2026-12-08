@@ -36,6 +36,8 @@ Le [comparateur d’inventaires phonétiques](https://levindong2026.github.io/pa
 
 [Tu primera conversación en francés](worksheets/primera-conversacion-frances-es.md) propose les quatre activités en espagnol, avec une fiche à imprimer et un corrigé séparé.
 
+[Pied, bois, huile : trois semi-voyelles](worksheets/semivocales-francesas-a1.es.md) — fiche A1 en espagnol pour classer trois nouveaux mots et réemployer les sons dans de courtes répliques. CC BY 4.0.
+
 [Fiche é /e/ et è /ɛ/ à imprimer (PDF de novembre, deux pages)](https://getparle.app/french-e-open-closed-worksheet-2026-11.pdf) - fiche élève et corrigé séparé, avec QR vers les références audio web gratuites. Source modifiable ci-dessous ; CC BY 4.0.
 
 Les éditions antérieures de [la fiche de conversation](french-first-conversation-worksheet.pdf) et de [la fiche é / è](french-e-open-closed-worksheet.pdf) restent disponibles dans les archives.

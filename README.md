@@ -36,6 +36,8 @@ Try the [French IPA inventory comparator](https://levindong2026.github.io/parle-
 
 [Tu primera conversación en francés](worksheets/primera-conversacion-frances-es.md) is the Spanish adaptation. Read the four prompts online or download the printable with a separate Spanish answer key.
 
+[Pied, bois, huile: tres semivocales del francés](worksheets/semivocales-francesas-a1.es.md) — an A1 pronunciation worksheet in Spanish with three model sounds, a new-word classification task and a short speaking application. CC BY 4.0.
+
 [Printable two-page é /e/ and è /ɛ/ worksheet (November PDF)](https://getparle.app/french-e-open-closed-worksheet-2026-11.pdf) - separate learner and answer pages, with QR access to the free web audio. Editable source below; CC BY 4.0.
 
 The earlier [first conversation PDF](french-first-conversation-worksheet.pdf) and [é / è PDF](french-e-open-closed-worksheet.pdf) remain available as archived editions.

@@ -955,3 +955,35 @@
       name: Cartes du marché et corrigé (PDF A4)
       inLanguage: fr
       encodingFormat: application/pdf
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/semivocales-francesas-a1.es.md
+  name: "Pied, bois, huile: tres semivocales del francés"
+  description: >-
+    Ficha A1 con explicaciones en español para distinguir [j], [w] y [ɥ]
+    en tres palabras nuevas, justificar la clasificación y practicar tres
+    turnos breves. Incluye pistas de articulación, dos respuestas desplegables
+    y un modelo escrito para el trabajo en parejas.
+  inLanguage: es
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - francés lengua extranjera
+    - francés A1
+    - semivocales francesas
+    - fonética francesa
+    - hispanohablantes
+  hasPart:
+    - id: https://getparle.app/resources/tableau-35-sons-francais/#semi-voyelles
+      name: "Cuadro de referencia de las tres semivocales del francés"
+      encodingFormat: text/html
