@@ -129,6 +129,8 @@ Le [catalogue des leçons guidées de Parle](https://getparle.app/videos/#guided
 
 ### Prononciation et graphies
 
+- [Le groupe GN en français, avec consignes en portugais du Brésil](./worksheets/gn-em-frances-a1.pt-BR.md) — fiche A1 de 12 minutes pour reconnaître /ɲ/, repérer une exception et interroger un partenaire sur sa préférence de voyage.
+
 | Objectif | Vidéo | Exercice web gratuit |
 | --- | --- | --- |
 | U /y/ et OU /u/ | [Voir la leçon](https://www.youtube.com/watch?v=hT_m6c4-ACw) | [Ouvrir l’exercice associé](https://getparle.app/blog/french-u-vs-ou-pronunciation/?utm_source=github&utm_medium=referral&utm_campaign=video_library_20261010) |

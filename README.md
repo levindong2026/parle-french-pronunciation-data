@@ -129,6 +129,8 @@ Find more conversations and sound practice in the [Parle guided lesson catalog](
 
 ### Pronunciation and spelling
 
+- [GN in French, with Brazilian Portuguese guidance](./worksheets/gn-em-frances-a1.pt-BR.md) — a 12-minute A1 classroom worksheet on /ɲ/, one spelling exception and a paired question about travel preferences.
+
 | Learning goal | Watch | Free web practice |
 | --- | --- | --- |
 | French U /y/ vs OU /u/ | [Watch the lesson](https://www.youtube.com/watch?v=hT_m6c4-ACw) | [Open matching practice](https://getparle.app/blog/french-u-vs-ou-pronunciation/?utm_source=github&utm_medium=referral&utm_campaign=video_library_20261010) |
