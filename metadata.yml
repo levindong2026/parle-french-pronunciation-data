@@ -987,3 +987,34 @@
     - id: https://getparle.app/resources/tableau-35-sons-francais/#semi-voyelles
       name: "Cuadro de referencia de las tres semivocales del francés"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/soixante-dix-septante-a1.fr.md
+  name: "Septante ou soixante-dix ? Confirmer un nombre en français"
+  description: >-
+    Fiche FLE A1–A2 en binôme pour reconnaître deux façons de dire 70, 72 et 78,
+    confirmer un montant, puis réparer un malentendu au guichet. La dernière
+    tâche réinvestit le dernier groupe de chiffres d'un numéro français
+    d'exercice. Corrigés et modèles écrits inclus.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - nombres en français
+    - soixante-dix et septante
+    - interaction orale
+  hasPart:
+    - id: https://getparle.app/french-phrases/c-est-le-zero-six-douze-trente-quatre-cinquante-six-soixante-dix-huit/
+      name: "Modèle audio : dernier groupe soixante-dix-huit"
+      encodingFormat: text/html
