@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>French Time Expressions: Il y a, Depuis and Dans | Parle</title>
+<meta name="description" content="Practise il y a, depuis and dans in three A2 French situations. Use a timeline to check your choice, then say what happened, what is still happening and what is next.">
+<link rel="canonical" href="https://levindong2026.github.io/parle-french-pronunciation-data/atelier/french-time-markers/">
+<style>
+  :root { color-scheme: light; color: #172b2a; background: #f6f2ea; font: 17px/1.5 system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 41rem; margin-inline: auto; padding: clamp(1rem, 5vw, 2.6rem); }
+  header { border-top: .25rem solid #275a53; padding-top: 1.2rem; }
+  h1 { font: 600 clamp(2.15rem, 7vw, 3.4rem)/1.04 Georgia, serif; margin: .25rem 0 .6rem; letter-spacing: -.035em; }
+  h2 { font: 600 1.28rem/1.25 Georgia, serif; margin: .3rem 0; }
+  p { margin: .5rem 0; }
+  .course, .number { color: #385a55; font-size: .77rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+  section, details { margin-top: 1rem; padding: 1rem; border: 1px solid #b6c3b9; background: #fffefa; }
+  .choices { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .75rem; }
+  button { min-height: 44px; padding: .45rem .7rem; font: inherit; color: #173d37; background: #f0f7f3; border: 1px solid #718e83; border-radius: .28rem; cursor: pointer; }
+  button:hover, button[aria-pressed="true"] { color: #fff; background: #275a53; }
+  :focus-visible { outline: 3px solid #934715; outline-offset: 3px; }
+  .calendar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: .5rem 0; padding: 0; list-style: none; }
+  .calendar li { border-top: 3px solid #b6c3b9; padding: .2rem; color: #385a55; text-align: center; font-size: .83rem; }
+  .calendar li.active { border-color: #275a53; color: #172b2a; font-weight: 700; background: #e4f0e9; }
+  .feedback p { margin-top: .65rem; }
+  summary { cursor: pointer; font-weight: 650; padding-block: .4rem; }
+  a { color: #1a5047; text-underline-offset: .2em; }
+  footer { color: #385a55; font-size: .82rem; margin-top: 1.2rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="course">Parle French Lab · A2 practice</p>
+    <h1>Two days in French</h1>
+    <p>It’s Wednesday. Choose an expression for each situation, then say the complete French sentence aloud.</p>
+  </header>
+
+  <section data-key="ago" aria-labelledby="ago-title">
+    <p class="number">01</p>
+    <h2 id="ago-title">You called on Monday.</h2>
+    <p lang="fr">J’ai appelé … deux jours.</p>
+    <div class="choices" role="group" aria-labelledby="ago-title">
+      <button type="button" data-choice="depuis" aria-pressed="false" lang="fr">depuis</button>
+      <button type="button" data-choice="ago" aria-pressed="false" lang="fr">il y a</button>
+      <button type="button" data-choice="dans" aria-pressed="false" lang="fr">dans</button>
+    </div>
+    <div class="feedback" role="status" aria-atomic="true"></div>
+  </section>
+
+  <section data-key="depuis" aria-labelledby="depuis-title">
+    <p class="number">02</p>
+    <h2 id="depuis-title">You started waiting for a reply on Monday. You’re still waiting.</h2>
+    <p lang="fr">J’attends une réponse … deux jours.</p>
+    <div class="choices" role="group" aria-labelledby="depuis-title">
+      <button type="button" data-choice="dans" aria-pressed="false" lang="fr">dans</button>
+      <button type="button" data-choice="ago" aria-pressed="false" lang="fr">il y a</button>
+      <button type="button" data-choice="depuis" aria-pressed="false" lang="fr">depuis</button>
+    </div>
+    <div class="feedback" role="status" aria-atomic="true"></div>
+  </section>
+
+  <section data-key="dans" aria-labelledby="dans-title">
+    <p class="number">03</p>
+    <h2 id="dans-title">You’ll call again on Friday.</h2>
+    <p lang="fr">Je rappellerai … deux jours.</p>
+    <div class="choices" role="group" aria-labelledby="dans-title">
+      <button type="button" data-choice="dans" aria-pressed="false" lang="fr">dans</button>
+      <button type="button" data-choice="depuis" aria-pressed="false" lang="fr">depuis</button>
+      <button type="button" data-choice="ago" aria-pressed="false" lang="fr">il y a</button>
+    </div>
+    <div class="feedback" role="status" aria-atomic="true"></div>
+  </section>
+
+  <details>
+    <summary>Say it with a different plan</summary>
+    <p>It’s Tuesday. Tell a friend you arrived yesterday, you’re still here, and you’re leaving on Friday. Say three sentences before checking.</p>
+    <details>
+      <summary>Check the three model sentences</summary>
+      <p lang="fr">Je suis arrivé(e) il y a un jour. Je suis ici depuis un jour. Je pars dans trois jours.</p>
+      <p>For the first sentence, <span lang="fr">Je suis arrivé(e) hier</span> is a natural alternative.</p>
+    </details>
+  </details>
+  <p><a href="https://getparle.app/french-phrases/depuis-quand/" target="_blank" rel="noopener">Hear <span lang="fr">« Depuis quand ? »</span> in a Parle conversation</a></p>
+  <footer>
+    <p>Original activity by Parle French Lab, prepared with AI assistance.</p>
+    <p><a href="https://jsfiddle.net/eshx9ucg/">Open the editable JSFiddle example</a></p>
+  </footer>
+</main>
+
+<script>
+  (() => {
+    const topics = {
+      ago: {meaning: 'points to a past event', clue: 'The call happened on Monday.', active: [0], time: 'Past event on Monday', model: 'J’ai appelé il y a deux jours.'},
+      depuis: {meaning: 'describes time that has elapsed while something continues', clue: 'The wait began on Monday and is still going on Wednesday.', active: [0, 1], time: 'Waiting from Monday through Wednesday', model: 'J’attends une réponse depuis deux jours.'},
+      dans: {meaning: 'counts forward to a future event', clue: 'Wednesday to Friday is two days.', active: [2], time: 'Future call on Friday', model: 'Je rappellerai dans deux jours.'}
+    };
+    const markers = {ago: 'Il y a', depuis: 'Depuis', dans: 'Dans'};
+    for (const section of document.querySelectorAll('section[data-key]')) {
+      const feedback = section.querySelector('.feedback');
+      const expected = topics[section.dataset.key];
+      const buttons = section.querySelectorAll('button[data-choice]');
+      for (const button of buttons) {
+        button.addEventListener('click', () => {
+          for (const other of buttons) other.setAttribute('aria-pressed', String(other === button));
+          const choice = button.dataset.choice;
+          const correct = choice === section.dataset.key;
+          const explanation = document.createElement('p');
+          explanation.textContent = correct ? expected.clue : markers[choice] + ' ' + topics[choice].meaning + '. ' + expected.clue;
+          const model = document.createElement('p');
+          model.lang = 'fr';
+          model.textContent = expected.model;
+          const timeline = document.createElement('ol');
+          timeline.className = 'calendar';
+          timeline.setAttribute('aria-label', expected.time);
+          for (const [index, day] of ['Monday', 'Wednesday · now', 'Friday'].entries()) {
+            const point = document.createElement('li');
+            point.textContent = day;
+            if (expected.active.includes(index)) point.className = 'active';
+            timeline.append(point);
+          }
+          feedback.replaceChildren(explanation, model, timeline);
+        });
+      }
+    }
+  })();
+</script>
+</body>
+</html>
