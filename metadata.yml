@@ -1176,3 +1176,44 @@
     - id: https://getparle.app/blog/french-gn-pronunciation/#hear-four-complete-references
       name: "Modelos de áudio das palavras francesas com GN"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/classroom-template/
+  name: "Can the letter o represent two sounds? An A1 French classroom activity"
+  description: >-
+    Five-minute lesson for beginning French learners in adult and university
+    classes. In pairs, predict whether vélo and porte contain the same vowel,
+    compare the /o/ and /ɔ/ rows in an embedded lookup, and use each word to
+    ask where something is. Includes reference answers, an alternate lookup
+    link for course editors that block iframes, and instructions for copying
+    the activity into a class page. The activity and written data are CC BY
+    4.0. The linked reference recordings have separate credits.
+  inLanguage: en
+  isAccessibleForFree: true
+  datePublished: "2026-12-08"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - French as a foreign language
+    - French A1
+    - French vowel contrast
+    - International Phonetic Alphabet
+    - paired speaking activity
+  hasPart:
+    - id: https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/
+      name: French Sound Lookup by Spelling or IPA
+      inLanguage: en
+      encodingFormat: text/html
+    - id: https://getparle.app/french-sound-chart/
+      name: Parle sound chart with reference audio
+      encodingFormat: text/html
