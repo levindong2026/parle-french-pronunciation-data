@@ -1217,3 +1217,38 @@
     - id: https://getparle.app/french-sound-chart/
       name: Parle sound chart with reference audio
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/french-time-markers/
+  name: "Two Days in French: Il y a, Depuis and Dans (A2)"
+  description: >-
+    A browser exercise for A2 French learners in adult and university
+    classes. Choose a time expression for a past call, an ongoing wait and
+    a planned callback. Each answer reveals a timeline and a model sentence.
+    Finish by describing a new sequence aloud and compare it with the
+    reference answers. Instructions are in English and model replies are in
+    French. The exercise requires no account.
+  inLanguage: [en, fr]
+  isAccessibleForFree: true
+  datePublished: "2026-12-08"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - French as a foreign language
+    - French A2
+    - temporal expressions
+    - speaking practice
+  hasPart:
+    - id: https://getparle.app/french-phrases/depuis-quand/
+      name: "Depuis quand ? In-context French audio and practice"
+      encodingFormat: text/html
