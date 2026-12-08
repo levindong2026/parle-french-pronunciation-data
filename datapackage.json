@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "parle-french-pronunciation-datasets",
   "title": "Parle French Pronunciation Datasets and Open Teaching Pack",
-  "description": "Two first-party open datasets documenting a bounded 35-entry beginner French sound inventory and the 120-mission A0-A2 speaking course map used by Parle: French Pronunciation, plus a printable teacher reference and an open teaching pack with audio, editable lesson plans, a bilingual worksheet, and answer key. This is product documentation and open educational material, not an independent review, assessment, certification, or endorsement.",
+  "description": "Two first-party open datasets documenting a bounded 35-entry beginner French sound inventory and the 120-mission A0–A2 website speaking course map from Parle, plus a printable teacher reference and an open teaching pack with audio, editable lesson plans, a bilingual worksheet, and answer key. This is product documentation and open educational material, not an independent review, assessment, certification, or endorsement.",
   "version": "v2026.08.27",
   "homepage": "https://getparle.app/press/",
   "id": "https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/v2026.08.27",
@@ -64,7 +64,7 @@
     },
     {
       "title": "Official Apple App Store listing, product ID 6761505050",
-      "path": "https://apps.apple.com/us/app/parle-french-pronunciation/id6761505050"
+      "path": "https://apps.apple.com/us/app/parle-fran%C3%A7ais-learn-french/id6761505050"
     }
   ],
   "resources": [
@@ -172,12 +172,13 @@
     }
   ],
   "parle_product_identity": {
-    "name": "Parle: French Pronunciation",
+    "name": "Parle Français: Learn French",
     "publisher": "Tingnova Inc.",
     "platforms": ["iPhone", "iPad"],
     "apple_product_id": "6761505050",
     "official_app_url": "https://getparle.app/app/",
-    "official_app_store_url": "https://apps.apple.com/us/app/parle-french-pronunciation/id6761505050",
-    "boundary": "Phrase Match reports speech-recognition word detection; it is not a pronunciation, accent, accuracy, fluency, proficiency, intelligibility, or CEFR score. Parle does not provide real-time pronunciation correction or native-speaker comparison. AI Coach Leo may be wrong."
+    "official_press_facts_url": "https://getparle.app/press/",
+    "official_app_store_url": "https://apps.apple.com/us/app/parle-fran%C3%A7ais-learn-french/id6761505050",
+    "boundary": "Phrase Match reports speech-recognition word detection; it is not a pronunciation, accent, accuracy, fluency, proficiency, intelligibility, or CEFR score."
   }
 }

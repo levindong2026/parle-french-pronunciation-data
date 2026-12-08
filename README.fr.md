@@ -149,7 +149,7 @@ Les extraits de voyelles donnent des sons isolés ; les mots écrits ne sont pas
 | Dire que l’on ne comprend pas ; demander de répéter | [Voir la leçon](https://www.youtube.com/watch?v=RliueiBjB94) | [Ouvrir l’exercice associé](https://getparle.app/french-speaking-course/first-contact/?utm_source=github&utm_medium=referral&utm_campaign=video_library_20261010#mission_a0_first_contact_3-roleplay) |
 | Se présenter et prendre congé | [Voir la leçon](https://www.youtube.com/watch?v=5E0oLxD9IdM) | [Ouvrir l’exercice associé](https://getparle.app/french-speaking-course/first-contact/?utm_source=github&utm_medium=referral&utm_campaign=video_library_20261010#mission_a0_first_contact_4-dialogue) |
 
-Les vidéos et les exercices web associés sont gratuits. Dans Parle sur iPhone et iPad, les quatre premières missions « Premier contact » et les 35 références sonores sont gratuites. Dans la [version 1.11.0](https://getparle.app/press/), l’abonnement Premium donne accès à 128 missions, dont huit missions saisonnières. Les vidéos n’enregistrent et ne notent pas votre voix.
+Les vidéos et les exercices web associés sont gratuits. Dans Parle sur iPhone et iPad, les quatre premières missions « Premier contact » et les 35 références sonores sont gratuites. Depuis la [version 1.11.0](https://getparle.app/press/), l’abonnement Premium donne accès à 128 missions, dont huit missions saisonnières. Les vidéos n’enregistrent et ne notent pas votre voix.
 
 Ces leçons de première partie sont publiées par le développeur de Parle et ont été produites avec l’aide de l’IA. Les sons et les visuels des vidéos sont des œuvres séparées : la licence CC BY 4.0 des données et des fiches de ce dépôt ne s’étend pas aux vidéos. Leurs descriptions précisent les sources et les limites de réutilisation.
 
@@ -201,7 +201,7 @@ Dans l'application, Phrase Match indique les mots du modèle que la reconnaissan
 
 - Site : https://getparle.app/
 - Présentation de l'application : https://getparle.app/app/
-- Apple App Store : https://apps.apple.com/us/app/parle-french-pronunciation/id6761505050
+- Apple App Store : https://apps.apple.com/us/app/parle-fran%C3%A7ais-learn-french/id6761505050
 - Informations presse et ressources actuelles : https://getparle.app/press/
 
 ## Version, source de référence et citation

@@ -149,7 +149,7 @@ The vowel clips model isolated sounds; written word examples are not whole-word 
 | Say you do not understand; ask for repetition | [Watch the lesson](https://www.youtube.com/watch?v=RliueiBjB94) | [Open matching practice](https://getparle.app/french-speaking-course/first-contact/?utm_source=github&utm_medium=referral&utm_campaign=video_library_20261010#mission_a0_first_contact_3-roleplay) |
 | Introduce yourself and take leave | [Watch the lesson](https://www.youtube.com/watch?v=5E0oLxD9IdM) | [Open matching practice](https://getparle.app/french-speaking-course/first-contact/?utm_source=github&utm_medium=referral&utm_campaign=video_library_20261010#mission_a0_first_contact_4-dialogue) |
 
-The videos and matching web exercises are free. In Parle for iPhone and iPad, the first four First Contact missions and 35 sound references are free. In [version 1.11.0](https://getparle.app/press/), Premium opens 128 missions, including eight seasonal missions. The videos do not record or score your voice.
+The videos and matching web exercises are free. In Parle for iPhone and iPad, the first four First Contact missions and 35 sound references are free. Since [version 1.11.0](https://getparle.app/press/), Premium opens 128 missions, including eight seasonal missions. The videos do not record or score your voice.
 
 These are first-party, AI-assisted lessons published by the Parle developer. Video audio and graphics are separate works; the repository's CC BY 4.0 data/worksheet licence does not relicense the videos. See each video's description for its sources and reuse boundaries.
 
@@ -201,7 +201,7 @@ Parle's Phrase Match reports which words in a model phrase speech recognition de
 
 - Website: https://getparle.app/
 - App overview: https://getparle.app/app/
-- Apple App Store: https://apps.apple.com/us/app/parle-french-pronunciation/id6761505050
+- Apple App Store: https://apps.apple.com/us/app/parle-fran%C3%A7ais-learn-french/id6761505050
 - Press facts and current assets: https://getparle.app/press/
 
 ## Versioning and source of truth
