@@ -580,3 +580,40 @@
       name: Cartes de rôle et corrigé (source Markdown)
       inLanguage: fr
       encodingFormat: text/markdown
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/#plan-a1
+  name: "Séance A1 : saluer et confirmer une ville et un pays"
+  description: >-
+    Déroulé FLE de vingt minutes pour un cours d'initiation. Un modèle,
+    un entraînement guidé, un échange en binôme à partir de cartes et
+    une vérification orale font travailler la salutation, la localisation
+    et la demande de répétition. Le texte du déroulé est sous CC BY 4.0.
+  inLanguage: fr
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A1
+    - interaction orale
+    - demander de répéter
+    - ville et pays
+  hasPart:
+    - id: https://getparle.app/french-first-conversation-worksheet-2026-11.pdf
+      name: Fiche de conversation (PDF anglais–français)
+      encodingFormat: application/pdf
+    - id: https://getparle.app/french-first-conversation-worksheet-es.pdf
+      name: Fiche de conversation (PDF espagnol–français)
+      encodingFormat: application/pdf
+    - id: https://levindong2026.github.io/parle-french-pronunciation-data/ville-et-pays/
+      name: À Lyon, en France (activité en binôme)

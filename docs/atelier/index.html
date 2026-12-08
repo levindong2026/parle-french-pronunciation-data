@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiches et activités de français A1–A2 | Parle</title>
+  <meta name="description" content="Choisissez une activité de français langue étrangère par niveau et format. Fiches de conversation, jeux de rôle et déroulé de 20 minutes pour le niveau A1.">
+  <link rel="canonical" href="https://levindong2026.github.io/parle-french-pronunciation-data/atelier/">
+  <link rel="stylesheet" href="./atelier.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="../">Parle</a>
+      <nav aria-label="Navigation de l’atelier"><a href="#plan-a1">Séance de 20 minutes</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Fiches de français <span class="level-range">A1–A2</span></h1>
+    <p class="intro">Choisissez un exercice à faire en binôme, un support à imprimer ou une activité en ligne.</p>
+
+    <form id="filters" aria-label="Filtrer les activités" hidden>
+      <label for="level">Niveau
+        <select name="level" id="level"><option value="">Tous</option><option>A1</option><option>A2</option></select>
+      </label>
+      <label for="format">Format
+        <select name="format" id="format"><option value="">Tous</option><option value="web">En ligne</option><option value="pdf">PDF</option><option value="editable">Modifiable</option></select>
+      </label>
+      <label for="language">Consignes
+        <select name="language" id="language"><option value="">Toutes</option><option value="fr">Français</option><option value="en">Anglais</option><option value="es">Espagnol</option></select>
+      </label>
+    </form>
+    <div class="results-bar" id="results-bar" hidden>
+      <p id="result-count" role="status"></p>
+      <button id="reset" type="button" hidden>Effacer les filtres</button>
+    </div>
+
+    <ul class="resources" id="resources" aria-label="Activités de français">
+      <li data-levels="A1" data-formats="pdf" data-languages="en es">
+        <article>
+          <div><p class="meta">A1 · PDF · Consignes EN ou ES</p>
+            <h2>Votre première conversation en français</h2>
+            <p>Saluer, dire son nom, demander de répéter et prendre congé. Quatre jeux de rôle courts et des réponses modèles.</p>
+          </div>
+          <div class="links">
+            <a href="https://getparle.app/french-first-conversation-worksheet-2026-11.pdf">PDF anglais–français</a>
+            <a href="https://getparle.app/french-first-conversation-worksheet-es.pdf">PDF espagnol–français</a>
+          </div>
+        </article>
+      </li>
+      <li data-levels="A1" data-formats="web" data-languages="fr">
+        <article>
+          <div><p class="meta">A1 · En ligne · Consignes FR</p>
+            <h2>À Lyon, en France</h2>
+            <p>Retrouver la ville et le pays de son partenaire. Quatre cartes, un modèle audio et des réponses à ouvrir après l’essai.</p>
+          </div>
+          <div class="links"><a href="../ville-et-pays/">Ouvrir À Lyon, en France</a></div>
+        </article>
+      </li>
+      <li data-levels="A1" data-formats="pdf editable" data-languages="fr">
+        <article>
+          <div><p class="meta">A1 · PDF et DOCX · Consignes FR</p>
+            <h2>Prendre les transports à Montréal</h2>
+            <p>Lire deux règles du guide de la STM et expliquer sa réponse à un partenaire. Fiche et déroulé enseignant disponibles.</p>
+          </div>
+          <div class="links">
+            <a href="https://getparle.app/montreal-transit-a1-fiche-fr.pdf">Fiche Montréal (PDF)</a>
+            <a href="https://getparle.app/montreal-transit-a1-enseignant-fr.docx">Support Montréal (DOCX)</a>
+          </div>
+        </article>
+      </li>
+      <li data-levels="A1" data-formats="pdf editable" data-languages="fr en">
+        <article>
+          <div><p class="meta">A1 · PDF et Markdown · Consignes FR et EN</p>
+            <h2>Les liaisons au guichet</h2>
+            <p>Repérer les liaisons dans six groupes de mots, puis poser une question au guichet. Corrigé séparé.</p>
+          </div>
+          <div class="links">
+            <a href="https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/french-liaison-at-the-ticket-desk-en-fr.pdf">Fiche Liaisons (PDF)</a>
+            <a href="https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/french-liaison-at-the-ticket-desk-en-fr.md">Source Liaisons (Markdown)</a>
+          </div>
+        </article>
+      </li>
+      <li data-levels="A1 A2" data-formats="pdf" data-languages="fr en">
+        <article>
+          <div><p class="meta">A1–A2 · PDF · Consignes FR et EN</p>
+            <h2>É et è en cinq minutes</h2>
+            <p>Classer six mots, lire une phrase et comparer avec le corrigé. La fiche renvoie à des modèles audio gratuits.</p>
+          </div>
+          <div class="links"><a href="https://getparle.app/french-e-open-closed-worksheet-2026-11.pdf">Fiche É et è (PDF)</a></div>
+        </article>
+      </li>
+      <li data-levels="A2" data-formats="web pdf" data-languages="fr">
+        <article>
+          <div><p class="meta">A2 · En ligne et PDF · Consignes FR</p>
+            <h2>Dernier métro ou bus de nuit ?</h2>
+            <p>Vérifier l’heure, demander une solution de rechange et confirmer l’arrêt. Trois situations fictives avec réponses modèles.</p>
+          </div>
+          <div class="links">
+            <a href="../dernier-metro/">Ouvrir Dernier métro</a>
+            <a href="https://getparle.app/french-last-metro-night-bus-roleplay-a2-fr.pdf">Fiches Dernier métro (PDF)</a>
+          </div>
+        </article>
+      </li>
+      <li data-levels="A2" data-formats="pdf editable" data-languages="fr">
+        <article>
+          <div><p class="meta">A2 · PDF et Markdown · Consignes FR</p>
+            <h2>Le train change de voie</h2>
+            <p>Distinguer un changement de voie d’un changement d’heure, puis transmettre la bonne information à son partenaire.</p>
+          </div>
+          <div class="links">
+            <a href="https://getparle.app/french-train-platform-announcement-a2-fr.pdf">Cartes Changement de voie (PDF)</a>
+            <a href="https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/changement-de-voie-a2.fr.md">Source Changement de voie (Markdown)</a>
+          </div>
+        </article>
+      </li>
+    </ul>
+    <p id="empty" hidden>Aucune activité ne correspond à ces filtres. Changez un critère ou effacez les filtres.</p>
+
+    <section class="lesson" id="plan-a1" aria-labelledby="plan-title">
+      <h2 id="plan-title">Séance A1 en 20 minutes</h2>
+      <p>À la fin, chaque apprenant salue, demande où vit son partenaire et confirme la ville et le pays. Utilisez la première fiche de conversation et l’activité <em>À Lyon, en France</em>.</p>
+      <ol>
+        <li><strong>4 min — Modèle.</strong> Jouez un échange. A : « Bonjour. Vous habitez où ? » B : « J’habite à Lyon, en France. » A : « À Lyon, en France, c’est bien ça ? » B : « Oui, c’est ça. » Demandez au groupe de relever le nom de ville et de pays.</li>
+        <li><strong>6 min — Entraînement guidé.</strong> Donnez les deux premiers rôles de la fiche de conversation. Ajoutez un détail fictif : « à Rome, en Italie » ou « à Madrid, en Espagne ». Le partenaire peut dire « Vous pouvez répéter ? » avant de reformuler.</li>
+        <li><strong>8 min — Échange sans modèle.</strong> Dans <a href="../ville-et-pays/">À Lyon, en France</a>, attribuez une carte différente à chaque partenaire. Chacun cache sa carte, pose la question et répète ville et pays. Changez de carte au deuxième tour.</li>
+        <li><strong>2 min — Vérification.</strong> Chaque apprenant donne de mémoire une ville, un pays et une question de confirmation. Si une information manque, son partenaire demande de la répéter.</li>
+      </ol>
+      <p class="license">Déroulé par Parle / Tingnova Inc., <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Les ressources et leurs modèles audio conservent les conditions indiquées sur leurs pages.</p>
+    </section>
+  </main>
+  <footer class="wrap"><a href="https://getparle.app/ressources-pedagogiques-prononciation-francaise/">Ressources pédagogiques sur le site de Parle</a></footer>
+  <script type="module" src="./atelier.mjs"></script>
+</body>
+</html>
