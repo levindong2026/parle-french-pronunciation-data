@@ -1048,3 +1048,48 @@
     - id: https://getparle.app/french-phrases/bien-sur-vous-devez-verifier-les-chiffres/
       name: "Modèle audio : vous devez vérifier les chiffres"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-manquer-a2-v1.0.0
+  name: "À la gare : trois sens de manquer (FLE A2)"
+  description: >-
+    Activité FLE A2 de 8 à 10 minutes pour expliquer un train manqué, repérer
+    une information absente et dire combien il manque pour acheter un billet.
+    Trois choix avec corrigé, puis un jeu de rôles pour demander un autre départ.
+    L’activité H5P Single Choice Set 1.11 évalue les choix écrits. Le guide
+    enseignant permet aussi de jouer les scènes en classe sans logiciel.
+  inLanguage: fr
+  isAccessibleForFree: true
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A2
+    - gare et voyage
+    - manquer le train
+    - H5P
+  hasPart:
+    - id: https://getparle.app/french-manquer-a2-v1.0.0.h5p
+      name: French-Manquer-A2.h5p (activité H5P)
+      inLanguage: fr
+      encodingFormat: application/zip
+    - id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/examples/a-la-gare-trois-sens-de-manquer-a2.md
+      name: Guide enseignant et corrigé
+      inLanguage: fr
+      encodingFormat: text/html
+  encoding:
+    - type: MediaObject
+      contentUrl: https://getparle.app/french-manquer-a2-v1.0.0.h5p
+      encodingFormat: application/zip
+      contentSize: "834176"
+      sha256: 931ab4a5f5d8ff021572d05b0156d3c007f479498e73c5d6e28e210252a9ee5f
