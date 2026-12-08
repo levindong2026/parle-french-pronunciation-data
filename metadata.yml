@@ -1139,3 +1139,40 @@
       encodingFormat: text/html
       contentSize: "21358"
       sha256: 908853cad5a07d45b4b1e1ad3ef518229f4d0ed5d5b1e724751cc3c0bf79055b
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/gn-em-frances-a1.pt-BR.md
+  name: "GN em francês: escute montagne e peça uma informação"
+  description: >-
+    Ficha de 12 minutos para turmas universitárias iniciantes de francês
+    língua estrangeira, com explicações em português do Brasil. Os estudantes
+    escutam palavras inteiras, distinguem /ɲ/ de /ɡn/ em quatro exemplos e,
+    em duplas, perguntam se o parceiro prefere o mar ou a montanha. Inclui
+    respostas e um diálogo escrito. A licença CC BY 4.0 cobre o texto e as
+    atividades da ficha. Os modelos de áudio vinculados têm créditos e
+    licenças próprios na página oficial.
+  inLanguage: [pt, fr]
+  isAccessibleForFree: true
+  datePublished: "2026-12-08"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - francês língua estrangeira
+    - francês A1
+    - português do Brasil
+    - pronúncia de gn
+    - atividade em duplas
+  hasPart:
+    - id: https://getparle.app/blog/french-gn-pronunciation/#hear-four-complete-references
+      name: "Modelos de áudio das palavras francesas com GN"
+      encodingFormat: text/html
