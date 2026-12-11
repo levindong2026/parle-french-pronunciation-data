@@ -26,9 +26,9 @@ Dans le dialogue, l’agent dit « jeudi 14 ». Quelle date doit figurer sur le 
 - [(X)] Mercredi 13 mai.
 - [( )] Jeudi 14 mai.
 
-Le 12 est la date indiquée sur le premier billet. Le 14 est la date que l’agent a mal comprise. La voyageuse demande le 13.
-
 ## Jouez la scène sans lire le modèle
+
+**Retour sur la question.** Le 12 est la date indiquée sur le premier billet. Le 14 est la date que l’agent a mal comprise. La voyageuse demande le 13.
 
 **Carte voyageur.** Votre billet indique **jeudi 14 mai**. Vous aviez réservé pour **vendredi 15 mai**. Expliquez l’erreur. Si l’agent répète une autre date, corrigez-la. Avant de partir, lisez à voix haute la nouvelle date.
 
