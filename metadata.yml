@@ -1437,3 +1437,43 @@
     - id: https://getparle.app/french-dialogues/a-l-hotel/#dialogue
       name: "À l’hôtel : dialogue de référence et jeu de rôle du client"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/telephone/
+  name: "Deux appels en français : cartes à découper (FLE A1–A2)"
+  description: >-
+    Deux jeux de rôle au téléphone, à jouer en binôme. Distinguez la lettre O
+    du chiffre zéro dans un code, puis demandez de répéter l’heure ou la salle
+    d’un rendez-vous. Deux pages A4 imprimables avec cartes séparées, variantes
+    et liens vers les modèles de prononciation. Exercices ePoc facultatifs.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-11"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A1–A2
+    - appel téléphonique
+    - demander de répéter
+    - jeu de rôle
+  hasPart:
+    - id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/telephone/cartes-telephone-a1-a2.pdf
+      name: "Cartes à découper : code de retrait et rendez-vous"
+      encodingFormat: application/pdf
+    - id: https://getparle.app/blog/french-alphabet-pronunciation/
+      name: "Écouter les noms des lettres dans le guide de Parle"
+      encodingFormat: text/html
+    - id: https://getparle.app/videos/ask-and-tell-time-in-french/
+      name: "Écouter une question sur l’heure chez Parle"
+      encodingFormat: text/html
