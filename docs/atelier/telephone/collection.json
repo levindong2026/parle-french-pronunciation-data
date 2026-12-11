@@ -1,0 +1,78 @@
+{
+  "id": "app.getparle.epoc.telephone",
+  "title": "Deux appels en français · A1–A2",
+  "description": "Deux activités écrites et de courts jeux de rôle pour vérifier un détail au téléphone.",
+  "publisher": {
+    "id": "app.getparle",
+    "name": "Parle · Tingnova Inc.",
+    "description": "Ressources écrites de français langue étrangère pour débutants.",
+    "website": "https://getparle.app/",
+    "email": "support@getparle.app",
+    "logo": "https://levindong2026.github.io/parle-french-pronunciation-data/atelier/telephone/code.svg"
+  },
+  "url": "https://levindong2026.github.io/parle-french-pronunciation-data/atelier/telephone/collection.json",
+  "tags": [
+    "FLE",
+    "téléphone",
+    "A1",
+    "A2"
+  ],
+  "ePocs": {
+    "PAP-850255d5": {
+      "id": "PAP-850255d5",
+      "title": "Demander une précision au téléphone",
+      "lang": "fr",
+      "download": "https://parle-french-phone-rolecards.deed.page/demander-une-precision-au-telephone.epoc",
+      "image": "https://levindong2026.github.io/parle-french-pronunciation-data/atelier/telephone/precision.svg",
+      "thumbnail": "https://levindong2026.github.io/parle-french-pronunciation-data/atelier/telephone/precision.svg",
+      "authors": [
+        {
+          "name": "Parle",
+          "image": "",
+          "title": "",
+          "description": ""
+        }
+      ],
+      "summary": "<p>En français facile (A1), entraînez-vous à demander de répéter une seule information et à la confirmer avant de raccrocher. Deux appels fictifs.</p><p><em>Contenu créé avec l'aide de l'IA, relu par l'auteur.</em></p>",
+      "objectives": [
+        "Dans un appel simulé, demander poliment de répéter le détail manquant, puis redire le détail donné."
+      ],
+      "chaptersCount": 1,
+      "assessmentsCount": 1,
+      "lastModified": "2026-12-07T22:50:48.663Z",
+      "license": {
+        "name": "Tous droits réservés",
+        "url": "",
+        "content": ""
+      }
+    },
+    "PARLE-TEL-CODE01": {
+      "id": "PARLE-TEL-CODE01",
+      "title": "Au téléphone : confirmer un code avec zéro ou O",
+      "lang": "fr",
+      "download": "https://levindong2026.github.io/parle-french-pronunciation-data/atelier/telephone/confirmer-un-code.epoc",
+      "image": "https://levindong2026.github.io/parle-french-pronunciation-data/atelier/telephone/code.svg",
+      "thumbnail": "https://levindong2026.github.io/parle-french-pronunciation-data/atelier/telephone/code.svg",
+      "authors": [
+        {
+          "name": "Parle",
+          "image": "",
+          "title": "",
+          "description": ""
+        }
+      ],
+      "summary": "<p>Sur un appel fictif, demandez si un caractère est la lettre O ou le chiffre zéro, puis relisez le code. Français A1–A2. Texte préparé avec l’aide de l’IA.</p>",
+      "objectives": [
+        "Demander de confirmer un caractère, puis relire quatre caractères dans le bon ordre."
+      ],
+      "chaptersCount": 1,
+      "assessmentsCount": 2,
+      "lastModified": "2026-12-11T09:40:00Z",
+      "license": {
+        "name": "Tous droits réservés",
+        "url": "",
+        "content": ""
+      }
+    }
+  }
+}
