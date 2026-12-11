@@ -1477,3 +1477,38 @@
     - id: https://getparle.app/videos/ask-and-tell-time-in-french/
       name: "Écouter une question sur l’heure chez Parle"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/payer-autrement/
+  name: "La carte ne passe pas : proposer une autre solution (FLE A2)"
+  description: >-
+    Jeu de rôle en binôme pour un cours de français langue étrangère A2.
+    Dans deux situations de caisse, demandez comment payer et reformulez
+    la solution. Deux cartes à afficher séparément ou à imprimer, deux
+    dialogues modèles et un troisième cas pour réutiliser le vocabulaire.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-11"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - français A2
+    - paiement par carte
+    - payer en espèces
+    - jeu de rôle
+  hasPart:
+    - id: https://getparle.app/french-phrases/comment-puis-je-payer/
+      name: "Comment puis-je payer ? Audio en contexte"
+      encodingFormat: text/html
