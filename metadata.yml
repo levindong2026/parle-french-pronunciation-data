@@ -1325,3 +1325,42 @@
     - id: https://getparle.app/french-phrases/oui-bien-sur-je-vous-le-transmets-avant-18h/
       name: "Je vous le transmets avant 18 h. Audio en contexte"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/quart-heure/
+  name: "Et quart, moins le quart ou dans un quart d’heure ? (FLE A2)"
+  description: >-
+    Fiche de français langue étrangère de dix minutes, utilisable sans
+    compte. Reformulez une heure avec et quart ou moins le quart, puis
+    distinguez ces heures d’un délai de quinze minutes. Après trois
+    situations guidées, transmettez séparément l’heure d’un rendez-vous
+    et celle d’un rappel téléphonique. Corrigés et deux modèles audio
+    complémentaires dans des dialogues distincts.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-11"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A2
+    - dire l’heure
+    - quart d’heure
+    - rendez-vous
+  hasPart:
+    - id: https://getparle.app/french-phrases/on-se-retrouve-a-quelle-heure/
+      name: "On se retrouve à quelle heure ? Audio en contexte"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/a-dix-heures-trente/
+      name: "À dix heures trente. Audio en contexte"
+      encodingFormat: text/html
