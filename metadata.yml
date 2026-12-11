@@ -1364,3 +1364,41 @@
     - id: https://getparle.app/french-phrases/a-dix-heures-trente/
       name: "À dix heures trente. Audio en contexte"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/objet-perdu/
+  name: "Signaler un objet perdu au guichet (FLE A2)"
+  description: >-
+    Jeu de rôle de français langue étrangère. Demandez de l’aide au guichet,
+    dites où et quand vous avez vu un sac, puis adaptez les accords pour
+    décrire une valise. En binôme, transmettez les détails d’un nouvel objet
+    et vérifiez ce que votre partenaire a compris. Corrigés ouvrables après
+    l’essai et deux répliques de référence avec audio. Activité sans compte.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-11"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A2
+    - objet perdu
+    - objets trouvés
+    - jeu de rôle
+  hasPart:
+    - id: https://getparle.app/french-phrases/excusez-moi-j-ai-perdu-mon-sac-pouvez-vous-m-aider/
+      name: "Excusez-moi, j’ai perdu mon sac. Pouvez-vous m’aider ? Audio en contexte"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/ou-l-avez-vous-vu-pour-la-derniere-fois/
+      name: "Où l’avez-vous vu pour la dernière fois ? Audio en contexte"
+      encodingFormat: text/html
