@@ -1512,3 +1512,40 @@
     - id: https://getparle.app/french-phrases/comment-puis-je-payer/
       name: "Comment puis-je payer ? Audio en contexte"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/rappeler-telephone-ou-rappel-a2.fr.md
+  name: "Rappeler : téléphoner de nouveau ou redire une information ? (FLE A2)"
+  description: >-
+    Exercice interactif de français A2. Identifiez qui rappelle au
+    téléphone, quelle information doit être répétée et qui doit
+    accomplir une action. Trois questions autocorrectives, deux
+    réponses à dire et un corrigé raisonné. Texte modifiable, sans compte.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-11"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A2
+    - rappeler
+    - message vocal
+    - vocabulaire en contexte
+  hasPart:
+    - id: https://liascript.github.io/course/?https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/rappeler-telephone-ou-rappel-a2.fr.md
+      name: "Ouvrir les questions dans LiaScript"
+      encodingFormat: text/html
+    - id: https://getparle.app/blog/leave-french-voicemail-callback-message/
+      name: "Écouter et rejouer un message vocal dans le guide Parle"
+      encodingFormat: text/html

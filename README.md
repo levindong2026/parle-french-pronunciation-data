@@ -26,6 +26,8 @@ Use the [official publisher and product record](https://getparle.app/about/) to 
 
 ## Start with one free exercise
 
+[French A2: Does rappeler mean call back or remind?](https://liascript.github.io/course/?https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/rappeler-telephone-ou-rappel-a2.fr.md) — three short French self-checks and a speaking task. Learners decide who makes the next call, what detail needs repeating, and who needs a reminder. [Read or adapt the source](worksheets/rappeler-telephone-ou-rappel-a2.fr.md).
+
 [Teach a French train-ticket correction at A2](examples/teaching-a2-ticket-date-correction.md) — a ten-minute sequence that moves from supported date-and-time choices to a conversation at the counter. The guide explains when to model, when to switch roles and how to give feedback. [Try the French online warm-up](https://liascript.github.io/course/?https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/ticket-date-solo.fr.md) or [print the partner cards and key](worksheets/ticket-date-roleplay.fr.pdf).
 
 [At the Market: Confirm a Price in French (A1)](https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-market-prices-a1-v1.0.0) — three questions with an answer review to distinguish €2.50 from €2.05, check the total, and ask the seller to repeat. Download the H5P classroom file or [play the browser version](https://games.betterthanhtml.com/357-at-the-market-confirm-a-price-in-french.html).
