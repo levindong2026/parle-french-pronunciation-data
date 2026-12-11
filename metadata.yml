@@ -1252,3 +1252,39 @@
     - id: https://getparle.app/french-phrases/depuis-quand/
       name: "Depuis quand ? In-context French audio and practice"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/laverie/
+  name: "Quel numéro à la laverie ? Lire et confirmer (FLE A2)"
+  description: >-
+    Séance de français langue étrangère de douze minutes, pour des adultes
+    ou des étudiants de niveau A2. Lisez deux panneaux fictifs de laverie,
+    distinguez le lavage du séchage, puis jouez un échange avec deux cartes.
+    Confirmez le numéro de la machine et le moyen de paiement. Le corrigé
+    change le contexte pour vérifier que les apprenants interprètent
+    le nouveau panneau. Accessible sans compte ni installation.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-11"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+  keywords:
+    - français langue étrangère
+    - français A2
+    - laverie automatique
+    - lecture d'un panneau
+    - jeu de rôle en binôme
+  hasPart:
+    - id: https://getparle.app/french-phrases/comment-puis-je-payer/
+      name: "Comment puis-je payer ? Audio en contexte"
+      encodingFormat: text/html
