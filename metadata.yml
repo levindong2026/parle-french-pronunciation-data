@@ -1549,3 +1549,41 @@
     - id: https://getparle.app/blog/leave-french-voicemail-callback-message/
       name: "Écouter et rejouer un message vocal dans le guide Parle"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/corriger-date-billet-a2.fr.md
+  name: "Au guichet : faire corriger la date d’un billet (FLE A2)"
+  description: >-
+    Activité de français A2 en binôme. Distinguez la date imprimée
+    sur le billet, la date mal entendue et la date à confirmer.
+    Un dialogue modèle, une question autocorrective, deux cartes
+    de jeu de rôle et une variante sur un changement de réservation.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-11"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A2
+    - billet de train
+    - corriger une date
+    - jeu de rôle
+  hasPart:
+    - id: https://liascript.github.io/course/?https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/corriger-date-billet-a2.fr.md
+      name: "Faire l’exercice dans LiaScript"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/pouvez-vous-corriger-la-date/
+      name: "Écouter la demande de correction dans Parle"
+      encodingFormat: text/html
