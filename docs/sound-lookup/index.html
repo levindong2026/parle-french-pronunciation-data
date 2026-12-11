@@ -6,6 +6,9 @@
   <title>French Sound Lookup by Spelling or IPA | Parle Open Teaching Resources</title>
   <meta name="description" content="Look up French spellings such as ou and é, or exact IPA labels such as /ɛ̃/. Compare example words from a free, reusable 35-sound teaching chart.">
   <link rel="canonical" href="https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/">
+  <meta name="theme-color" content="#ad2440">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="./lookup.css">
 </head>
@@ -69,7 +72,12 @@
         <p>Accept a reply that distinguishes what is in this chart from how a whole new word is pronounced.</p>
       </details>
       <p><strong>Optional listening follow-up.</strong> Open the reference cards for <a href="https://getparle.app/french-sound-chart/#phoneme_u">/u/</a> and <a href="https://getparle.app/french-sound-chart/#phoneme_semi_w">/w/</a> and choose Hear. For a new spelling, use the <a href="https://getparle.app/french-sound-chart/#sound-lookup">French sound lookup with audio cards</a> to compare its matches.</p>
-      <p>For a classroom with limited connectivity, <a href="https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-sound-lookup-v1.0.0">download the single-file edition</a> before class.</p>
+    </section>
+    <section class="method" aria-labelledby="offline-heading">
+      <h2 id="offline-heading">Use the lookup offline</h2>
+      <p>Open this page once while connected. When the ready message appears, bookmark it or use your browser’s Install or Add to Home Screen option if available. Spelling, IPA search and the classroom answers work offline. Audio and links to other pages need internet access.</p>
+      <p id="offline-status" role="status"></p>
+      <p>For a device that won’t connect before class, <a href="https://github.com/levindong2026/parle-french-pronunciation-data/releases/tag/french-sound-lookup-v1.0.0">download the single-file edition</a> and transfer it to the device.</p>
     </section>
     <section class="method" id="embed-instructions" aria-labelledby="embed-heading">
       <h2 id="embed-heading">Embed the lookup in a class page</h2>
@@ -87,5 +95,6 @@
   </main>
   <footer>Data from Parle / Tingnova Inc.’s 35-sound teaching chart. <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.</footer>
   <script type="module" src="./lookup.mjs"></script>
+  <script type="module" src="./offline.mjs"></script>
 </body>
 </html>
