@@ -1402,3 +1402,38 @@
     - id: https://getparle.app/french-phrases/ou-l-avez-vous-vu-pour-la-derniere-fois/
       name: "Où l’avez-vous vu pour la dernière fois ? Audio en contexte"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/nom-de-reservation/
+  name: "À quel nom est la réservation ? (FLE A1)"
+  description: >-
+    Jeu de rôle FLE A1 à la réception d’un hôtel. Relevez le nom sur une
+    confirmation fictive, corrigez un nom mal compris, puis distinguez votre
+    nom du nom de la personne qui a réservé. En binôme, confirmez le nom
+    et la durée du séjour. Quatre corrigés ouvrables et un dialogue de
+    référence à jouer en ligne. Activité gratuite et sans compte.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-11"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A1
+    - réservation d’hôtel
+    - nom de famille
+    - jeu de rôle
+  hasPart:
+    - id: https://getparle.app/french-dialogues/a-l-hotel/#dialogue
+      name: "À l’hôtel : dialogue de référence et jeu de rôle du client"
+      encodingFormat: text/html
