@@ -12,5 +12,14 @@
   "icons": [
     { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "screenshots": [
+    {
+      "src": "./lookup-example.jpg",
+      "sizes": "960x694",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "French sound lookup showing the vowel /u/ and semivowel /w/ for the spelling ou"
+    }
   ]
 }

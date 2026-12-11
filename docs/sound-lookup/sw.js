@@ -1,6 +1,6 @@
 // Increment the version when the precached lookup files change.
 const cachePrefix = 'parle-french-sound-lookup-';
-const cacheName = cachePrefix + 'v1';
+const cacheName = cachePrefix + 'v2';
 const scope = self.registration.scope;
 const appFiles = new Set([
   './',
