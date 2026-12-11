@@ -1288,3 +1288,40 @@
     - id: https://getparle.app/french-phrases/comment-puis-je-payer/
       name: "Comment puis-je payer ? Audio en contexte"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/heure-limite/
+  name: "À 18 h, vers 18 h ou avant 18 h ? (FLE A2)"
+  description: >-
+    Exercice de français langue étrangère de dix minutes, accessible sans
+    compte. Trois messages fictifs apprennent à distinguer une heure fixée,
+    une estimation et une heure limite. L'apprenant reformule chaque message
+    avant d'ouvrir le corrigé, puis applique la distinction à une autre
+    situation. Deux modèles audio sont proposés dans des dialogues séparés.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-11"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A2
+    - prépositions de temps
+    - lire des messages
+  hasPart:
+    - id: https://getparle.app/french-phrases/a-quinze-heures-devant-l-entree/
+      name: "À quinze heures, devant l’entrée. Audio en contexte"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/oui-bien-sur-je-vous-le-transmets-avant-18h/
+      name: "Je vous le transmets avant 18 h. Audio en contexte"
+      encodingFormat: text/html
