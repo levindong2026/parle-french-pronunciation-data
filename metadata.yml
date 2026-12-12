@@ -1587,3 +1587,43 @@
     - id: https://getparle.app/french-phrases/pouvez-vous-corriger-la-date/
       name: "Écouter la demande de correction dans Parle"
       encodingFormat: text/html
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/reparer-ou-echanger-a2.fr.md
+  name: "Réparer ou échanger un casque avant un départ ? (FLE A2)"
+  description: >-
+    Deux délais à comparer au service après-vente. Écoutez une offre,
+    choisissez une solution avant un départ, puis inversez votre choix
+    quand les délais changent. Deux extraits audio, une question
+    autocorrective, deux cartes de rôle et des exemples de réponses.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-12"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A2
+    - service après-vente
+    - comparer des délais
+    - compréhension orale
+  hasPart:
+    - id: https://liascript.github.io/course/?https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/reparer-ou-echanger-a2.fr.md
+      name: "Faire l’exercice dans LiaScript"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/je-peux-le-reparer-ou-l-echanger/
+      name: "Écouter les deux solutions proposées"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/je-prefere-un-echange/
+      name: "Écouter le choix du client"
+      encodingFormat: text/html
