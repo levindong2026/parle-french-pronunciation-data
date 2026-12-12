@@ -1,5 +1,7 @@
 # Parle French pronunciation datasets
 
+[Would you recommend it?](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/cinema/) — match two films to two friends, then rethink the evening when the last bus changes. Four audio prompts and model replies for A2 learners.
+
 [¿Tres estancias o tres dormitorios?](examples/pieces-et-chambres-a2.es.ipynb) — match a spoken French description to a flat, then change one clue. Spanish instructions, three listening prompts and twelve ready-to-use A2 role cards.
 
 [Which *retour* do you mean?](worksheets/retour-indices-a2.ja.md) — an A2 French information gap with Japanese instructions. Ask a follow-up question before booking a train, giving feedback or returning a sweater. Includes two listening prompts and a [nine-message solo game](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/retour-ja/).

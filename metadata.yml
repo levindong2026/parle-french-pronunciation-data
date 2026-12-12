@@ -2043,3 +2043,45 @@
     - id: https://getparle.app/french-phrases/j-habite-dans-un-appartement-au-troisieme-etage/
       name: "J'habite dans un appartement au troisième étage."
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/cinema/
+  name: "Tu le recommandes ? A French film night for two"
+  description: >-
+    French A2 partner practice with English instructions. Give a mixed opinion,
+    match film times to two friends and revise your plan around a bus timetable.
+    Includes four listening prompts. Linked audio is licensed separately.
+  inLanguage: [en, fr]
+  isAccessibleForFree: true
+  datePublished: "2026-12-13"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - français A2
+    - cinéma
+    - interaction orale
+  hasPart:
+    - id: https://getparle.app/french-phrases/tu-as-aime-le-film-hier/
+      name: "Tu as aimé le film hier ?"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/oui-c-etait-interessant-mais-un-peu-long/
+      name: "Oui, c'était intéressant, mais un peu long."
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/tu-le-recommandes/
+      name: "Tu le recommandes ?"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/je-te-le-recommande/
+      name: "Je te le recommande."
+      encodingFormat: text/html

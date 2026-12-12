@@ -1,5 +1,7 @@
 # Ressources ouvertes de prononciation française Parle
 
+[Tu le recommandes ?](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/cinema/) — quatre modèles audio pour exprimer un avis nuancé, choisir une séance et proposer un autre plan (A2, consignes en anglais).
+
 [Tournez à gauche ou c’est à gauche ?](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/itineraire/) — 24 trajets à dicter en binôme. Le guide donne les consignes et son partenaire trace chaque étape avant de vérifier le côté de la rue.
 
 [On se retrouve où et à quelle heure ?](examples/rendez-vous-a-deux-a1.ipynb) — un jeu A1 à deux avec deux modèles audio, un imprévu et 18 variantes. L’exemple avec corrigé est prêt à imprimer.
