@@ -1,5 +1,7 @@
 # Ressources ouvertes de prononciation française Parle
 
+[Souvent, ça fait combien de fois ?](worksheets/souvent-ou-deux-fois-a1.fr.md) — un sondage A1 sur les loisirs. Distinguez une habitude d’un nombre précis, puis demandez les jours qui manquent. Deux extraits audio et deux questions avec corrigé.
+
 [Peut-on encore entrer au musée ?](worksheets/visite-au-musee-a2.fr.md) — douze minutes en binôme. Comparez les horaires, la dernière entrée et le tarif en deux tours, puis faites confirmer un créneau. Cartes modifiables et corrigé.
 
 [L’atelier change de salle ou d’heure ?](worksheets/atelier-salle-ou-heure-a2.fr.md) — dix minutes pour distinguer ce qui change de ce qui reste prévu. Deux tours en binôme, un message individuel et un corrigé.

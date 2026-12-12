@@ -1627,3 +1627,43 @@
     - id: https://getparle.app/french-phrases/je-prefere-un-echange/
       name: "Écouter le choix du client"
       encodingFormat: text/html
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/souvent-ou-deux-fois-a1.fr.md
+  name: "Souvent, ça fait combien de fois ? Un sondage sur les loisirs (FLE A1)"
+  description: >-
+    Écoutez deux personnes parler de lecture et de sport. Notez ce que vous
+    savez, repérez une fréquence manquante et posez une question pour la
+    préciser. Deux écoutes, deux questions autocorrectives, un jeu de rôle
+    avec agenda et un corrigé pour travailler seul ou à deux.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-12"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/worksheet
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - français A1
+    - fréquence
+    - loisirs
+    - compréhension orale
+  hasPart:
+    - id: https://liascript.github.io/course/?https://raw.githubusercontent.com/levindong2026/parle-french-pronunciation-data/main/worksheets/souvent-ou-deux-fois-a1.fr.md
+      name: "Faire le sondage dans LiaScript"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/je-lis-souvent-un-livre/
+      name: "Écouter la réponse A sur la lecture"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/moi-je-fais-du-sport-deux-fois-par-semaine/
+      name: "Écouter la réponse B sur le sport"
+      encodingFormat: text/html
