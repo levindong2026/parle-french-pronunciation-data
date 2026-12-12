@@ -1894,3 +1894,39 @@
     - id: https://getparle.app/french-phrases/a-quinze-heures-devant-l-entree/
       name: "À quinze heures, devant l'entrée."
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/frecuencia/
+  name: "¿A menudo o dos veces por semana? La frecuencia en francés A1"
+  description: >-
+    Dos modelos de escucha para distinguir una frecuencia exacta de una aproximada,
+    tres decisiones con retroalimentación y una entrevista para completar una agenda.
+    Incluye transcripción, dos tarjetas y soluciones. Los audios externos no están bajo esta licencia.
+  inLanguage: [es, fr]
+  isAccessibleForFree: true
+  datePublished: "2026-12-13"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - francés para principiantes
+    - frecuencia
+    - comprensión oral
+    - interacción oral
+  hasPart:
+    - id: https://getparle.app/french-phrases/je-lis-souvent-un-livre/
+      name: "Je lis souvent un livre."
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/moi-je-fais-du-sport-deux-fois-par-semaine/
+      name: "Moi, je fais du sport deux fois par semaine."
+      encodingFormat: text/html
