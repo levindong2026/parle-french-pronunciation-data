@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rue Express · A French directions game by Parle</title>
+<meta name="description" content="Navigate 24 street maps using French directions. Turn with the courier, then find the door on the correct side. Play in English with French clues and optional hints.">
+<style>
+*{box-sizing:border-box}body{background:#f9f4e8;margin:0;color:#102f38;font:16px/1.35 system-ui,sans-serif}main{margin:auto;max-width:740px;padding:12px}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}header{border-bottom:2px solid;padding-bottom:8px}b{font-size:21px;letter-spacing:-.6px}select,button{font:inherit;color:inherit;background:#fffdf6;border:1px solid #486168;border-radius:10px;min-height:44px;padding:6px 9px;cursor:pointer}button:hover,button:focus-visible{outline:3px solid #e89425;outline-offset:1px}section{display:grid;gap:18px;grid-template-columns:1fr 1fr;align-items:center;margin:16px 0}svg{display:block;width:100%;max-height:54vh}h1{font-size:clamp(21px,4vw,28px);margin:6px 0;line-height:1.14}p{margin:8px 0}small{font-weight:700;letter-spacing:.07em}#pad{display:flex;gap:6px}#pad button{flex:1;background:#123541;color:white;padding:10px 2px;font-weight:bold}#note{min-height:3em}#hint{color:#833216;font-weight:650}a{color:#125861}footer{border-top:1px solid;padding-top:10px;font-size:14px}figure{margin:0}figcaption{text-align:center;font-size:14px;margin-top:5px}#pad .next{background:#a62f22}@media(max-width:580px){section{display:block;margin:8px 0}svg{height:clamp(154px,32vh,265px)}#note{min-height:0}b{font-size:19px}p{margin:6px 0}}@media(min-width:581px) and (max-height:460px){main{padding:6px}section{margin:5px 0}p{margin:4px 0}#note{min-height:0}}
+</style>
+<main><header><b>Rue Express</b><select id="route" aria-label="Pick a route"></select><span id="score"></span></header>
+<section><figure><svg id="map" role="img" viewBox="0 0 300 300"></svg><figcaption id="heading"></figcaption></figure>
+<div><small id="step"></small><h1 id="clue" lang="fr" aria-live="polite"></h1><p id="guide"></p>
+<div id="pad"></div><p id="note" role="status"></p>
+<div class="row"><button id="help">English hint</button><button id="reset">Retry route</button></div><p id="hint"></p></div></section>
+<footer>Parle · 24 deliveries<a target="_blank" rel="noopener" href="https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/">Hear a turn and a location in French ↗</a></footer></main>
+<script>
+const routes=[[0, 1, 0], [1, 0, -1], [-1, -1, 0], [0, -1, 1], [0, -1, 0], [-1, 1, 0], [-1, -1, 0, 1], [1, -1, 0, -1], [1, 1, 0, 1], [0, -1, 0, -1], [0, 0, 1, 0], [-1, -1, -1, 0], [1, 1, 1, 0, 0], [0, -1, 0, -1, -1], [0, 0, -1, -1, 0], [1, -1, -1, 1, -1], [-1, 1, 1, -1, -1], [1, 1, 1, 0, 1], [1, -1, -1, 0, -1, 0], [-1, -1, 1, 1, 0, 0], [1, 1, 1, 0, 1, 0], [1, -1, -1, 0, 1, -1], [-1, -1, -1, 0, 0, 1], [1, -1, 0, -1, -1, 1]], el=id=>document.getElementById(id), names=['north','east','south','west'], dirs=['Left','Ahead','Right'], clues=['Tournez à gauche.','Continuez tout droit.','Tournez à droite.'], sites=['la pharmacie','la librairie','la boulangerie','la poste','la gare','la mairie'], done=new Set(), stars=new Set();
+let n,x,y,f,k,path,clean,won,side;
+routes.forEach((_,i)=>el('route').add(new Option('Route '+(i+1),i)));
+function start(i){
+ n=i;el('route').value=i;k=0;x=y=2;f=i<6?0:i%4;path=[[2,2]];won=false;clean=true;side=((i*7+Math.floor(i/3))%5)<2?-1:1;paint('Choose correctly without hints to earn a star.');
+}
+function draw(){
+ const pos=a=>30+60*a;
+ let s='<rect width="300" height="300" rx="22" fill="#f1d9a4"/>';
+ for(let r=0;r<4;r++)for(let c=0;c<4;c++){
+ const a=39+60*c,b=39+60*r;
+ s+='<rect x="'+a+'" y="'+b+'" width="42" height="42" rx="7" fill="'+(['#7caa90','#dc8d68','#84adae','#dfa644'][(c+3*r+n)%4])+'"/>';
+ s+='<path d="M'+(a+8)+' '+(b+12)+'h26m-26 8h14" stroke="#fff" stroke-opacity=".56" stroke-width="4"/>'}
+ for(let j=0;j<5;j++)s+='<path d="M30 '+pos(j)+'h240 M'+pos(j)+' 30v240" stroke="#fffaf1" stroke-width="12"/>';
+ s+='<polyline points="'+path.map(([a,b])=>pos(a)+','+pos(b)).join(' ')+'" fill="none" stroke="#174754" stroke-width="6" stroke-linejoin="round"/>';
+ s+='<circle cx="150" cy="150" r="6" fill="#174754"/><g transform="translate('+pos(x)+' '+pos(y)+') rotate('+f*90+')"><circle r="17" fill="#ae281f" stroke="white" stroke-width="2"/><path d="M0 -12L10 9 0 5 -10 9Z" fill="white"/></g>';
+ el('map').innerHTML=s;el('heading').textContent='Facing '+names[f]+' · row '+(y+1)+', column '+(x+1);el('map').setAttribute('aria-label',el('heading').textContent)
+}
+function paint(msg){
+ draw();const end=k===routes[n].length;
+ el('score').textContent=done.size+'/24 · ★ '+stars.size;
+ el('step').textContent=won?'DELIVERED':end?'FIND THE DOOR':'BLOCK '+(k+1)+' / '+routes[n].length;
+ el('clue').textContent=won?'Colis livré !':end?'C’est à '+(side<0?'gauche':'droite')+'.':clues[routes[n][k]+1];
+ el('guide').textContent=won?'You reached '+sites[n%6]+'.':end?'Stop at '+sites[n%6]+'. Which side is it on?':'Follow the French clue. Choose your next heading from the arrow’s point of view. North is up.';
+ el('note').textContent=msg;el('hint').textContent='';el('help').hidden=won;
+ let pad=el('pad');pad.replaceChildren();
+ for(const d of won?[2]:end?[-1,1]:[0,1,2,3]){
+ const btn=document.createElement('button');btn.textContent=won?(n===23?'Play again':'Next route'):end?dirs[d+1]:['↑ N','→ E','↓ S','← W'][d];if(won)btn.className='next';if(!won&&!end)btn.setAttribute('aria-label',names[d]);btn.onclick=()=>act(d);pad.append(btn)}
+}
+function act(d){
+ if(won){start((n+1)%24);return}
+ const end=k===routes[n].length, wanted=end?side:routes[n][k];
+ if(!end)d=(d-f+5)%4-1;
+ if(d!==wanted){clean=false;el('note').textContent=end?'Look for the side of the street. Stay where you are.':'Try again. '+(wanted===0?'Keep facing '+names[f]+'.':'Turn to face '+names[(f+wanted+4)%4]+'.');return}
+ if(end){done.add(n);if(clean)stars.add(n);won=true;paint(clean?'★ Perfect delivery without hints.':'Delivered. Retry without hints or mistakes for a star.');return}
+ f=(f+d+4)%4;x+=[0,1,0,-1][f];y+=[-1,0,1,0][f];path.push([x,y]);k++;paint('You rode one block '+names[f]+'.')
+}
+el('route').onchange=e=>start(+e.target.value);el('reset').onclick=()=>start(n);
+el('help').onclick=()=>{clean=false;el('hint').textContent=k===routes[n].length?'It’s on the '+(side===1?'right':'left')+'.':['Turn left.','Go straight.','Turn right.'][routes[n][k]+1]};
+start(0)
+</script></html>
