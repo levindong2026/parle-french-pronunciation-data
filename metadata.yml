@@ -1743,3 +1743,47 @@
     - id: https://getparle.app/french-phrases/oui-un-vol-part-dans-une-heure/
       name: "Un autre départ dans une heure"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/au-guichet/
+  name: "Au guichet : deux personnes ou deux trajets ? (FLE A1)"
+  description: >-
+    Demandez deux billets pour Lyon, répondez aux questions et corrigez une erreur avant de payer. Puis changez de rôle.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-12"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - français A1
+    - compréhension orale
+    - gare
+    - achat de billets
+  hasPart:
+    - id: https://getparle.app/french-phrases/combien-de-billets/
+      name: "La question sur le nombre"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/deux-billets-s-il-vous-plait/
+      name: "Demander deux billets"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/aller-simple-ou-aller-retour/
+      name: "La question sur le trajet"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/aller-simple-merci/
+      name: "Choisir un aller simple"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/bonjour-un-aller-retour-pour-paris/
+      name: "Demander un aller-retour"
+      encodingFormat: text/html
