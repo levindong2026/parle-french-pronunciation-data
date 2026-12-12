@@ -1821,3 +1821,42 @@
     - id: https://getparle.app/french-phrases/le-petit-dejeuner-est-inclus/
       name: "Vérifier si le petit-déjeuner est inclus"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/calme-le-jour-ou-la-nuit-a2.fr.md
+  name: "Un quartier calme, mais à quelle heure ?"
+  description: >-
+    Écoute et jeu de rôle en français A2. Distinguer une question d’un fait,
+    demander les heures de bruit et conseiller deux personnes qui dorment à
+    des moments différents. Trois modèles audio, deux cartes et un corrigé.
+  inLanguage: fr
+  isAccessibleForFree: true
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - français A2
+    - interaction orale
+    - horaires
+    - quartier
+  hasPart:
+    - id: https://getparle.app/french-phrases/pourquoi-tu-n-aimes-pas-ce-quartier/
+      name: "Demander un avis sur un quartier"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/parce-qu-il-y-a-trop-de-bruit-la-nuit/
+      name: "Donner une raison"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/et-le-jour-c-est-calme/
+      name: "Vérifier si le quartier est calme le jour"
+      encodingFormat: text/html

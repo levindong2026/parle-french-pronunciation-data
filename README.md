@@ -1,5 +1,7 @@
 # Parle French pronunciation datasets
 
+[Quiet by day or by night?](worksheets/calme-le-jour-ou-la-nuit-a2.fr.md) — an A2 listening puzzle in French. Ask for precise times, match two streets to two sleepers and reconsider when a shift changes. Includes three audio prompts and a key.
+
 [Which hotel room costs less for the weekend?](worksheets/petit-dejeuner-compris-a2.fr.md) — an A2 telephone role-play with two listening prompts. Change one breakfast plan and compare the totals again. Includes printable roles and a key in French.
 
 [Can we still get into the museum?](worksheets/visite-au-musee-a2.fr.md) — an editable A2 pair activity in French. Negotiate opening hours, last admission and ticket price in two rounds, then confirm a workable visit. Includes a teacher key.
