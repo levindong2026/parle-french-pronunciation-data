@@ -1,5 +1,7 @@
 # Ressources ouvertes de prononciation française Parle
 
+[Tournez à gauche ou c’est à gauche ?](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/itineraire/) — 24 trajets à dicter en binôme. Le guide donne les consignes et son partenaire trace chaque étape avant de vérifier le côté de la rue.
+
 [On se retrouve où et à quelle heure ?](examples/rendez-vous-a-deux-a1.ipynb) — un jeu A1 à deux avec deux modèles audio, un imprévu et 18 variantes. L’exemple avec corrigé est prêt à imprimer.
 
 [Un quartier calme, mais à quelle heure ?](worksheets/calme-le-jour-ou-la-nuit-a2.fr.md) — trois modèles audio et deux appels A2 pour distinguer un fait d’une supposition et conseiller deux personnes aux horaires différents. Avec corrigé.

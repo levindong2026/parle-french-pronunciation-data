@@ -1969,3 +1969,40 @@
     - id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/retour-indices-a2.ja.md
       name: "聞き返して確かめるペア練習"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/itineraire/
+  name: "Tournez à gauche ou c’est à gauche ? 24 trajets à dicter en binôme"
+  description: >-
+    Jeu oral de français A1. Une personne dicte les étapes et l’autre les trace
+    sur une grille. Le corrigé distingue trajet et position de la porte. Trois
+    modèles audio externes complètent la fiche et gardent leurs propres licences.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-13"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+  keywords:
+    - français langue étrangère
+    - orientation
+    - compréhension orale
+  hasPart:
+    - id: https://getparle.app/french-phrases/tournez-a-gauche-puis-tout-droit/
+      name: "Tournez à gauche, puis tout droit."
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/
+      name: "Tournez à droite, puis c’est à gauche."
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/vous-pouvez-repeter/
+      name: "Vous pouvez répéter ?"
+      encodingFormat: text/html

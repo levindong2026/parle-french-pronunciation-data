@@ -1,0 +1,71 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tournez à gauche ou c’est à gauche ? 24 trajets à dicter en binôme | Parle</title>
+<link rel="canonical" href="https://levindong2026.github.io/parle-french-pronunciation-data/atelier/itineraire/">
+<meta name="description" content="Exercice oral de français A1 à deux. Donnez des indications, tracez le trajet sur une grille et trouvez la bonne porte. 24 corrigés et trois modèles audio.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f4e9;color:#15353c;font:17px/1.5 system-ui,sans-serif}main{width:min(94%,42rem);margin:1rem auto 3rem}nav,.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}a{color:#005a68;text-underline-offset:3px}h1{font:700 clamp(1.85rem,5vw,2.65rem)/1.09 Georgia,serif;margin:1rem 0}h2{font-size:1.15rem}button,select,summary{min-height:44px;cursor:pointer;font:inherit;font-weight:650;padding:.5rem;color:inherit}button,select{background:white;border:1px solid #557177;border-radius:9px}summary{color:#91351e}details{border-top:1px solid #adc1be;padding:.4rem 0}button[aria-pressed=true]{background:#113e49;color:white}ol,ul{padding-left:1.5rem}li{margin:.42rem 0}.bar{margin:1rem 0}.grid{display:grid;grid-template-columns:repeat(5,1fr);max-width:330px;gap:5px;margin:auto;background:#c0d4cc;padding:6px;border-radius:14px}.grid button{padding:0;font-size:1rem}.grid .used{background:#fae2ac}.grid .here{background:#a12a1c;color:white}#where{text-align:center;font-weight:bold}#say{font-size:1.1rem}#result{padding:.6rem;background:#fff}*:focus-visible{outline:3px solid #116adb;outline-offset:2px}footer{font-size:.9rem;margin-top:2rem}@media print{.bar button,nav,footer{display:none}details,.grid{break-inside:avoid}}
+</style>
+<main><nav><a href="../">← Atelier Parle</a><strong>A1 · 2 personnes · 8 min</strong></nav>
+<h1>Tournez à gauche<br>ou c’est à gauche ?</h1>
+<p>Un guide, un livreur. Sur deux écrans, choisissez le même trajet. Sur papier, dessinez cinq rangées de cinq points. Notez les colonnes de A à E et les lignes de 1 à 5, du haut vers le bas.</p>
+<div class="bar"><label>Trajet <select id="route"></select></label><button id="reset">Recommencer</button></div>
+<p id="start"></p>
+<details id="guide"><summary>Guide · Mes consignes</summary>
+<p>Cachez vos consignes à votre partenaire. Lisez une phrase à la fois. Attendez son « D’accord » avant de continuer. Ne lisez pas le corrigé.</p><ol id="say"></ol></details>
+<details open id="driver"><summary>Livreur · Mon plan</summary>
+<p>Le nord est en haut. Touchez le point voisin après chaque consigne. Pour tourner, imaginez que vous regardez dans le sens de la flèche. À la dernière phrase, arrêtez-vous et choisissez un côté.</p>
+<div id="map" class="grid"></div><p id="where" role="status"></p>
+<div class="bar"><button id="undo">Reculer d’un pas</button><button id="left">À gauche</button><button id="right">À droite</button></div>
+<p id="result" role="status">Annoncez votre réponse au guide avant de vérifier.</p></details>
+<details id="answer"><summary>Après le trajet · Comparer avec le corrigé</summary><p id="key"></p>
+<p>En cas de désaccord, trouvez le premier point différent. Le guide répète la consigne. Le livreur la reformule. Puis échangez les rôles et choisissez un autre trajet.</p></details>
+<h2>À l’oreille · Faut-il encore tourner ?</h2>
+<p>Écoutez les deux premières phrases sans lire leur transcription. Après le premier virage, que faites-vous ?</p>
+<ol><li><a href="https://getparle.app/french-phrases/tournez-a-gauche-puis-tout-droit/">Écouter le trajet 1</a></li>
+<li><a href="https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/">Écouter le trajet 2</a></li>
+<li>Vous avez perdu le fil ? <a href="https://getparle.app/french-phrases/vous-pouvez-repeter/">Écouter comment demander de répéter</a>.</li></ol>
+<details><summary>Comparer mes gestes</summary><p>1. Après le virage à gauche, continuez tout droit. 2. Après le virage à droite, cherchez la destination sur votre gauche. « C’est à gauche » donne une position. « Tournez à gauche » demande de changer de direction.</p></details>
+<p>À vous de créer un trajet de trois étapes. Votre partenaire doit pouvoir le refaire sans regarder votre feuille.</p>
+<a href="../../rue-express/">S’entraîner en solo avec Rue Express (consignes en anglais)</a>
+<footer>Parle · Tingnova Inc. · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> pour la fiche. Les enregistrements externes gardent leurs conditions propres.</footer></main>
+<script>
+const routes=[[0, 1, 0], [1, 0, -1], [-1, -1, 0], [0, -1, 1], [0, -1, 0], [-1, 1, 0], [-1, -1, 0, 1], [1, -1, 0, -1], [1, 1, 0, 1], [0, -1, 0, -1], [0, 0, 1, 0], [-1, -1, -1, 0], [1, 1, 1, 0, 0], [0, -1, 0, -1, -1], [0, 0, -1, -1, 0], [1, -1, -1, 1, -1], [-1, 1, 1, -1, -1], [1, 1, 1, 0, 1], [1, -1, -1, 0, -1, 0], [-1, -1, 1, 1, 0, 0], [1, 1, 1, 0, 1, 0], [1, -1, -1, 0, 1, -1], [-1, -1, -1, 0, 0, 1], [1, -1, 0, -1, -1, 1]], el=id=>document.getElementById(id), label=i=>'ABCDE'[i%5]+(1+Math.floor(i/5)),arrow=['↑','→','↓','←'],compass=['nord','est','sud','ouest'],move=[-5,1,5,-1];
+let i,first,path,key,side,face;
+routes.forEach((r,n)=>el('route').add(new Option(n+1,n)));
+const last=a=>a[a.length-1];
+function paint(){
+ const b=last(path),h=path.length===1?first:move.indexOf(b-path[path.length-2]);
+ [...el('map').children].forEach((x,n)=>{x.className=n===b?'here':path.includes(n)?'used':'';x.textContent=label(n)+(n===b?' '+arrow[h]:'');x.setAttribute('aria-label',label(n)+(n===b?', vers le '+compass[h]:''))});
+ el('where').textContent=path.map(label).join(' → ')+' · '+compass[h];
+ for(let id of ['left','right'])el(id).setAttribute('aria-pressed','false');
+ el('result').textContent='Annoncez votre réponse au guide avant de vérifier.';
+}
+function start(){
+ i=+el('route').value;first=i<6?0:i%4;face=first;path=[12];key=[12];side=(i*7+Math.floor(i/3))%5<2?'gauche':'droite';
+ el('start').textContent='Départ en C3, vers le '+compass[first]+'. Un déplacement = une rue jusqu’au prochain point.';
+ el('guide').open=el('answer').open=false;el('driver').open=true;
+ el('say').replaceChildren();
+ for(const turn of routes[i]){
+ face=(face+turn+4)%4;key.push(last(key)+move[face]);
+ const li=document.createElement('li');li.textContent=['Tournez à gauche.','Continuez tout droit.','Tournez à droite.'][turn+1];el('say').append(li)
+ }
+ const li=document.createElement('li');li.textContent='C’est à '+side+'.';el('say').append(li);
+ el('key').textContent=key.map(label).join(' → ')+'. Vous regardez vers le '+compass[face]+'. La porte est à '+side+'.';paint()
+}
+for(let n=0;n<25;n++){
+ const b=document.createElement('button');b.onclick=()=>{
+ const a=last(path);
+ if(Math.abs(a%5-n%5)+Math.abs(Math.floor(a/5)-Math.floor(n/5))!==1){el('where').textContent='Un point voisin, sans diagonale.';return}
+ if(path.length===key.length){el('where').textContent='Trajet terminé. Choisissez un côté ou reculez.';return}
+ path.push(n);paint()};el('map').append(b)
+}
+el('undo').onclick=()=>{if(path.length>1)path.pop();paint()};
+for(const id of ['left','right'])el(id).onclick=()=>{
+ paint();
+ if(path.length<key.length){el('result').textContent='Il reste des étapes. Demandez la suite.';return}
+ el(id).setAttribute('aria-pressed','true');
+ const miss=path.findIndex((v,k)=>key[k]!==v);
+ el('result').textContent=miss!==-1?'Reprenez à partir de '+label(path[miss-1])+'. Faites répéter la consigne '+miss+'.':(id==='left'?'gauche':'droite')===side?'Bravo ! Trajet et côté corrects. Changez de rôle.':'Bon trajet. Vérifiez le côté sans changer de direction.'
+};
+el('route').onchange=el('reset').onclick=start;start();
+</script></html>
