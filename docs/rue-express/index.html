@@ -9,7 +9,7 @@
 <div><small id="step"></small><h1 id="clue" lang="fr" aria-live="polite"></h1><p id="guide"></p>
 <p id="keys"></p><div id="pad"></div><p id="note" role="status"></p>
 <div class="row"><button id="help">English hint</button><button id="reset">Retry route</button></div><p id="hint"></p></div></section>
-<footer><a lang="ja" hreflang="ja" href="ja/">日本語で遊ぶ</a>Parle · 24 deliveries<a target="_blank" rel="noopener" href="https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/">Hear a turn and a location in French ↗</a></footer></main>
+<footer><a lang="de" hreflang="de" href="de/">Deutsch</a><a lang="ja" hreflang="ja" href="ja/">日本語で遊ぶ</a>Parle · 24 deliveries<a target="_blank" rel="noopener" href="https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/">Hear a turn and a location in French ↗</a></footer></main>
 <script>
 const routes=[[0, 1, 0], [1, 0, -1], [-1, -1, 0], [0, -1, 1], [0, -1, 0], [-1, 1, 0], [-1, -1, 0, 1], [1, -1, 0, -1], [1, 1, 0, 1], [0, -1, 0, -1], [0, 0, 1, 0], [-1, -1, -1, 0], [1, 1, 1, 0, 0], [0, -1, 0, -1, -1], [0, 0, -1, -1, 0], [1, -1, -1, 1, -1], [-1, 1, 1, -1, -1], [1, 1, 1, 0, 1], [1, -1, -1, 0, -1, 0], [-1, -1, 1, 1, 0, 0], [1, 1, 1, 0, 1, 0], [1, -1, -1, 0, 1, -1], [-1, -1, -1, 0, 0, 1], [1, -1, 0, -1, -1, 1]], el=id=>document.getElementById(id), names=['north','east','south','west'], dirs=['Left','Ahead','Right'], clues=['Tournez à gauche.','Continuez tout droit.','Tournez à droite.'], sites=['la pharmacie','la librairie','la boulangerie','la poste','la gare','la mairie'], done=new Set(), stars=new Set();
 let n,x,y,f,k,path,clean,won,side;
