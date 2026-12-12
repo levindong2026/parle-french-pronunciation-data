@@ -1,0 +1,83 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rue Express · フランス語で道案内に挑戦｜Parle</title>
+<meta name="description" content="フランス語の指示を読んで、24のルートを配達しよう。曲がる方向と建物の位置の違いを日本語のヒントで確認し、最後に音声で復習できます。">
+<style>
+*{box-sizing:border-box}body{background:#f9f4e8;margin:0;color:#102f38;font:16px/1.35 system-ui,sans-serif}main{margin:auto;max-width:740px;padding:12px}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}header{border-bottom:2px solid;padding-bottom:8px}b{font-size:21px;letter-spacing:-.6px}select,button{font:inherit;color:inherit;background:#fffdf6;border:1px solid #486168;border-radius:10px;min-height:44px;padding:6px 9px;cursor:pointer}button:hover,button:focus-visible{outline:3px solid #e89425;outline-offset:1px}section{display:grid;gap:18px;grid-template-columns:1fr 1fr;align-items:center;margin:16px 0}svg{display:block;width:100%;max-height:54vh}h1{font-size:clamp(21px,4vw,28px);margin:6px 0;line-height:1.14}p{margin:8px 0}small{font-weight:700;letter-spacing:.07em}#pad{display:flex;gap:6px}#pad button{flex:1;background:#123541;color:white;padding:10px 2px;font-weight:bold}#note{min-height:3em}#hint{color:#833216;font-weight:650}a{color:#125861}footer{border-top:1px solid;padding-top:10px;font-size:14px}figure{margin:0}figcaption{text-align:center;font-size:14px;margin-top:5px}#pad .next{background:#a62f22}@media(max-width:580px){section{display:block;margin:8px 0}svg{height:clamp(154px,32vh,265px)}#note{min-height:0}b{font-size:19px}p{margin:6px 0}}@media(min-width:581px) and (max-height:460px){main{padding:6px}section{margin:5px 0}p{margin:4px 0}#note{min-height:0}}
+:focus-visible{outline:3px solid #a62f22;outline-offset:3px}#keys{font-size:14px;color:#184955}details{margin:12px 0;line-height:1.65}summary{cursor:pointer;padding:10px 0;font-weight:bold}h1{font-family:system-ui,sans-serif}#pad button{white-space:nowrap}</style>
+<main><header><b>Rue Express</b><select id="route" aria-label="配達ルートを選ぶ"></select><span id="score"></span></header>
+<section><figure><svg id="map" role="img" viewBox="0 0 300 300"></svg><figcaption id="heading"></figcaption></figure>
+<div><small id="step"></small><h1 id="clue" lang="fr" aria-live="polite"></h1><p id="guide"></p>
+<p id="keys"></p><div id="pad"></div><p id="note" role="status"></p>
+<div class="row"><button id="help">日本語のヒント</button><button id="reset">やり直す</button></div><p id="hint"></p></div></section>
+<footer><a href="../" lang="en">English</a> Parle · 全24ルート<a target="_blank" rel="noopener" href="https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/">右折と建物の位置を音声で復習 ↗</a></footer>
+<details><summary>配達後の聞き取り練習（音声はフランス語、解説は英語）</summary>
+<p>まずは地図を見ずに、指で道順をたどってみましょう。二つ目の指示で、もう一度曲がりますか？</p>
+<ol><li><a href="https://getparle.app/french-phrases/tournez-a-gauche-puis-tout-droit/" target="_blank" rel="noopener">左折の後を聞く ↗</a></li><li>上の「右折と建物の位置」を聞きます。</li></ol>
+<details><summary>答えとポイント</summary>
+<p>① 左折して、そのまま直進します。<span lang="fr">tout droit</span> は「まっすぐ」です。</p>
+<p>② 右折して、左側にある建物を探します。<span lang="fr">C’est à gauche.</span> は場所を示します。左折する指示なら <span lang="fr">Tournez à gauche.</span> です。</p>
+</details></details></main>
+<script>
+const routes=[[0, 1, 0], [1, 0, -1], [-1, -1, 0], [0, -1, 1], [0, -1, 0], [-1, 1, 0], [-1, -1, 0, 1], [1, -1, 0, -1], [1, 1, 0, 1], [0, -1, 0, -1], [0, 0, 1, 0], [-1, -1, -1, 0], [1, 1, 1, 0, 0], [0, -1, 0, -1, -1], [0, 0, -1, -1, 0], [1, -1, -1, 1, -1], [-1, 1, 1, -1, -1], [1, 1, 1, 0, 1], [1, -1, -1, 0, -1, 0], [-1, -1, 1, 1, 0, 0], [1, 1, 1, 0, 1, 0], [1, -1, -1, 0, 1, -1], [-1, -1, -1, 0, 0, 1], [1, -1, 0, -1, -1, 1]], el=id=>document.getElementById(id), names=['北','東','南','西'], dirs=['左側','直進','右側'], clues=['Tournez à gauche.','Continuez tout droit.','Tournez à droite.'], sites=['la pharmacie','la librairie','la boulangerie','la poste','la gare','la mairie'], done=new Set(), stars=new Set();
+let n,x,y,f,k,path,clean,won,side;
+routes.forEach((_,i)=>el('route').add(new Option('ルート '+(i+1),i)));
+function start(i){
+ n=i;el('route').value=i;k=0;x=y=2;f=i<6?0:i%4;path=[[2,2]];won=false;clean=true;side=((i*7+Math.floor(i/3))%5)<2?-1:1;paint('ヒントなしで全問正解すると★がつきます。');
+}
+function draw(){
+ const pos=a=>30+60*a;
+ let s='<rect width="300" height="300" rx="22" fill="#f1d9a4"/>';
+ for(let r=0;r<4;r++)for(let c=0;c<4;c++){
+ const a=39+60*c,b=39+60*r;
+ s+='<rect x="'+a+'" y="'+b+'" width="42" height="42" rx="7" fill="'+(['#7caa90','#dc8d68','#84adae','#dfa644'][(c+3*r+n)%4])+'"/>';
+ s+='<path d="M'+(a+8)+' '+(b+12)+'h26m-26 8h14" stroke="#fff" stroke-opacity=".56" stroke-width="4"/>'}
+ for(let j=0;j<5;j++)s+='<path d="M30 '+pos(j)+'h240 M'+pos(j)+' 30v240" stroke="#fffaf1" stroke-width="12"/>';
+ s+='<polyline points="'+path.map(([a,b])=>pos(a)+','+pos(b)).join(' ')+'" fill="none" stroke="#174754" stroke-width="6" stroke-linejoin="round"/>';
+ s+='<circle cx="150" cy="150" r="6" fill="#174754"/><g transform="translate('+pos(x)+' '+pos(y)+') rotate('+f*90+')"><circle r="17" fill="#ae281f" stroke="white" stroke-width="2"/><path d="M0 -12L10 9 0 5 -10 9Z" fill="white"/></g>';
+ el('map').innerHTML=s;el('heading').textContent=names[f]+'向き ・ 上から'+(y+1)+'行目、左から'+(x+1)+'列目';el('map').setAttribute('aria-label',el('heading').textContent)
+}
+function paint(msg){
+ draw();const end=k===routes[n].length;
+ el('score').textContent=done.size+'/24 · ★ '+stars.size;
+ el('step').textContent=won?'配達完了':end?'入口はどちら側？':'区間 '+(k+1)+' / '+routes[n].length;
+ el('clue').textContent=won?'Colis livré !':end?'C’est à '+(side<0?'gauche':'droite')+'.':clues[routes[n][k]+1];
+ const place=['薬局','書店','パン屋','郵便局','駅','市役所'][n%6];
+ el('guide').textContent=won?place+'（'+sites[n%6]+'）に配達しました。':end?place+'の前で止まり、進行方向から見て左右どちらにあるか選びましょう。':'地図の上が北です。赤い矢印の向きを基準に、次に進む方角を選びましょう。';
+ el('keys').textContent=won?(n===23?'Enterで最初から。':'Enterで次のルートへ。'):end?'← または → で選択。':'方角をタップするか矢印キーで移動。スペースで直進。';
+ el('note').textContent=msg;el('hint').textContent='';el('help').hidden=won;
+ let pad=el('pad');pad.replaceChildren();
+ for(const d of won?[2]:end?[-1,1]:[0,1,2,3]){
+ const btn=document.createElement('button');btn.textContent=won?(n===23?'もう一度':'次のルートへ'):end?dirs[d+1]:['↑ 北','→ 東','↓ 南','← 西'][d];if(won)btn.className='next';if(!won&&!end)btn.setAttribute('aria-label',names[d]);btn.onclick=()=>act(d);pad.append(btn)}
+}
+function act(d){
+ if(won){start((n+1)%24);return}
+ const end=k===routes[n].length, wanted=end?side:routes[n][k];
+ if(!end)d=(d-f+5)%4-1;
+ if(d!==wanted){clean=false;el('note').textContent=end?'移動せず、道のどちら側にあるか選び直しましょう。':'もう一度。'+(wanted===0?names[f]+'に向かって直進します。':names[(f+wanted+4)%4]+'を向くように曲がります。');return}
+ if(end){done.add(n);if(clean)stars.add(n);won=true;paint(clean?'★ ヒントなしで全問正解！':'配達完了。ヒントなしで全問正解すると★がつきます。');return}
+ f=(f+d+4)%4;x+=[0,1,0,-1][f];y+=[-1,0,1,0][f];path.push([x,y]);k++;paint(names[f]+'へ1区画進みました。')
+}
+el('route').onchange=e=>start(+e.target.value);el('reset').onclick=()=>start(n);
+el('help').onclick=()=>{clean=false;el('hint').textContent=k===routes[n].length?(side===1?'右':'左')+'側にあります。':['左に曲がってください。','まっすぐ進んでください。','右に曲がってください。'][routes[n][k]+1]};
+document.addEventListener('keydown',event=>{
+ if(event.defaultPrevented||event.ctrlKey||event.altKey||event.metaKey||event.isComposing)return;
+ const target=event.target;
+ if(target.closest?.('select,input,textarea,a,[contenteditable]'))return;
+ const key=event.key;
+ if(target.closest?.('button')&&(key==='Enter'||key===' '))return;
+ const compass=['ArrowUp','ArrowRight','ArrowDown','ArrowLeft'].indexOf(key);
+ let move;
+ if(won){
+  if(key!=='Enter'&&key!==' ')return;
+  move=2;
+ }else if(k===routes[n].length){
+  if(compass!==1&&compass!==3)return;
+  move=compass===1?1:-1;
+ }else if(key===' ')move=f;
+ else if(compass>=0)move=compass;
+ else return;
+ event.preventDefault();
+ if(!event.repeat)act(move);
+});
+start(0)
+</script></html>
