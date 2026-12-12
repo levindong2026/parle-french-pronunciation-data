@@ -1787,3 +1787,37 @@
     - id: https://getparle.app/french-phrases/bonjour-un-aller-retour-pour-paris/
       name: "Demander un aller-retour"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/petit-dejeuner-compris-a2.fr.md
+  name: "À l’hôtel, quel prix pour tout le séjour ?"
+  description: >-
+    Jeu de rôle en français A2 pour demander un tarif par nuit, vérifier le supplément
+    par personne et confirmer un prix total. Deux appels et un message écrit avec corrigé.
+  inLanguage: fr
+  isAccessibleForFree: true
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - français A2
+    - interaction orale
+    - tarifs hôteliers
+  hasPart:
+    - id: https://getparle.app/french-phrases/c-est-combien-par-nuit/
+      name: "Demander le tarif par nuit"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/le-petit-dejeuner-est-inclus/
+      name: "Vérifier si le petit-déjeuner est inclus"
+      encodingFormat: text/html

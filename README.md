@@ -1,5 +1,7 @@
 # Parle French pronunciation datasets
 
+[Which hotel room costs less for the weekend?](worksheets/petit-dejeuner-compris-a2.fr.md) — an A2 telephone role-play with two listening prompts. Change one breakfast plan and compare the totals again. Includes printable roles and a key in French.
+
 [Can we still get into the museum?](worksheets/visite-au-musee-a2.fr.md) — an editable A2 pair activity in French. Negotiate opening hours, last admission and ticket price in two rounds, then confirm a workable visit. Includes a teacher key.
 
 [Did the workshop move rooms or change time?](worksheets/atelier-salle-ou-heure-a2.fr.md) — an editable A2 information-gap activity in French. Two pairs of cards and a short written follow-up practise confirming which details changed.
