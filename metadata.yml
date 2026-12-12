@@ -1667,3 +1667,40 @@
     - id: https://getparle.app/french-phrases/moi-je-fais-du-sport-deux-fois-par-semaine/
       name: "Écouter la réponse B sur le sport"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/tourner-ou-reperer/
+  name: "À droite : tourner ou chercher un bâtiment ? (FLE A1)"
+  description: >-
+    Distinguez une direction d’une position à partir de deux réponses enregistrées.
+    Suivez un trajet sur un plan interactif, repérez la poste, puis guidez un ami
+    vers un autre bâtiment. Trois choix commentés et deux exemples de réponse.
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-12"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - français A1
+    - compréhension orale
+    - itinéraire
+    - repérage dans la ville
+  hasPart:
+    - id: https://getparle.app/french-phrases/la-gare-est-a-droite/
+      name: "La gare : situer un lieu"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/
+      name: "La poste : distinguer le virage et le côté de la rue"
+      encodingFormat: text/html
