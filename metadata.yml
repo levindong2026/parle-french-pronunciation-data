@@ -1704,3 +1704,42 @@
     - id: https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/
       name: "La poste : distinguer le virage et le côté de la rue"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/tableau-des-departs/
+  name: "Vol retardé ou annulé ? Lisez le tableau des départs (FLE A2)"
+  description: >-
+    Écoutez trois annonces à l’aéroport. Calculez deux heures de départ, repérez le vol annulé et expliquez le changement à un proche.
+    Comparez les expressions « d’une heure » et « dans une heure ».
+  inLanguage: fr
+  isAccessibleForFree: true
+  datePublished: "2026-12-12"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - français A2
+    - compréhension orale
+    - aéroport
+    - horaires
+  hasPart:
+    - id: https://getparle.app/french-phrases/bonjour-votre-vol-est-retarde-de-deux-heures/
+      name: "Un retard de deux heures"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/desole-votre-vol-est-annule/
+      name: "Une annulation"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/oui-un-vol-part-dans-une-heure/
+      name: "Un autre départ dans une heure"
+      encodingFormat: text/html
