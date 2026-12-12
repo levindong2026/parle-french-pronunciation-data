@@ -1930,3 +1930,42 @@
     - id: https://getparle.app/french-phrases/moi-je-fais-du-sport-deux-fois-par-semaine/
       name: "Moi, je fais du sport deux fois par semaine."
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/retour-ja/
+  name: "フランス語の retour はどの意味？ 読解と聞き返しの練習（A2）"
+  description: >-
+    9問の読解ゲームで帰り・意見・返品を区別します。返信例と日本語解説付き。
+    ペア練習では曖昧な依頼を聞き返し、行動と条件を確認します。
+    外部の音声はライセンスの対象外です。
+  inLanguage: [ja, fr]
+  isAccessibleForFree: true
+  datePublished: "2026-12-13"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - フランス語
+    - 読解
+    - interaction orale
+    - polysémie
+  hasPart:
+    - id: https://getparle.app/french-phrases/depart-a-10-heures-retour-a-20-heures/
+      name: "Départ à 10 heures, retour à 20 heures ?"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/exactement-ensuite-vous-me-faites-un-retour/
+      name: "Exactement. Ensuite, vous me faites un retour."
+      encodingFormat: text/html
+    - id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/worksheets/retour-indices-a2.ja.md
+      name: "聞き返して確かめるペア練習"
+      encodingFormat: text/html
