@@ -1,5 +1,7 @@
 # Parle French pronunciation datasets
 
+[Can you agree on a meeting time and place?](examples/rendez-vous-a-deux-a1.ipynb) — an A1 pair game with two listening prompts, a last-minute change and 18 printable card combinations. Play the saved example without running code.
+
 [Quiet by day or by night?](worksheets/calme-le-jour-ou-la-nuit-a2.fr.md) — an A2 listening puzzle in French. Ask for precise times, match two streets to two sleepers and reconsider when a shift changes. Includes three audio prompts and a key.
 
 [Which hotel room costs less for the weekend?](worksheets/petit-dejeuner-compris-a2.fr.md) — an A2 telephone role-play with two listening prompts. Change one breakfast plan and compare the totals again. Includes printable roles and a key in French.

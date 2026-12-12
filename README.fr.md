@@ -1,5 +1,7 @@
 # Ressources ouvertes de prononciation française Parle
 
+[On se retrouve où et à quelle heure ?](examples/rendez-vous-a-deux-a1.ipynb) — un jeu A1 à deux avec deux modèles audio, un imprévu et 18 variantes. L’exemple avec corrigé est prêt à imprimer.
+
 [Un quartier calme, mais à quelle heure ?](worksheets/calme-le-jour-ou-la-nuit-a2.fr.md) — trois modèles audio et deux appels A2 pour distinguer un fait d’une supposition et conseiller deux personnes aux horaires différents. Avec corrigé.
 
 [À l’hôtel, quel prix pour tout le séjour ?](worksheets/petit-dejeuner-compris-a2.fr.md) — deux appels A2 pour distinguer le prix par nuit du supplément par personne. Deux modèles audio, des cartes et un corrigé.
