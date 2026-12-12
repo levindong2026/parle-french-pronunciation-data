@@ -2006,3 +2006,40 @@
     - id: https://getparle.app/french-phrases/vous-pouvez-repeter/
       name: "Vous pouvez répéter ?"
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://github.com/levindong2026/parle-french-pronunciation-data/blob/main/examples/pieces-et-chambres-a2.es.ipynb
+  name: "¿Tres estancias o tres dormitorios? Pièces et chambres"
+  description: >-
+    Francés A2 con instrucciones en español. Identifica un piso a partir de tres
+    pistas orales y practica con doce tarjetas de conversación y soluciones.
+  inLanguage: [fr, es]
+  isAccessibleForFree: true
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/lesson_plan
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - français A2
+    - logement
+    - interacción oral
+  hasPart:
+    - id: https://getparle.app/french-phrases/il-y-a-combien-de-pieces/
+      name: "Il y a combien de pièces ?"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/il-y-a-trois-pieces-une-cuisine-un-salon-et-une-chambre/
+      name: "Il y a trois pièces : une cuisine, un salon et une chambre."
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/j-habite-dans-un-appartement-au-troisieme-etage/
+      name: "J'habite dans un appartement au troisième étage."
+      encodingFormat: text/html

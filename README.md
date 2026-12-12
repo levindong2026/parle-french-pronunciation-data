@@ -1,5 +1,7 @@
 # Parle French pronunciation datasets
 
+[¿Tres estancias o tres dormitorios?](examples/pieces-et-chambres-a2.es.ipynb) — match a spoken French description to a flat, then change one clue. Spanish instructions, three listening prompts and twelve ready-to-use A2 role cards.
+
 [Which *retour* do you mean?](worksheets/retour-indices-a2.ja.md) — an A2 French information gap with Japanese instructions. Ask a follow-up question before booking a train, giving feedback or returning a sweater. Includes two listening prompts and a [nine-message solo game](https://levindong2026.github.io/parle-french-pronunciation-data/atelier/retour-ja/).
 
 [Can you agree on a meeting time and place?](examples/rendez-vous-a-deux-a1.ipynb) — an A1 pair game with two listening prompts, a last-minute change and 18 printable card combinations. Play the saved example without running code.
