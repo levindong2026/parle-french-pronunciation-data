@@ -2093,7 +2093,7 @@
   name: "French at the ticket counter: twelve decisions"
   description: >-
     Choose and correct a rail ticket in French. Twelve scenario cards with
-    explanations, an editable Markdown deck and a partner role-play.
+    explanations, an editable Markdown deck, a Moodle GIFT question bank and a partner role-play.
     English instructions. The four linked audio examples are licensed separately.
   inLanguage: [en, fr]
   isAccessibleForFree: true
@@ -2113,6 +2113,7 @@
     - français langue étrangère
     - transport ferroviaire
     - French A1–A2
+    - Moodle GIFT
   hasPart:
     - id: https://getparle.app/french-phrases/aller-simple-ou-aller-retour/
       name: "Aller simple ou aller-retour ?"
@@ -2125,4 +2126,7 @@
       encodingFormat: text/html
     - id: https://getparle.app/french-phrases/y-a-t-il-un-autre-train/
       name: "Y a-t-il un autre train ?"
+      encodingFormat: text/html
+    - id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/au-billet/moodle.html
+      name: "Moodle GIFT question bank and teacher guide"
       encodingFormat: text/html
