@@ -2085,3 +2085,44 @@
     - id: https://getparle.app/french-phrases/je-te-le-recommande/
       name: "Je te le recommande."
       encodingFormat: text/html
+
+- "@context": https://schema.org/
+  type: LearningResource
+  creativeWorkStatus: Published
+  id: https://levindong2026.github.io/parle-french-pronunciation-data/atelier/au-billet/
+  name: "French at the ticket counter: twelve decisions"
+  description: >-
+    Choose and correct a rail ticket in French. Twelve scenario cards with
+    explanations, an editable Markdown deck and a partner role-play.
+    English instructions. The four linked audio examples are licensed separately.
+  inLanguage: [en, fr]
+  isAccessibleForFree: true
+  datePublished: "2026-12-13"
+  license: https://creativecommons.org/licenses/by/4.0/
+  creator:
+    - type: Organization
+      name: Tingnova Inc.
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n059
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/drill_and_practice
+    - https://w3id.org/kim/hcrt/worksheet
+  keywords:
+    - français langue étrangère
+    - transport ferroviaire
+    - French A1–A2
+  hasPart:
+    - id: https://getparle.app/french-phrases/aller-simple-ou-aller-retour/
+      name: "Aller simple ou aller-retour ?"
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/le-prochain-train-part-a-neuf-heures-quinze/
+      name: "Le prochain train part à neuf heures quinze."
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/bonjour-il-y-a-une-erreur-sur-mon-billet/
+      name: "Bonjour, il y a une erreur sur mon billet."
+      encodingFormat: text/html
+    - id: https://getparle.app/french-phrases/y-a-t-il-un-autre-train/
+      name: "Y a-t-il un autre train ?"
+      encodingFormat: text/html
