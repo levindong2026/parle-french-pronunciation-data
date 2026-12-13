@@ -1,0 +1,86 @@
+// French at the ticket counter · Parle (Tingnova Inc.) · CC BY 4.0
+// The source cards, audio links and teacher instructions are available in the companion directory.
+
+::French rail 01::[plain]You need to travel to Lyon and back. What do you ask for? {
+~Un aller simple pour Lyon.
+=Un aller-retour pour Lyon.
+~Un retour de Lyon uniquement.
+####An aller-retour includes both legs. An aller simple only covers one direction.
+}
+
+::French rail 02::[plain]The clerk asks « Combien de voyageurs ? » You are alone, travelling there and back. Say how many people. {
+=Une personne.
+~Deux personnes.
+~Deux trajets.
+####A return journey has two legs but only one passenger here.
+}
+
+::French rail 03::[plain]You are buying the outward journey now and will come home by car. Which reply fits « Aller simple ou aller-retour ? » {
+~Un aller-retour, merci.
+~Le retour seulement, merci.
+=Juste l’aller, merci.
+####Juste l’aller means only the outward journey. The car takes care of the return.
+}
+
+::French rail 04::[plain]You want to know when the train leaves, not when it gets in. Ask the clerk. {
+~Il arrive à quelle heure ?
+=Il part à quelle heure ?
+~Il coûte combien ?
+####Partir means to leave. Arriver asks about the other end of the trip.
+}
+
+::French rail 05::[plain]You hear « neuf heures et quart » in the morning. Which departure do you repeat back? {
+~Neuf heures cinquante ?
+~Dix heures moins le quart ?
+=Neuf heures quinze ?
+####A quarter of an hour is fifteen minutes. Dix heures moins le quart is 09\:45.
+}
+
+::French rail 06::[plain]Your train leaves at 09\:15. You need to be there twenty minutes early. What time do you tell your friend to meet you? {
+=On se retrouve à huit heures cinquante-cinq.
+~On se retrouve à neuf heures cinq.
+~On se retrouve à neuf heures trente-cinq.
+####Subtract 15 minutes to reach 09\:00 and five more to reach 08\:55.
+}
+
+::French rail 07::[plain]The clerk says « vendredi » but you requested Saturday. Correct only the day. {
+~Pour vendredi, c’est ça.
+=Pour samedi, pas pour vendredi.
+~Pour samedi et vendredi.
+####Pas pour rejects the incorrect day. Et would add a second day.
+}
+
+::French rail 08::[plain]Your ticket says Lille. You asked for Lyon. What do you say? {
+~Je voulais Lille, pas Lyon.
+~Je vais à Lille puis à Lyon.
+=Je voulais Lyon, pas Lille.
+####The intended destination follows je voulais. Say the correct city first and contrast it with the error.
+}
+
+::French rail 09::[plain]The clerk offers to fix the ticket\: « Vous voulez changer la date ou la destination ? » Keep the date and change the city. {
+=La destination seulement.
+~La date seulement.
+~Les deux, merci.
+####The city is the destination. Seulement makes clear that the date stays the same.
+}
+
+::French rail 10::[plain]You cannot take the 10\:00 train. Ask if there is one earlier. {
+~Il y en a un plus tard ?
+=Il y en a un plus tôt ?
+~Il y en a un à la même heure ?
+####Plus tôt means earlier. Here en replaces the understood noun trains.
+}
+
+::French rail 11::[plain]Only the 11\:10 and 11\:40 trains are available. Choose the later one. {
+~Je prends celui de onze heures dix.
+~Je prends le premier.
+=Je prends celui de onze heures quarante.
+####Celui refers to le train. Of the two times, 11\:40 is later.
+}
+
+::French rail 12::[plain]You accept a different departure, but want to keep your return trip unchanged. Which reply makes both clear? {
+=Je change l’aller, mais je garde le même retour.
+~Je garde l’aller, mais je change le retour.
+~Je change l’aller et le retour.
+####Garder means to keep. Your change concerns only the outward trip.
+}
